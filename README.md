@@ -24,8 +24,7 @@ Self-contained planning workspace for our 9-dad Baja California trip (**Thu Apr 
 - [`scripts/`](./scripts/) — Reusable Python scripts to re-query `/home/stefan/Projects/airbnb/tahoe-cabin-finder/data/baja_all_listings.json`.
 
 ## Next Action Checklist
-1. [ ] Stefan runs host Q&A (`docs/03` Sec 5) & checks live Apr 16–19, 2027 pricing for **9 adults** on `A5`, `A6`, `S1`, `B4`.
-2. [ ] Assign the 5 micro-captain roles (`docs/04` Sec 5) so Stefan isn't carrying every chore.
-3. [ ] Paste 30-second poll from `docs/06_BUDDY_POLL.md` to group chat and collect **`$450/dad` upfront deposits** before locking house & boat.
-4. [ ] Lock house, reserve **Sergio's 12-pack (50-ft, request 7:30–8:00 AM start)**, book **14–16p Sprinter** (with written FMM clause), **Private Chef**, & **Manzanilla/Valle** dinner.
-5. [ ] Flyers book Thu Apr 15 → Mon Apr 19 flights (standard afternoon OR Thu late-PM Low-PTO track; Mon return **≥ 3:30–4:00 PM** for Option B or **≥ 4:30–5:30 PM** for Option A).
+1. [ ] Share live mobile guide (`https://sschmeisser.github.io/baja-boys-trip-2027/`) & poll (`docs/06_BUDDY_POLL.md`) so guys confirm Apr 15–19, unexpired Passport Books, and #1/#2 house votes.
+2. [ ] Stefan runs host Q&A (`docs/03` Sec 5) & checks live Apr 16–19, 2027 checkout for **9 adults** on `A5` / `A6` (10m from pier).
+3. [ ] Stefan books **IHG suite(s)** on points for Thu Apr 15 (Candlewood Hotel Circle 2BR or HIE National City/Chula Vista) + locks Ensenada house, **Sergio's 12-pack (request 7:30–8:00 AM)**, **14–16p MX Sprinter** (PedEast Farmacia Roma pickup), **Private Chef**, & **Manzanilla** Sunday dinner, settling via Splitwise.
+4. [ ] Flyers book Thu Apr 15 → Mon Apr 19 flights (`≥ 3:30–4:00 PM` Monday return; carry-on only since surfboards rent locally).

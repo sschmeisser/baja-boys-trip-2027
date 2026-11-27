@@ -1,21 +1,20 @@
 {
   "project": "baja-boys-trip-2027",
   "created_at": "2026-11-27",
-  "last_self_healed": "2026-11-27",
-  "status": "dad_reviewed_self_healed_ready_to_poll",
+  "last_updated": "2026-11-27",
+  "status": "choices_locked_ready_for_buddy_poll",
   "headcount": 9,
-  "deposit_rule": {
-    "upfront_deposit_usd": 450,
-    "non_refundable_policy": "Due upon poll close before locking house & 12-pack fishing charter"
+  "locked_decisions": {
+    "organizer_and_settlement": "Stefan organizes and floats all major bookings; group settles via Splitwise (no upfront deposit gate)",
+    "budget_target": "Sweet Spot (~$1,120-$1,500/dad flyers door-to-door)",
+    "thu_sd_stay": "Ben's house (Chris/Omar car free) + 1-2 IHG suites on Stefan's points (Candlewood Hotel Circle 2BR or HIE National City/Chula Vista)",
+    "border_shuttle": "Option B: PedEast Walk (Stefan & Chris guide first-timers) + 14-16p MX Sprinter at Farmacia Roma",
+    "house_priority": "Within ~10 min of Ensenada fishing pier (A5 Casa del Angel / A6 The Point House primary; S1 / B4 north backups)",
+    "surfing": "2-4 guys surf San Miguel; rent boards + 4/3mm wetsuits + reef booties locally (zero airline board bags)",
+    "fishing": "Sergio's Sportfishing 12-Pack (50-ft cruiser, request 7:30-8:00 AM start) + 7 Niners vs 2 Raiders jackpot",
+    "private_chef": "Saturday night Catch-and-Cook at the rental",
+    "big_dinner": "Manzanilla (Ensenada Harbor Baja-Med, Sunday early dinner before 6 PM close)"
   },
-  "captain_roles": [
-    { "role": "House & Poll Lead", "owner": "Stefan (TBD confirm)", "scope": "Send host Q&A, run 30s poll, lock Airbnb" },
-    { "role": "Transport & Border Captain", "owner": "TBD", "scope": "Book 14-16p Sprinter w/ written FMM/INM clause + board space" },
-    { "role": "Fishing Captain", "owner": "TBD", "scope": "Reserve Sergio's 12-pack (7:30-8:00 AM request), licenses, 49ers vs Raiders pot" },
-    { "role": "Food, Chef & Costco Strike Lead", "owner": "TBD", "scope": "Lock Private Chef + run 1-stop Costco list or chef pre-stock" },
-    { "role": "San Diego Host", "owner": "Ben (with Chris & Omar)", "scope": "Stage LA car at Ben's ($0 parking) + coordinate PedEast ride" },
-    { "role": "Treasurer / Splitwise", "owner": "TBD", "scope": "Collect $450 deposits & settle shared Baja pot" }
-  ],
   "blackout_dates": [
     {
       "date": "2027-04-09",
@@ -27,70 +26,18 @@
     "travel_thu": "2027-04-15",
     "checkin_fri": "2027-04-16",
     "checkout_mon": "2027-04-19",
-    "score": 94,
-    "notes": "Undisputed #1 after Apr 9 blackout: zero school breaks, NBA Playoffs Tip-Off Sat Apr 17, NHL Playoffs Rd 1, warmer SST, clean of NORRA 1000. Note: Thu Apr 15 is US Tax Day; Ovation of the Seas docks Sun Apr 18 (keep La Guerrerense off Sun midday)."
+    "notes": "Zero school breaks, NBA Playoffs Tip-Off Sat Apr 17, NHL Playoffs Rd 1, clean of NORRA 1000. Note: Thu Apr 15 is US Tax Day; Ovation of the Seas docks Sun Apr 18 (skip downtown midday)."
   },
-  "weekend_rankings": [
-    {
-      "id": "W3",
-      "dates": "2027-04-16..2027-04-19",
-      "status": "TOP_PICK",
-      "score_ensenada": 94,
-      "score_overall": 90,
-      "highlights": [
-        "Zero school breaks across BOI/PDX/SJ/Fremont/Modesto/LA/SD",
-        "NBA Playoffs Tip-Off Sat Apr 17 + NHL Playoffs Rd 1",
-        "Warmer mid-April water (59-61F)",
-        "Clear of NORRA Mexican 1000"
-      ],
-      "caveats": [
-        "Casa Dorada (B1) blocked Apr 17",
-        "Ovation of the Seas cruise call Sun Apr 18 (avoid downtown Sun 11am-3pm)",
-        "Thu Apr 15 is US Tax Day + spring youth sports weekend for solo spouses"
-      ]
-    },
-    {
-      "id": "W4",
-      "dates": "2027-04-23..2027-04-26",
-      "status": "BACKUP_2",
-      "score_overall": 79,
-      "caveats": [
-        "NORRA Mexican 1000 (60th Anniv) Ensenada tech/start Apr 23-25",
-        "Carnival Radiance port call Apr 24",
-        "Casa del Angel (A5) blocked"
-      ]
-    },
-    {
-      "id": "W1",
-      "dates": "2027-04-02..2027-04-05",
-      "status": "BACKUP_3",
-      "score_overall": 73,
-      "caveats": [
-        "SDUSD Spring Break tail (ends Apr 2, Mon Apr 5 return)",
-        "SJUSD Spring Break start (Apr 5-9)",
-        "Post-Easter week travel (Easter Mar 28, 2027)"
-      ]
-    },
-    {
-      "id": "W2",
-      "dates": "2027-04-09..2027-04-12",
-      "status": "BLACKED_OUT",
-      "score_overall": 93,
-      "caveats": [
-        "BLACKED OUT: Apr 9 is Stefan's daughter's birthday"
-      ]
-    }
-  ],
   "crew": [
-    { "name": "Stefan", "origin": "San Jose, CA", "hub": "SJC", "nfl": "49ers", "transit": "Fly SJC->SAN w/ Bobby (standard or Thu late-PM low-PTO)", "vote": null },
-    { "name": "Bobby", "origin": "Fremont, CA", "hub": "SJC", "nfl": "49ers", "transit": "Drive ~25m to SJC, fly w/ Stefan", "vote": null },
-    { "name": "Carlos", "origin": "Modesto, CA", "hub": "SMF_or_FAT", "nfl": "Raiders", "transit": "Fly SMF (or FAT) -> SAN nonstop (~1.5h drive home Mon night)", "vote": null },
-    { "name": "Craig", "origin": "Boise, ID", "hub": "BOI", "nfl": "49ers", "transit": "Fly BOI->SAN nonstop (Alaska/SW; check >=4pm Mon return vs 1-stop)", "vote": null },
-    { "name": "Jimmy", "origin": "Boise, ID", "hub": "BOI", "nfl": "49ers", "transit": "Fly BOI->SAN w/ Craig", "vote": null },
-    { "name": "Seamus", "origin": "Portland, OR", "hub": "PDX", "nfl": "49ers", "transit": "Fly PDX->SAN nonstop (Alaska/SW)", "vote": null },
-    { "name": "Chris", "origin": "Los Angeles, CA", "hub": "LAX_drive", "nfl": "49ers", "transit": "Carpool w/ Omar to Ben's in SD ($0 parking)", "vote": null },
+    { "name": "Stefan", "origin": "San Jose, CA", "hub": "SJC", "nfl": "49ers", "transit": "SJC->SAN nonstop w/ Bobby (~$288 RT live Nov 27)", "vote": null },
+    { "name": "Bobby", "origin": "Fremont, CA", "hub": "SJC", "nfl": "49ers", "transit": "Drive ~25m to SJC, fly w/ Stefan (~$288 RT)", "vote": null },
+    { "name": "Carlos", "origin": "Modesto, CA", "hub": "SMF_or_FAT", "nfl": "Raiders", "transit": "SMF (~$268 RT + $70 pkg) or FAT (~$308-$318 RT) nonstop", "vote": null },
+    { "name": "Craig", "origin": "Boise, ID", "hub": "BOI", "nfl": "49ers", "transit": "BOI->SAN nonstop (Thu 7:11p AK $69 + Mon 6:33p AK $109 = $178 RT!)", "vote": null },
+    { "name": "Jimmy", "origin": "Boise, ID", "hub": "BOI", "nfl": "49ers", "transit": "BOI->SAN nonstop w/ Craig", "vote": null },
+    { "name": "Seamus", "origin": "Portland, OR", "hub": "PDX", "nfl": "49ers", "transit": "PDX->SAN nonstop (~$358 RT)", "vote": null },
+    { "name": "Chris", "origin": "Los Angeles, CA", "hub": "LAX_drive", "nfl": "49ers", "transit": "Carpool w/ Omar to Ben's in SD ($0 parking); PedEast co-pilot", "vote": null },
     { "name": "Omar", "origin": "Los Angeles, CA", "hub": "LAX_drive", "nfl": "Raiders", "transit": "Carpool w/ Chris to Ben's in SD ($0 parking)", "vote": null },
-    { "name": "Ben", "origin": "San Diego, CA", "hub": "SAN_local", "nfl": "49ers", "transit": "Local host; stages Chris/Omar car + shared Uber XL/drop-off to PedEast", "vote": null }
+    { "name": "Ben", "origin": "San Diego, CA", "hub": "SAN_local", "nfl": "49ers", "transit": "Local SD host; stages Chris/Omar car + shared Uber XL to PedEast", "vote": null }
   ],
   "rentals_w3_shortlist": [
     {
@@ -98,112 +45,79 @@
       "id": "48888016",
       "title": "Casa del Angel—Luxurious Home Beach Side",
       "url": "https://www.airbnb.com/rooms/48888016",
-      "area": "Playa Hermosa (Ensenada, gated Rincón del Mar)",
+      "tier": "primary_10m_pier",
       "bedrooms": 6,
       "beds": 9,
       "baths": 7,
       "max_guests": 14,
       "rating": 4.98,
       "reviews": 115,
-      "guest_favorite": true,
-      "w3_open": true,
       "base_nightly_usd": 671.5,
       "est_all_in_per_dad_9": "300-325",
-      "drive_to_harbor_min": 10,
-      "highlights": ["6 en-suite full baths + 0.5 BA (zero bottleneck)", "Private pool (Jan-Nov)", "BBQ", "2 living rooms", "24/7 guard gate", "Dedicated workspace"],
-      "caveats": ["Heating & A/C marked Not included", "Bed sizes not listed (host check req.)", "TV size/HDMI & HOA quiet-hours curfew unspecified", "Exterior camera metadata contradiction"]
+      "drive_to_harbor_min": 10
     },
     {
       "code": "A6",
       "id": "21882661",
       "title": "The Point House - Ensenada",
       "url": "https://www.airbnb.com/rooms/21882661",
-      "area": "Playa Hermosa (steps from Costco & Macroplaza)",
+      "tier": "primary_10m_pier",
       "bedrooms": 5,
       "beds": 9,
       "baths": 4,
       "max_guests": 16,
       "rating": 4.86,
       "reviews": 114,
-      "guest_favorite": true,
-      "w3_open": true,
       "base_nightly_usd": 470.69,
       "est_all_in_per_dad_9": "215-235",
-      "drive_to_harbor_min": 10,
-      "highlights": ["100% QA-clean (A/C + Heating + Smoke/CO + Essentials)", "Bar", "BBQ grill", "Indoor fireplace", "4-car garage", "2 living rooms"],
-      "caveats": ["No pool or hot tub for post-boat recovery", "4 bathrooms for 9 dads (bottleneck)", "Bed sizes & TV size not listed", "No dedicated workspace listed"]
+      "drive_to_harbor_min": 10
     },
     {
       "code": "S1",
       "id": "986410379462136175",
       "title": "Big Beautiful Plaza Del Mar Home",
       "url": "https://www.airbnb.com/rooms/986410379462136175",
-      "area": "La Misión / Plaza del Mar Arcos (~30-35m N of harbor)",
+      "tier": "backup_north_35m",
       "bedrooms": 6,
       "beds": 9,
       "baths": 5.5,
       "max_guests": 16,
       "rating": 4.94,
       "reviews": 34,
-      "guest_favorite": true,
-      "w3_open": true,
       "base_nightly_usd": 734.0,
       "est_all_in_per_dad_9": "330-360 (+30-60 shuttle)",
-      "drive_to_harbor_min": 35,
-      "highlights": ["Exact bed sizes verified (3K, 2Q, 1F, 3T across 6 en-suite BRs)", "75-inch HDTV", "Heating + Smoke/CO + Essentials + W/D", "Private-space laptop desk + 10-seat dining", "24/7 guard"],
-      "caveats": ["No A/C", "Shared unheated HOA pool (10am-9pm)", "Daytime HOA construction notice (8am-6pm)", "30-35m north of harbor"]
+      "drive_to_harbor_min": 35
     },
     {
       "code": "B4",
       "id": "721905457426434150",
       "title": "Triton's Place | Infinity Pool-Spa | Firepit",
       "url": "https://www.airbnb.com/rooms/721905457426434150",
-      "area": "Puerto Nuevo / Primo Tapia (~50m N of harbor)",
+      "tier": "backup_north_50m",
       "bedrooms": 7,
       "beds": 16,
       "baths": 7,
       "max_guests": 16,
       "rating": 4.82,
       "reviews": 28,
-      "superhost": true,
-      "w3_open": true,
       "base_nightly_usd": 719.0,
       "est_all_in_per_dad_9": "335-360 (+pool heat & shuttle)",
-      "drive_to_harbor_min": 50,
-      "highlights": ["82-inch HDTV (Fire TV, Netflix, cable)", "A/C + Heating + Smoke/CO + Essentials", "Infinity pool + 2 jacuzzis", "Volleyball + bonfire", "Night guard + NO exterior cameras"],
-      "caveats": ["Pool heating extra ($300-$1,500/stay) + jacuzzi $70/day", "50m N of harbor (4:45am boat wake-up + $50-$100+/dad extra shuttle)", "Reduced-rate fine print on essentials", "Verify BR #2/#4 bed sizes; BR #7 in outhouse"]
+      "drive_to_harbor_min": 50
     }
-  ],
-  "quarantined_listings": [
-    { "id": "735583464648349650", "code": "A9", "title": "Gran Casa del Sol", "reason": "Missing bath count; A/C, Heating, Essentials, Washer & Dryer all Not Included" },
-    { "id": "716007741487680196", "code": "B5", "title": "K-38 Oceanfront", "reason": "Smoke alarm, Heating & A/C all Not Included; split 2-home layout; 45m N of harbor" }
-  ],
-  "rejected_listings": [
-    { "id": "1217580690981845408", "code": "B1", "title": "Casa Dorada", "reason": "Blocked on W3 (2027-04-17 unavailable)" },
-    { "id": "8341687", "code": "A1", "title": "Casa Blanco", "reason": "Only 8 beds for 9 guys + strict 9pm outdoor noise curfew" },
-    { "id": "23669001", "code": "A7", "title": "6-Bedroom House", "reason": "Only 8 beds for 9 guys + missing Essentials & Smoke Alarm" },
-    { "id": "54393184", "code": "A8", "title": "Casa Medusa", "reason": "Only 4 BRs w/ futons/bunk, 5 perimeter cameras, no loud music" },
-    { "id": "43319148", "code": "A2", "title": "Private Villa Pool Spa", "reason": "Only 3 enclosed BRs (open upstairs) + full yard cameras" },
-    { "id": "12138180", "code": "A3", "title": "casa loma dorada", "reason": "Only 6 beds for 9 guys + $395/nt real weekend rate" },
-    { "id": "603104374234682856", "code": "A4", "title": "Casa Rosa Margarita", "reason": "Only 7 beds, false pool match, no AC/heat/smoke alarm" },
-    { "id": "19872436", "code": "B2", "title": "Casa De Los Santos", "reason": "Only 7 beds + raw Hot Water: False" },
-    { "id": "763268050686648208", "code": "B3", "title": "Black Diamond Villa", "reason": "Only 7 beds, false pool match, shared hot tub" },
-    { "id": "34364790", "code": "R1", "title": "Hacienda Casa Blanca", "reason": "$35/hr extra jacuzzi charge + $350 music permit" },
-    { "id": "3471648", "code": "R2", "title": "Rosarito Beach Front", "reason": "Storm-collapsed lower deck, $40/guest/day >6, $500 fines" }
   ],
   "budget_per_dad_9_guys_usd": {
     "part_a_shared_baja_pot": {
-      "value": "740-855",
-      "mid_plus": "1040-1250",
-      "line_items_notes": "Fishing $170-$185/dad (incl rod, lic, tip, fillet); Ensenada dinner $70-$105 vs Valle w/ van $135-$200; B4 adds $50-$180+/dad pool/shuttle"
+      "value_a6": "795-935",
+      "sweet_spot_a5": "900-1050"
     },
     "part_b_individual_travel": {
-      "la_sd_drivers": "180-260",
-      "flyers": "450-750"
+      "la_sd_drivers": "30-60",
+      "flyers_with_ihg_pts": "180-360 (+park/Uber)"
     },
     "true_door_to_door_total": {
-      "drivers": "950-1500",
-      "flyers": "1250-2000"
+      "drivers": "825-995",
+      "flyers": "1120-1500"
     }
-  }
+  },
+  "live_site_url": "https://sschmeisser.github.io/baja-boys-trip-2027/"
 }

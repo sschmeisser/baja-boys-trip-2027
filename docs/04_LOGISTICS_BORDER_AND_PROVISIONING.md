@@ -38,13 +38,8 @@
 
 ---
 
-## 5. Divide-and-Conquer Captain Roster & Financial Deposit Rule
-To ensure Stefan isn't carrying 100% of the operational weight, micro-roles are assigned as follows:
-1. **House & Poll Lead (Stefan):** Manages group poll, Airbnb bookings, host comms, and master itinerary.
-2. **Transport & Border Captain (Ben):** Coordinates SD parking, San Diego logistics, Uber XLs, and Sprinter border compliance.
-3. **Fishing Captain (Bobby / Jimmy):** Manages 50-ft charter boat booking, deposits, tackle, licensing, and fish cleaning coordination.
-4. **Food / Chef / Costco Strike Lead (Carlos / Craig):** Manages private chef booking, catch-and-cook dinner, and Costco/provisioning list.
-5. **Treasurer / Splitwise & Deposit Master (Seamus):** Tracks all shared expenses via Splitwise. **Enforces the strict `$450/dad` non-refundable deposit rule** due immediately upon poll close to lock house and boat reservations.
+## 5. Organizing & Settlement Model
+- **Single Organizer + Splitwise:** Stefan coordinates and floats the house, Sprinter, fishing charter, and chef bookings; everyone settles cleanly via **Splitwise** (no upfront deposit gate, though everyone must verify an unexpired US Passport Book before locking flights).
 
 ---
 

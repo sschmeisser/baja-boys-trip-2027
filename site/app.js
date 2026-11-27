@@ -13,11 +13,11 @@ const CREW_ROUTES = {
     `,
     steps: [
       "<strong>Thu Apr 15 · Fly SJC → SAN (~1h 30m):</strong> Pair up on the same flight with Bobby (Fremont is ~25 min from SJC).",
-      "<strong>Thu Night · SD Crash Pad:</strong> Uber 10–20 min south from SAN to Ben's place, our Chula Vista/National City motel, or a shared Thursday-night house between the airport and border.",
-      "<strong>Fri 9:00–9:30 AM · Uber XL to PedEast:</strong> Share an Uber XL with the other flyers straight to San Ysidro <strong>PedEast</strong> (~15–20 min from South Bay).",
-      "<strong>Fri ~9:45 AM · Walk Across:</strong> Meet Ben, Chris &amp; Omar at PedEast. You &amp; Chris guide the first-timers through INM (free FMM stamp) out to Farmacia Roma &amp; our 14–16p Sprinter."
+      "<strong>Thu Night · SD Crash Pad:</strong> Uber 10–15 min from SAN to our IHG suite or Ben's place.",
+      "<strong>Fri 9:00–9:30 AM · Uber XL to PedEast:</strong> Share an Uber XL with the other flyers straight to San Ysidro <strong>PedEast</strong> (~20 min, ~$15–$22/flyer RT).",
+      "<strong>Fri ~9:45 AM · Walk Across:</strong> Meet Ben, Chris &amp; Omar at PedEast. You &amp; Chris guide the first-timers through INM (free FMM stamp) out to Farmacia Roma &amp; our 14–16p MX Sprinter."
     ],
-    note: "<strong>Bag / Board Note:</strong> Alaska waives oversize surfboard fees (counts as 1 standard bag ≤50 lbs, ~$35/way). Southwest charges checked bags on base fares (~$35–$45)."
+    note: "<strong>Pack Light:</strong> Surfers are renting boards/wetsuits locally—carry-on + backpack is all you need (zero checked board-bag fees!)."
   },
   bobby: {
     name: "Bobby · Fremont (via SJC → SAN)",
@@ -33,11 +33,11 @@ const CREW_ROUTES = {
     `,
     steps: [
       "<strong>Thu Apr 15 · Drive ~25 min down I-880 to SJC:</strong> Link up with Stefan for the 1h 30m flight to SAN.",
-      "<strong>Thu Night · SD Crash Pad:</strong> Uber south from SAN to Ben's, our South Bay motel, or our shared Thursday-night house.",
-      "<strong>Fri 9:00–9:30 AM · Uber XL to PedEast:</strong> Share Uber XL with flyers to San Ysidro PedEast. Follow Stefan &amp; Chris through INM (free FMM stamp) to the Sprinter at Farmacia Roma.",
+      "<strong>Thu Night · SD Crash Pad:</strong> Uber 10–15 min from SAN to Stefan's IHG suite or Ben's place.",
+      "<strong>Fri 9:00–9:30 AM · Uber XL to PedEast:</strong> Share Uber XL with flyers to San Ysidro PedEast. Follow Stefan &amp; Chris through INM (free FMM stamp) to our MX Sprinter at Farmacia Roma.",
       "<strong>Mon Return:</strong> Clear PedEast ~12:30 PM → arrive SAN ~1:15 PM for the 3:34 PM Alaska or 4:35 PM Southwest flight home."
     ],
-    note: "<strong>Fishing Captain Note:</strong> Bringing surfboards or rods? Alaska Airlines counts a surfboard bag (≤50 lbs) as a standard checked bag with zero oversize fee."
+    note: "<strong>Surf Note:</strong> No need to check a board bag—we're renting boards and wetsuits in Ensenada."
   },
   carlos: {
     name: "Carlos · Modesto (SMF or FAT → SAN)",
@@ -54,8 +54,8 @@ const CREW_ROUTES = {
     `,
     steps: [
       "<strong>Thu Apr 15 · Drive CA-99 to SMF (~1.5h) or FAT (~1.6h):</strong> Both have nonstops and skip Bay Area bridge/pass traffic.",
-      "<strong>Thu Night · SD Crash Pad:</strong> Uber south from SAN to Ben's, our South Bay motel, or shared Thu house (Omar brings the other Raiders jersey!).",
-      "<strong>Fri 9:00–9:30 AM · Uber XL to PedEast:</strong> Meet Ben/Chris/Omar at PedEast, walk across with Stefan &amp; Chris for your free FMM stamp, and board our Sprinter at Farmacia Roma.",
+      "<strong>Thu Night · SD Crash Pad:</strong> Uber from SAN to Stefan's IHG suite or Ben's place (Omar brings the other Raiders jersey!).",
+      "<strong>Fri 9:00–9:30 AM · Uber XL to PedEast:</strong> Meet Ben/Chris/Omar at PedEast, walk across with Stefan &amp; Chris for your free FMM stamp, and board our MX Sprinter at Farmacia Roma.",
       "<strong>Mon Return · Modesto Drive:</strong> Take the ~4:10–4:40 PM flight back to SMF/FAT so you finish the 1.5h drive to Modesto around 7:30–8:00 PM instead of midnight."
     ],
     note: "<strong>Tip:</strong> Southwest uses SAN Terminal 1; Alaska uses SAN Terminal 2. SMF economy parking runs ~$14/day (~$70 Thu–Mon)."
@@ -75,8 +75,8 @@ const CREW_ROUTES = {
     `,
     steps: [
       "<strong>Thu Apr 15 · Fly BOI → SAN Nonstop (~2h 20m):</strong> Book the same flight early—Alaska <code>7:11 PM</code> ($69) + Mon <code>6:33 PM</code> ($109) is <strong>$178 RT nonstop</strong>!",
-      "<strong>Thu Night · SD Crash Pad:</strong> Uber south from SAN to Ben's, our South Bay motel, or shared Thursday-night house.",
-      "<strong>Fri 9:00–9:30 AM · Uber XL to PedEast:</strong> Ride with the flyers to PedEast, walk across with Stefan &amp; Chris guiding, get your free FMM stamp, and hop in the Sprinter at Farmacia Roma.",
+      "<strong>Thu Night · SD Crash Pad:</strong> Uber from SAN to Stefan's IHG suite or Ben's place.",
+      "<strong>Fri 9:00–9:30 AM · Uber XL to PedEast:</strong> Ride with the flyers to PedEast, walk across with Stefan &amp; Chris guiding, get your free FMM stamp, and hop in the MX Sprinter at Farmacia Roma.",
       "<strong>Mon Return:</strong> We leave Ensenada 10:00–10:30 AM → cross PedEast ~12:30 PM → arrive SAN ~1:15 PM with plenty of buffer before the <strong>6:33 PM Alaska</strong> nonstop back to Boise."
     ],
     note: "<strong>Boise Steal:</strong> That $69 Thu evening Alaska outbound + $109 Mon 6:33 PM Alaska return ($178 RT) lets you work most of Thursday AND avoid sweating Monday's border."
@@ -95,8 +95,8 @@ const CREW_ROUTES = {
     `,
     steps: [
       "<strong>Thu Apr 15 · Fly PDX → SAN Nonstop (~2h 35m):</strong> Tons of afternoon &amp; after-work options on Alaska and Southwest.",
-      "<strong>Thu Night · SD Crash Pad:</strong> Uber south from SAN to Ben's, our South Bay motel, or shared Thu-night house.",
-      "<strong>Fri 9:00–9:30 AM · Uber XL to PedEast:</strong> Ride with the flyers to San Ysidro PedEast, follow Stefan &amp; Chris through INM (free FMM stamp), and meet the Sprinter at Farmacia Roma.",
+      "<strong>Thu Night · SD Crash Pad:</strong> Uber from SAN to Stefan's IHG suite or Ben's place.",
+      "<strong>Fri 9:00–9:30 AM · Uber XL to PedEast:</strong> Ride with the flyers to San Ysidro PedEast, follow Stefan &amp; Chris through INM (free FMM stamp), and meet the MX Sprinter at Farmacia Roma.",
       "<strong>Mon Return:</strong> Clear PedEast ~12:30 PM → at SAN ~1:15 PM for the <strong>3:45 PM SW</strong> or <strong>4:18 PM Alaska</strong> nonstop home to PDX."
     ],
     note: "<strong>Tip:</strong> Grab ~$150–$200 USD in MXN Pesos cash ahead of Friday morning for street tacos, boat tips, and tolls."
@@ -113,7 +113,7 @@ const CREW_ROUTES = {
     `,
     steps: [
       "<strong>Thu Apr 15 · Park Free at Ben's House:</strong> Zero overnight border parking fees ($144 saved!). Extra LA gear stays safely at Ben's.",
-      "<strong>Thu Night · Crew Meetup:</strong> Hang at Ben's or link up with the flyers at our South Bay / Chula Vista basecamp.",
+      "<strong>Thu Night · Crew Meetup:</strong> Hang at Ben's or link up with the flyers at Stefan's IHG suite.",
       "<strong>Fri ~9:15 AM · Shared Uber XL to PedEast:</strong> Ben, Chris &amp; Omar share 1 Uber XL from Ben's straight to San Ysidro PedEast (~15–20 min).",
       "<strong>Fri ~9:45 AM · Border Co-Pilot (Chris):</strong> Since Chris has walked PedEast before, he helps Stefan walk the first-timers through INM (free FMM) out to Farmacia Roma.",
       "<strong>Mon Return:</strong> Walk back through PedEast ~12:30 PM, Uber XL to Ben's, grab the car &amp; cruise back to LA."
@@ -124,16 +124,16 @@ const CREW_ROUTES = {
     name: "Ben · San Diego (Local Host)",
     teamLabel: "49ers",
     teamClass: "team-niners",
-    airport: "Local Staging & Border Captain",
+    airport: "Local Staging Anchor",
     flightsHtml: `
       <p><strong>Local Setup:</strong><br>
-      • Stage Chris &amp; Omar's car at your place Thu–Mon ($0 parking) + host any early flyers if you have couch/guest space.<br>
+      • Stage Chris &amp; Omar's car at your place Thu–Mon ($0 parking) + crash space alongside Stefan's IHG suites.<br>
       • No flights, no hotel needed—just get Ben + Chris + Omar to PedEast Friday by 9:30–9:45 AM.</p>
     `,
     steps: [
-      "<strong>Thu Apr 15 · Host / Rally Point:</strong> Stage Chris &amp; Omar's car and meet up with the flyers in South Bay or at your place.",
+      "<strong>Thu Apr 15 · Host / Rally Point:</strong> Stage Chris &amp; Omar's car and meet up with the flyers for dinner/beers.",
       "<strong>Fri ~9:15 AM · Roll to PedEast:</strong> Share 1 Uber XL (or household drop-off) with Chris &amp; Omar to San Ysidro PedEast.",
-      "<strong>Fri ~9:45 AM · Walk PedEast Together:</strong> Walk across with Stefan &amp; Chris leading the way, get your free FMM stamp, and hop in the Sprinter at Farmacia Roma.",
+      "<strong>Fri ~9:45 AM · Walk PedEast Together:</strong> Walk across with Stefan &amp; Chris leading the way, get your free FMM stamp, and hop in the MX Sprinter at Farmacia Roma.",
       "<strong>Mon ~12:30 PM · PedEast Return:</strong> Walk back northbound (tap Passport Card in Ready Lane if you have one), Uber back to your house with Chris &amp; Omar—home by ~1:30 PM!"
     ],
     note: "<strong>Local MVP:</strong> Staging Chris &amp; Omar's car at your house eliminates border lot costs and hassle for the whole SoCal crew."
@@ -177,17 +177,15 @@ const copyStatus = document.getElementById("copy-status");
 function updateVotePreview() {
   const who = document.getElementById("vote-who").value;
   const dates = document.getElementById("vote-dates").value;
+  const passport = document.getElementById("vote-passport").value;
   const h1 = document.getElementById("vote-house1").value;
   const h2 = document.getElementById("vote-house2").value;
-  const shuttle = document.getElementById("vote-shuttle").value;
-  const dinner = document.getElementById("vote-dinner").value;
 
   votePreview.textContent =
     `${who} Vote (Baja Apr 15-19):\n` +
-    `1) Dates/Thu Stay: ${dates}\n` +
-    `2) Houses: #1 ${h1} | #2 ${h2}\n` +
-    `3) Shuttle: ${shuttle} | Dinner: ${dinner}\n` +
-    `Good for $450 deposit once poll closes!`;
+    `1) Dates/Arrival: ${dates}\n` +
+    `2) Passport: ${passport}\n` +
+    `3) Houses: #1 ${h1} | #2 ${h2}`;
 }
 
 voteForm.addEventListener("change", () => {
