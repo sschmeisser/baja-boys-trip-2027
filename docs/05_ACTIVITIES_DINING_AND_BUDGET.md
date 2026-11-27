@@ -48,7 +48,7 @@
 ### Part A: Shared Baja Pot (House + Sprinter + Fishing + Chef + 1 Dinner + Costco/Booze)
 | Expense Component | Estimated Range (Per Dad / 9 Guys) |
 | :--- | :---: |
-| **Baja House (3 nts w/ taxes & fees)** | $165 – $360 *(depends on B3/B6 vs B4 Puerto Nuevo)* |
+| **Baja House (3 nts w/ taxes & fees)** | $165 – $360 *(depends on A6 vs A5/S1/B4)* |
 | **Sprinter Van (RT 14-16p + tip + driver hotel/toll)** | $140 – $250 |
 | **Fishing (Sergio's charter + license + rod + tip + fillet)** | **~$170 – $185** |
 | **Private Chef (Catch-and-Cook + tip)** | $85 – $120 |
