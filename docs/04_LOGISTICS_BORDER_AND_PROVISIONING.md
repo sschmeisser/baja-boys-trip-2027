@@ -4,9 +4,9 @@
 - **Ben, Chris & Omar (LA/SD Transit & Parking):** 
   - **Ben's Household Drop-off / Carpool:** Chris and Omar drive down from LA and park their cars **free and secure at Ben's house in San Diego** (eliminates `$144/car` Border Station Parking and P1451 sedan-only limits). 
   - **PedEast Transit:** On Friday morning, Ben, Chris, and Omar take **1 shared Uber XL from Ben's house directly to the PedEast crossing** (~15–20 min), eliminating any need to leave vehicles parked overnight near the border.
-- **6 Flyers Landing `SAN` (2:00–5:00 PM target):**
-  - **Hub 1 — Liberty Station (~5 min from SAN):** Courtyard / TownePlace / Homewood Suites; dinner & beers at **Stone Brewing World Bistro & Gardens** (outdoor fire pits) or **Liberty Public Market**.
-  - **Hub 2 — Little Italy (~8 min from SAN):** Carté Hotel / Courtyard Downtown; beers at **Ballast Point** / **Bolt Brewery**; group dinner at **Barbusa** / **Civico 1845**; nightcap at **Waterfront Bar & Grill**.
+- **Thursday Night Staging (Ben's + Stefan's IHG Points Suite / South Bay):**
+  - **Option 1 (Stefan's IHG Points Suite):** **Candlewood Suites San Diego** (`1335 Hotel Circle South`, ~10m from SAN — offers a **2-Bedroom Suite** w/ King + Queen + double sofa bed + full kitchen), OR **Holiday Inn Express National City (`1645 E Plaza Blvd`) / Chula Vista (`632 E St`)** halfway down I-5 toward PedEast (suites + free breakfast + free parking).
+  - **Option 2 (Shared South Bay House / Budget Rooms):** Split a 1-night Chula Vista / National City Airbnb (`~$45–$75/dad`) or I-5 motels (`HoJo National City`, `Studio 6`, `SureStay Chula Vista` `~$80–$120/room`) if overflow beds are needed.
 
 ---
 
