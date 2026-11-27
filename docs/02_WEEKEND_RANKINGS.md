@@ -1,6 +1,12 @@
 # April 2027 Weekend Scoring & Ranking
 
+> [!IMPORTANT]
+> **Spouse / Youth Sports & US Tax Day (Thu Apr 15) Reality Note**
+> While `W3` features zero school-break fare spikes across crew hubs, **Thursday, April 15, 2027 is US Tax Day** (file early!). Furthermore, mid-April falls squarely into local youth sports season (soccer, baseball, track), meaning solo spouses left behind must manage practice and game carpools single-handedly. Clear schedules well in advance!
+
 **Blackout Rule:** **April 9, 2027 is BLACKED OUT** (Stefan's daughter's birthday) → **`W2` (Apr 9–12) eliminated.**
+
+---
 
 ## 1. Scoreboard Summary (100-Point Rubric)
 | Rank | Weekend (Fri–Mon) | House `/25` | Flights/Breaks `/25` | Crowds/Border `/25` | Fishing/SST `/15` | Sports TV `/10` | Total `/100` | Status |
@@ -31,9 +37,11 @@
   - **NBA Playoffs 2027 Tip-Off:** **Sat Apr 17, 2027** *(right on W3!)*.
   - **NHL Playoffs 2027:** Regular season ends Apr 10; Playoffs open **mid-April** *(W3)*.
   - **NORRA Mexican 1000 (60th Anniv):** **Apr 23 – May 7, 2027** — Ensenada tech/qualifying Fri–Sat Apr 23–24, race start Sun Apr 25 *(major congestion during W4)*.
-  - **2027 NFL Draft:** Apr 29 – May 1, 2027 (Washington, D.C. — outside W1–W4).
-- **Cruise Port Calls (Ensenada):**
-  - *Ovation of the Seas* 3-nt Baja sailing departs LA Apr 2 (`W1`) + port call Sun Apr 18 (`W3`, midday downtown foot traffic).
+- **Cruise Port Calls & Scheduling Rules (Ensenada):**
+  - *Ovation of the Seas* 3-nt Baja sailing departs LA Apr 2 (`W1`) + **Port call Sun Apr 18 (`W3`)**.
   - *Carnival Radiance* port call Apr 24 + Apr 25–29 sailing (`W4`).
+  - > [!CAUTION]
+  > **Sunday Ensenada Port Call Rule (`W3` — Sun Apr 18):**
+  > The mega-cruise ship *Ovation of the Seas* is in port in Ensenada on Sunday, Apr 18. **Scheduling Rule:** **Avoid downtown Ensenada and La Guerrerense during midday Sunday (11:00 AM – 3:00 PM)** to dodge massive cruise-passenger foot traffic surges. Plan morning fishing/coffee runs or head south toward Punta Banda / Valle de Guadalupe during peak port hours.
 - **Fishing & Weather Progression:**
   - April Ensenada highs ~63–66°F, lows ~50–55°F, SST ~58–61°F (warmer later in the month). Prime spring yellowtail (8–25 lbs), rockcod, lingcod, halibut.

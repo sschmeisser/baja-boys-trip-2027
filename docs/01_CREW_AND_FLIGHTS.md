@@ -1,7 +1,10 @@
 # Crew Roster & Flight / Transit Coordination
 
-**Target Trip:** **Thu Apr 15 → Mon Apr 19, 2027** (`W3`: house check-in Fri Apr 16, check-out Mon Apr 19)  
-**Headcount:** **9 Guys** (**7 49ers fans**, **2 Raiders fans**)
+> [!IMPORTANT]
+> **2.5–3 PTO Day & 4-Night Solo-Parenting Reality Check**
+> Because this is a Thursday–Monday trip (`W3`: Apr 16–19, 2027), participating crew members must plan for **2.5 to 3 full or partial PTO days** (Thursday afternoon + Friday + Monday) and ensure home front clearance for **4 consecutive nights of solo parenting** (Thursday through Sunday nights). Review the escape hatches below to minimize work friction.
+
+---
 
 ## 1. Full 9-Man Roster
 | Name | Origin | NFL Team | Transit Plan (Thu Apr 15 → Mon Apr 19) | Est. RT Cost |
@@ -20,7 +23,14 @@
 
 ---
 
-## 2. Carlos (Modesto) Airport Comparison (`Thu–Mon = 5 Days`)
+## 2. Low-PTO / Work-Friendly Escape Hatches
+To keep spouses happy and prevent career friction, leverage these two tactical options:
+- **Thu Late-Evening Arrival Track:** Fly out Thursday after completing a full workday and family dinner/kid handoff. Catch late-evening flights landing in `SAN` between **7:30–9:30 PM**, check into the SD staging hotel, and sleep ready for Friday morning — **saves 0.5 to 1.0 full PTO day**.
+- **Friday Morning US Work Window:** Book into Liberty Station or Little Italy hotels with robust Wi-Fi to handle morning remote check-ins, Zoom standups, and client emails from **7:00–9:00 AM** before joining the crew for a **9:00–9:30 AM** relaxed Friday departure rally (aligned with the healed relaxed Friday pace!).
+
+---
+
+## 3. Carlos (Modesto) Airport Comparison (`Thu–Mon = 5 Days`)
 | Hub | Drive from Modesto | Nonstop to SAN | 5-Day Economy Parking | Verdict |
 | :--- | :--- | :--- | :--- | :--- |
 | **Sacramento (`SMF`)** | ~87 mi (~1.5 hrs via CA-99) | Alaska + Southwest | **~$70** ($14/day) | **#1 Best Value** |
@@ -30,7 +40,7 @@
 
 ---
 
-## 3. SAN Airport Terminal Split & Surfboard Bag Rules
+## 4. SAN Airport Terminal Split & Surfboard Bag Rules
 - **Terminal 1:** **Southwest Airlines** (plus Breeze, Frontier, JetBlue, Sun Country, Air Canada, WestJet).
 - **Terminal 2:** **Alaska Airlines** (plus Delta, United, American).
 - **Surfboards:**
@@ -39,9 +49,16 @@
 
 ---
 
-## 4. Arrival & Border-Return Flight Cutoffs
-- **Thursday Landing Target (`SAN`):** **2:00 PM – 5:00 PM** so the 6 flyers check into the SD meetup hotel (Liberty Station or Little Italy) and link up with Ben, Chris & Omar for Thursday dinner/beers.
-- **Monday Safe Return Flight Cutoff (Working backward from 9:30 AM Ensenada checkout):**
-  - **Option B (`PedEast` Walk + MX Sprinter):** ~9:30 AM Ensenada → ~11:15 AM PedEast → ~12:00–12:30 PM clear border → ~1:00–1:30 PM `SAN` → **Book return flights ≥ 3:30–4:00 PM.**
-  - **Option A (CA Door-to-Door Sprinter):** ~9:30 AM Ensenada → ~11:15 AM vehicle queue → ~1:30–2:15 PM clear border → ~2:00–2:45 PM `SAN` → **Book return flights ≥ 4:30–5:30 PM.**
-  - *(Critical for Craig & Jimmy in Boise: check exact `BOI` afternoon/evening nonstop time vs 1-stop backup via `SLC`/`SEA`/`OAK`/`SMF`!)*
+## 5. Verified Nonstop Flight Windows & Doorstep Arrival Realities
+* **Outbound Windows (Thursday Afternoon / Evening):**
+  - **`SJC → SAN` (Stefan & Bobby):** Multiple daily nonstops (Alaska/Southwest) spanning afternoon banks (1:00 PM – 5:00 PM) plus late-evening options.
+  - **`SMF`/`FAT → SAN` (Carlos):** Frequent daily nonstops on Southwest (`SMF`) and Alaska (`FAT` / `SMF`), allowing flexible afternoon departures or post-work evening flights.
+  - **`BOI → SAN` (Craig & Jimmy):** Alaska operates the primary direct flight (typically departing midday/early afternoon or morning, ~2h 20m), supplemented by Southwest single-connection or direct options. *Note: Strict early-afternoon cutoff rules do not break BOI nonstops if booked on the direct midday rotation, but late departures require a 1-stop backup via `SLC`/`SEA`.*
+  - **`PDX → SAN` (Seamus):** Strong lineup of 3–5 daily nonstops on Alaska, ranging from morning (7:00 AM) through midday and evening banks (up to 9:30 PM).
+
+* **Monday Return Flight Cutoffs & Doorstep Arrival Reality:**
+  - **Option B (`PedEast` Walk + MX Sprinter):** ~9:30 AM Ensenada checkout → ~11:15 AM PedEast → ~12:00–12:30 PM clear border → ~1:00–1:30 PM `SAN` arrival → **Book return flights ≥ 3:30–4:00 PM.**
+  - **Option A (CA Door-to-Door Sprinter):** ~9:30 AM Ensenada checkout → ~11:15 AM vehicle queue → ~1:30–2:15 PM clear border → ~2:00–2:45 PM `SAN` arrival → **Book return flights ≥ 4:30–5:30 PM.** (*Warning: Option A's strict `>= 4:30–5:30 PM` cutoff is mandatory; booking earlier risks missing regional nonstops like Boise or Fresno!*)
+  - **Monday Night Doorstep Arrival Reality:**
+    - **Carlos (Modesto):** Lands at SMF/FAT by early evening, faces an immediate **~1.5h drive down CA-99** (arriving home around dinner/bedtime).
+    - **Craig & Jimmy (Boise):** Return nonstops or evening connections land back in `BOI` by late afternoon/evening, concluding a full travel-day return.

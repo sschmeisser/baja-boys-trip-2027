@@ -1,29 +1,40 @@
 # Buddy Group Chat Poll & Vote Tracker
 
-## Copy-Paste Group Text
+## Copy-Paste Mobile Poll (iMessage / WhatsApp 30-Second Vote)
 ```text
-Boys Baja Trip - Thu Apr 15 to Mon Apr 19, 2027 (9 Guys: 7 Niners, 2 Raiders - fishing boat rivalry is ON).
+🌴 Baja Boys Trip 2027: Thu Apr 15 – Mon Apr 19 (9 Guys: 7 Niners, 2 Raiders) 🍻🎣
 
-Plan: Thu SD meetup (Chris & Omar park free at Ben's) -> Fri-Mon Baja coastal house -> Costco/carniceria stop -> Sat private 50-ft fishing boat (12-pack) + NBA/NHL Playoffs + surf -> Private catch-and-cook chef 1 night + 1 big Baja dinner.
-Est. ~$680-$1,150/guy all-in (house, Sprinter, fishing, chef, dinner, Costco/booze; excludes Thu flight/SD hotel).
+💰 THE MONEY REALITY (Door-to-Door):
+• Shared Baja Pot (House, Sprinter, Fishing Charter, Chef, Dinner, Costco/booze): ~$740–$1,250/dad
+• Flights / SD Hotel (Flyers): ~$450–$750 | LA/SD Drivers: ~$180–$260
+• TOTAL TRUE COST: ~$950–$2,000 all-in depending on transit & house.
+⚠️ STRICT DEADLINE: $450 non-refundable deposit due immediately upon poll close to lock bookings!
 
-Can everyone lock APR 15-19? Pick your top 2 houses:
-[1] Casa del Angel (Ensenada, 10m to harbor) - 6BR/9bd/7BA (every BR has own bath!), gated, private pool, BBQ (~$300-$325/guy)
-[2] The Point House (Ensenada, 10m to harbor) - 5BR/9bd/4BA, A/C, bar, BBQ, 4-car garage, no pool/hot tub (~$215-$235/guy)
-[3] Gran Casa del Sol (Estero Beach, 15m S of harbor) - 5BR/17bd, pool table, BBQ, 2 kitchens (~$160-$180/guy)
-[4] Triton's Place (Puerto Nuevo, 50m N of harbor) - 7BR/16bd/7BA, 82" TV for Playoffs, infinity pool + 2 hot tubs, bonfire (~$335-$360/guy)
-[5] K-38 Oceanfront (45m N of harbor) - 8BR/17bd/5BA, right on K-38 surf break, rooftop BBQ/firepit, jacuzzi (~$220-$240/guy)
+Reply below with your answers to 3 quick questions:
+
+1️⃣ DATES & ARRIVAL: Confirm Thu Apr 15 – Mon Apr 19? (Indicate Thu night arrival vs. Thu late-evening Low-PTO flight)
+2️⃣ TOP 2 HOUSES (Pick 2):
+   • [A5] Casa del Angel (Ensenada, 10m to port): 6BR/9bd/7BA (every BR has own full bath!), gated, pool, BBQ. (~$300–$325/dad). *Caveats: No A/C or heating listed; HOA quiet hours; ask bed sizes.*
+   • [A6] The Point House (Ensenada, 10m to port): 5BR/9bd/4BA, A/C + heat, indoor bar, BBQ, 4-car garage. (~$215–$235/dad). *Caveats: No pool/hot tub; 4 baths for 9 guys; ask bed sizes.*
+   • [S1] Plaza Del Mar Home (La Misión, ~35m N of port): 6BR/9bd/5.5BA (all BRs en-suite; 3K, 2Q, 1F, 3T verified!), 75" TV, heat, desk. (~$330–$360/dad + ~$30-$60 van). *Caveats: No A/C; shared unheated HOA pool; daytime HOA construction notice.*
+   • [B4] Triton's Place (Puerto Nuevo, ~50m N of port): 7BR/16bd/7BA, 82" TV, infinity pool + 2 hot tubs, bonfire. (~$335–$360/dad). *Caveats: Pool heat ($300-$1.5k) & jacuzzi ($70/d) extra; 4:45am Sat boat alarm + $50-$100 extra shuttle.*
+   *(Note: A9 Gran Casa del Sol and B5 K-38 Oceanfront quarantined pending missing bath/heat/smoke-alarm checks).*
+3️⃣ SHUTTLE & DINNER:
+   • Shuttle: [B] PedEast Walk + MX Sprinter (~15-45m border) vs. [A] CA Door-to-Door Sprinter (~60-120m+ Mon border)
+   • Dinner: [1] Ensenada Manzanilla (Sun before 6pm, ~$70-$105) vs. [2] Valle Wood-Fire + Van (~$135-$200)
 ```
 
+---
+
 ## Vote Tracker
-| Guy | Apr 15–19 Confirmed? | Top 2 House Votes | Shuttle Pref (A/B) | Dining Pref (Ensenada / Valle) |
-| :--- | :---: | :--- | :--- | :--- |
-| Stefan | Yes | | | |
-| Bobby | | | | |
-| Carlos | | | | |
-| Craig | | | | |
-| Jimmy | | | | |
-| Seamus | | | | |
-| Chris | | | | |
-| Omar | | | | |
-| Ben | | | | |
+| Guy | Q1: Dates & Thu Arrival | Q2: Top 2 House Votes | Q3a: Shuttle Pref | Q3b: Big Dinner Pref | Deposit Paid ($450) |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| **Stefan** | Yes | | | | |
+| **Bobby** | | | | | |
+| **Carlos** | | | | | |
+| **Craig** | | | | | |
+| **Jimmy** | | | | | |
+| **Seamus** | | | | | |
+| **Chris** | | | | | |
+| **Omar** | | | | | |
+| **Ben** | | | | | |

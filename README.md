@@ -24,8 +24,8 @@ Self-contained planning workspace for our 9-dad Baja California trip (**Thu Apr 
 - [`scripts/`](./scripts/) — Reusable Python scripts to re-query `/home/stefan/Projects/airbnb/tahoe-cabin-finder/data/baja_all_listings.json`.
 
 ## Next Action Checklist
-1. [ ] Stefan verifies live Airbnb Apr 16–19, 2027 checkout prices for **9 adults** on top 2–3 houses (`A5`, `A6`, `A9`, `B4`, `B5`).
-2. [ ] Paste poll from `docs/06_BUDDY_POLL.md` to group chat and record votes.
-3. [ ] Request quotes from 2 Sprinter operators (14–16 pax high-roof w/ board space) for Option B (`PedEast`) vs. Option A (CA door-to-door).
-4. [ ] Lock house, reserve **Sergio's 12-pack (50-ft)**, book **Private Chef**, and book **Manzanilla** or **Valle** dinner + van.
-5. [ ] Flyers book Thu Apr 15 → Mon Apr 19 flights (Mon return **≥ 4:00 PM** for Option B or **≥ 5:00 PM** for Option A).
+1. [ ] Stefan runs host Q&A (`docs/03` Sec 5) & checks live Apr 16–19, 2027 pricing for **9 adults** on `A5`, `A6`, `S1`, `B4`.
+2. [ ] Assign the 5 micro-captain roles (`docs/04` Sec 5) so Stefan isn't carrying every chore.
+3. [ ] Paste 30-second poll from `docs/06_BUDDY_POLL.md` to group chat and collect **`$450/dad` upfront deposits** before locking house & boat.
+4. [ ] Lock house, reserve **Sergio's 12-pack (50-ft, request 7:30–8:00 AM start)**, book **14–16p Sprinter** (with written FMM clause), **Private Chef**, & **Manzanilla/Valle** dinner.
+5. [ ] Flyers book Thu Apr 15 → Mon Apr 19 flights (standard afternoon OR Thu late-PM Low-PTO track; Mon return **≥ 3:30–4:00 PM** for Option B or **≥ 4:30–5:30 PM** for Option A).
