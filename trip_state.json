@@ -1,0 +1,201 @@
+{
+  "project": "baja-boys-trip-2027",
+  "created_at": "2026-11-27",
+  "status": "polling_and_live_price_check",
+  "headcount": 9,
+  "blackout_dates": [
+    {
+      "date": "2027-04-09",
+      "reason": "Stefan's daughter's birthday (eliminates W2 Apr 9-12)"
+    }
+  ],
+  "target_weekend": {
+    "id": "W3",
+    "travel_thu": "2027-04-15",
+    "checkin_fri": "2027-04-16",
+    "checkout_mon": "2027-04-19",
+    "score": 94,
+    "notes": "Undisputed #1 after Apr 9 blackout: zero school breaks, NBA Playoffs Tip-Off Sat Apr 17, NHL Playoffs Rd 1, warmer SST, clean of NORRA 1000."
+  },
+  "weekend_rankings": [
+    {
+      "id": "W3",
+      "dates": "2027-04-16..2027-04-19",
+      "status": "TOP_PICK",
+      "score_ensenada": 94,
+      "score_overall": 90,
+      "highlights": [
+        "Zero school breaks across BOI/PDX/SJ/Fremont/Modesto/LA/SD",
+        "NBA Playoffs Tip-Off Sat Apr 17 + NHL Playoffs Rd 1",
+        "Warmer mid-April water (59-61F)",
+        "Clear of NORRA Mexican 1000"
+      ],
+      "caveats": [
+        "Casa Dorada (B1) blocked Apr 17",
+        "Ovation of the Seas cruise call Sun Apr 18",
+        "Coachella W2 in Palm Springs"
+      ]
+    },
+    {
+      "id": "W4",
+      "dates": "2027-04-23..2027-04-26",
+      "status": "BACKUP_2",
+      "score_overall": 79,
+      "caveats": [
+        "NORRA Mexican 1000 (60th Anniv) Ensenada tech/start Apr 23-25",
+        "Carnival Radiance port call Apr 24",
+        "Casa del Angel (A5) blocked"
+      ]
+    },
+    {
+      "id": "W1",
+      "dates": "2027-04-02..2027-04-05",
+      "status": "BACKUP_3",
+      "score_overall": 73,
+      "caveats": [
+        "SDUSD Spring Break tail (ends Apr 2, Mon Apr 5 return)",
+        "SJUSD Spring Break start (Apr 5-9)",
+        "Post-Easter week travel (Easter Mar 28, 2027)"
+      ]
+    },
+    {
+      "id": "W2",
+      "dates": "2027-04-09..2027-04-12",
+      "status": "BLACKED_OUT",
+      "score_overall": 93,
+      "caveats": [
+        "BLACKED OUT: Apr 9 is Stefan's daughter's birthday"
+      ]
+    }
+  ],
+  "crew": [
+    { "name": "Stefan", "origin": "San Jose, CA", "hub": "SJC", "nfl": "49ers", "transit": "Fly SJC->SAN w/ Bobby", "vote": null },
+    { "name": "Bobby", "origin": "Fremont, CA", "hub": "SJC", "nfl": "49ers", "transit": "Drive ~25m to SJC, fly w/ Stefan", "vote": null },
+    { "name": "Carlos", "origin": "Modesto, CA", "hub": "SMF_or_FAT", "nfl": "Raiders", "transit": "Fly SMF (or FAT) -> SAN nonstop", "vote": null },
+    { "name": "Craig", "origin": "Boise, ID", "hub": "BOI", "nfl": "49ers", "transit": "Fly BOI->SAN nonstop (Alaska/SW)", "vote": null },
+    { "name": "Jimmy", "origin": "Boise, ID", "hub": "BOI", "nfl": "49ers", "transit": "Fly BOI->SAN w/ Craig", "vote": null },
+    { "name": "Seamus", "origin": "Portland, OR", "hub": "PDX", "nfl": "49ers", "transit": "Fly PDX->SAN nonstop (Alaska/SW)", "vote": null },
+    { "name": "Chris", "origin": "Los Angeles, CA", "hub": "LAX_drive", "nfl": "49ers", "transit": "Carpool w/ Omar to Ben's in SD ($0 parking)", "vote": null },
+    { "name": "Omar", "origin": "Los Angeles, CA", "hub": "LAX_drive", "nfl": "Raiders", "transit": "Carpool w/ Chris to Ben's in SD ($0 parking)", "vote": null },
+    { "name": "Ben", "origin": "San Diego, CA", "hub": "SAN_local", "nfl": "49ers", "transit": "Local host; stages Chris/Omar car + gets 3 guys to border", "vote": null }
+  ],
+  "rentals_w3_shortlist": [
+    {
+      "code": "A5",
+      "id": "48888016",
+      "title": "Casa del Angel—Luxurious Home Beach Side",
+      "url": "https://www.airbnb.com/rooms/48888016",
+      "area": "Playa Hermosa (Ensenada, gated Rincón del Mar)",
+      "bedrooms": 6,
+      "beds": 9,
+      "baths": 7,
+      "max_guests": 14,
+      "rating": 4.98,
+      "reviews": 115,
+      "superhost": true,
+      "w3_open": true,
+      "base_nightly_usd": 671.5,
+      "est_all_in_per_dad_9": "300-325",
+      "drive_to_harbor_min": 10,
+      "highlights": ["Each BR has own full bath", "Private pool", "BBQ", "2 living rooms", "24/7 guard gate", "No exterior cameras listed"],
+      "caveats": ["No A/C or heating listed", "Quiet hours / no parties"]
+    },
+    {
+      "code": "A6",
+      "id": "21882661",
+      "title": "The Point House - Ensenada",
+      "url": "https://www.airbnb.com/rooms/21882661",
+      "area": "Playa Hermosa (steps from Costco & Macroplaza)",
+      "bedrooms": 5,
+      "beds": 9,
+      "baths": 4,
+      "max_guests": 16,
+      "rating": 4.86,
+      "reviews": 114,
+      "superhost": true,
+      "w3_open": true,
+      "base_nightly_usd": 470.69,
+      "est_all_in_per_dad_9": "215-235",
+      "drive_to_harbor_min": 10,
+      "highlights": ["A/C", "Bar", "BBQ grill", "Indoor fireplace", "4-car garage", "2 living rooms"],
+      "caveats": ["No swimming pool", "No hot tub"]
+    },
+    {
+      "code": "A9",
+      "id": "735583464648349650",
+      "title": "Gran Casa del Sol",
+      "url": "https://www.airbnb.com/rooms/735583464648349650",
+      "area": "Estero Beach (~12-15m S of harbor)",
+      "bedrooms": 5,
+      "beds": 17,
+      "baths": null,
+      "max_guests": 16,
+      "rating": 4.74,
+      "reviews": 27,
+      "superhost": false,
+      "w3_open": true,
+      "base_nightly_usd": 354.55,
+      "est_all_in_per_dad_9": "160-180",
+      "drive_to_harbor_min": 15,
+      "highlights": ["Verified pool table", "BBQ grill", "2 kitchens", "Terraces", "No exterior cameras"],
+      "caveats": ["No A/C/Washer/Dryer/Essentials listed", "Bath count missing in metadata", "No swimming pool"]
+    },
+    {
+      "code": "B4",
+      "id": "721905457426434150",
+      "title": "Triton's Place | Infinity Pool-Spa | Firepit",
+      "url": "https://www.airbnb.com/rooms/721905457426434150",
+      "area": "Puerto Nuevo / Cantamar (~50m N of harbor)",
+      "bedrooms": 7,
+      "beds": 16,
+      "baths": 7,
+      "max_guests": 16,
+      "rating": 4.82,
+      "reviews": 28,
+      "superhost": false,
+      "w3_open": true,
+      "base_nightly_usd": 719.0,
+      "est_all_in_per_dad_9": "335-360",
+      "drive_to_harbor_min": 50,
+      "highlights": ["82-inch HDTV (NBA/NHL Playoffs)", "Infinity pool + 2 jacuzzis", "Volleyball court", "Bonfire", "Security guard", "No exterior cameras"],
+      "caveats": ["Pool heating extra cost", "50m north of Ensenada harbor", "No pool table"]
+    },
+    {
+      "code": "B5",
+      "id": "716007741487680196",
+      "title": "Oceanfront House 16 Guests • Jacuzzi Under the Stars",
+      "url": "https://www.airbnb.com/rooms/716007741487680196",
+      "area": "K-38 Surf (~45m N of harbor)",
+      "bedrooms": 8,
+      "beds": 17,
+      "baths": 5,
+      "max_guests": 16,
+      "rating": 4.89,
+      "reviews": 79,
+      "superhost": false,
+      "w3_open": true,
+      "base_nightly_usd": 527.5,
+      "est_all_in_per_dad_9": "220-240",
+      "drive_to_harbor_min": 45,
+      "highlights": ["Direct K-38 surf break", "Rooftop fire pit & BBQ", "Outdoor jacuzzi"],
+      "caveats": ["No A/C/Heating/Smoke alarm listed", "Two internally connected homes", "45m north of Ensenada harbor"]
+    }
+  ],
+  "rejected_listings": [
+    { "id": "1217580690981845408", "code": "B1", "title": "Casa Dorada", "reason": "Blocked on W3 (2027-04-17 unavailable)" },
+    { "id": "8341687", "code": "A1", "title": "Casa Blanco", "reason": "Only 8 beds for 9 guys + strict 9pm outdoor noise curfew" },
+    { "id": "23669001", "code": "A7", "title": "6-Bedroom House", "reason": "Only 8 beds for 9 guys + missing Essentials & Smoke Alarm" },
+    { "id": "54393184", "code": "A8", "title": "Casa Medusa", "reason": "Only 4 BRs w/ futons/bunk, 5 perimeter cameras, no loud music" },
+    { "id": "43319148", "code": "A2", "title": "Private Villa Pool Spa", "reason": "Only 3 enclosed BRs (open upstairs) + full yard cameras" },
+    { "id": "12138180", "code": "A3", "title": "casa loma dorada", "reason": "Only 6 beds for 9 guys + $395/nt real weekend rate" },
+    { "id": "603104374234682856", "code": "A4", "title": "Casa Rosa Margarita", "reason": "Only 7 beds, false pool match, no AC/heat/smoke alarm" },
+    { "id": "19872436", "code": "B2", "title": "Casa De Los Santos", "reason": "Only 7 beds + raw Hot Water: False" },
+    { "id": "763268050686648208", "code": "B3", "title": "Black Diamond Villa", "reason": "Only 7 beds, false pool match, shared hot tub" },
+    { "id": "34364790", "code": "R1", "title": "Hacienda Casa Blanca", "reason": "$35/hr extra jacuzzi charge + $350 music permit" },
+    { "id": "3471648", "code": "R2", "title": "Rosarito Beach Front", "reason": "Storm-collapsed lower deck, $40/guest/day >6, $500 fines" }
+  ],
+  "budget_per_dad_9_guys_usd": {
+    "value_tier": { "lodging": "165-235", "sprinter": "140-170", "fishing": "145-155", "chef": "85-95", "restaurant": "60-80", "groceries": "85", "total": "680-820" },
+    "mid_plus_tier": { "lodging": "300-360", "sprinter": "190-250", "fishing": "145-155", "chef": "105-120", "restaurant": "130-150", "groceries": "115", "total": "985-1150" }
+  }
+}
