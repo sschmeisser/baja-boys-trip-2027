@@ -279,8 +279,13 @@ thead th { background: var(--navy); color: #fff; font-weight: 700; }
 }
 .invoice-head h3 { margin: 0; font-size: 1.05rem; }
 .invoice-meta { font-size: 0.8rem; color: #cbd5e1; }
-.invoice-table th, .invoice-table td { padding: 0.6rem 0.75rem; }
+.invoice-table th, .invoice-table td { padding: 0.52rem 0.55rem; font-size: 0.82rem; }
 .invoice-table .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+@media (max-width: 560px) {
+  .invoice-table th, .invoice-table td { padding: 0.48rem 0.4rem; font-size: 0.76rem; }
+  .invoice-table .num { white-space: normal; }
+  .invoice-sub { font-size: 0.71rem; }
+}
 .invoice-sub { display: block; font-size: 0.78rem; color: var(--ink-muted); font-weight: 400; }
 .invoice-section-row td {
   background: var(--surface-alt); font-size: 0.76rem; font-weight: 800;
