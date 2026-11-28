@@ -14,13 +14,13 @@ Real del Mar Ocean-View Estate (24/7 gated, 20m south of PedEast)
 • HDTV (Apple TV / Cable / Streaming) + Bluetooth sound system for Playoffs
 
 The Playbook:
-• Thu Apr 15: Fly into SAN (I've got 1-2 IHG suites on points + Ben's house in SD; Chris & Omar park free at Ben's)
-• Fri Apr 16: 9:30 AM rally -> Walk PedEast w/ Stefan & Chris -> 3 quick Ubers (~$15-$20/car, 20m) to the house + grill/pool table night
-• Sat Apr 17: Private 14-16p Sprinter van ONLY for fishing day -> Sergio's 50-ft 12-pack charter (7 Niners vs 2 Raiders yellowtail jackpot) -> NBA Playoffs -> Private Catch-and-Cook Chef at our kiosk bar
+• Thu Apr 15: Fly into SAN or drive down (we're booking nearby IHG rooms on points once Ben confirms his neighborhood so Thursday night is together)
+• Fri Apr 16: 9:15 AM rally -> Walk PedEast together -> 3 quick Ubers (~$13-$15/car, 20 min) to the house + grill/pool table night
+• Sat Apr 17: Private Sprinter van (~6:15 AM) -> Sergio's 50-ft boat out of Ensenada -> NBA/NHL Playoffs -> Private Catch-and-Cook Chef at our kiosk bar
 • Sun Apr 18: Local surf via Uber at K-38 / Rosarito (rent boards & wetsuits locally — NO airline board bags) -> Playoffs -> Early dinner at Manzanilla
-• Mon Apr 19: Chill morning -> Ubers 20m to PedEast -> flights >= 3:30 PM
+• Mon Apr 19: 10:30 AM Ubers 20 min to PedEast -> flights >= 3:30 PM
 
-Cost: ~$970-$1,145 Shared Baja Pot on Splitwise + flights (~$180-$360)
+Cost: ~$985-$1,154 Shared Group Pot on Splitwise ($0 Thu hotel on points comp) + flights (~$178-$358)
 
 Check your exact nonstop flights, PedEast border walkthrough & room details here:
 https://sschmeisser.github.io/baja-boys-trip-2027/

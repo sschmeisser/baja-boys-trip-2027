@@ -64,20 +64,23 @@
   "budget_per_dad_9_guys_usd": {
     "part_a_shared_baja_pot_splitwise": {
       "real_del_mar_house_est_w_tax": "420-445",
-      "transport_sat_fishing_sprinter_plus_trip_ubers": "95-145",
+      "sat_fishing_sprinter_only": "40-65",
+      "sd_border_ubers_us_side": "17-24",
+      "tijuana_rosarito_short_ubers_mx_rates": "14-19",
+      "sunday_ensenada_dinner_ubers": "39-46",
       "fishing_sergios_12pack_all_in": "170-185",
       "private_chef_catch_and_cook": "95-120",
       "manzanilla_dinner": "70-105",
       "costco_bar_mixers_steaks_ice": "120-145",
-      "subtotal": "970-1145"
+      "subtotal": "985-1154"
     },
     "part_b_individual_travel": {
       "la_sd_drivers": "30-60",
-      "flyers_with_ihg_pts": "180-360 (+park/Uber)"
+      "flyers_with_ihg_pts": "178-358 (+30-60 home airport/Thu dinner)"
     },
     "true_door_to_door_total": {
-      "drivers": "1000-1205",
-      "flyers": "1165-1525"
+      "drivers": "1015-1215",
+      "flyers": "1195-1575"
     }
   },
   "live_site_url": "https://sschmeisser.github.io/baja-boys-trip-2027/"

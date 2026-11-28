@@ -43,22 +43,24 @@
 ### Part A: Shared Baja Pot (Settled via Splitwise — 9 Dads)
 | Expense Component | Estimated Range (Per Dad / 9 Guys) |
 | :--- | :---: |
-| **Real del Mar Estate (3 nts `$3,345` live + est. ~20% MX taxes)** | **$420 – $445** |
-| **Transport (Sat-Only 14–16p Fishing Sprinter + All Border/Local Ubers)** | **$95 – $145** |
+| **Real del Mar Estate (3 nts `$3,345` + est. ~13–20% MX tax)** | **$420 – $445** |
+| **Sat-Only 14–16p Fishing Sprinter (Real del Mar ↔ Ensenada)** | **$40 – $65** |
+| **San Diego Border Ubers (US side Uber XLs ↔ PedEast RT)** | **$17 – $24** |
+| **Tijuana & Rosarito Ubers (`~$13–$15/car` PedEast↔House + Costco/K-38)** | **$14 – $19** |
+| **Sunday Ensenada Ubers (House ↔ Manzanilla RT @ `~$58–$68/car/way`)** | **$39 – $46** |
 | **Fishing (Sergio's 12-Pack + license + rod + tip + fillet)** | **$170 – $185** |
 | **Private Chef (`Arcel's` Catch-and-Cook at kiosk + tip)** | $95 – $120 |
 | **Manzanilla Early Dinner (Sunday Harbor)** | $70 – $105 |
 | **Costco / Rosarito Bar Stock, Mixers, Steaks, Grill & Ice** | $120 – $145 |
-| **Subtotal: Shared Baja Pot (Splitwise)** | **`~$970 – $1,145 / dad`** |
+| **Subtotal: Shared Baja Pot (Splitwise)** | **`~$985 – $1,154 / guy`** |
 
 ### Part B: Individual Travel & Extras (Out-of-Pocket)
-| Expense Component | Estimated Range (Per Dad) |
+| Expense Component | Estimated Range (Per Guy) |
 | :--- | :---: |
-| **Flights (Thu Apr 15 → Mon Apr 19 SAN nonstops, carry-on only)** | $180 – $360 |
-| **Thu San Diego Lodging (Ben's + IHG Suites on Stefan's Points)** | **$0** *(points + Ben's)* |
-| **Thu SD Dinner/Drinks, Airport Ubers / Parking & Local Surf Rental** | $45 – $95 *(or $30–$60 drivers)* |
-| **Subtotal: Individual Travel & Extras** | **`~$30 – $60` (LA/SD Drivers)** or **`~$180 – $360 (+park/Uber)` (Flyers)** |
+| **Flights (Thu Apr 15 → Mon Apr 19 SAN nonstops, carry-on only)** | $178 – $358 |
+| **Thu San Diego Lodging (IHG near Ben's covered on Stefan's points)** | **$0** *(comp/points)* |
+| **Home Airport Ubers/Parking or SoCal Gas + Thu Dinner/Surf Rental** | $30 – $60+ |
 
 ### True All-In Door-to-Door Estimate
-- **LA / SD Drivers (Carpooling from SoCal, `$0` parking at Ben's):** **`~$1,000 – $1,205 / dad`**
-- **Flyers (SAN Nonstops + Thu IHG Points + Zero Airline Board Bags):** **`~$1,165 – $1,525 / dad`**
+- **LA / SD Drivers:** **`~$1,015 – $1,215 / guy`**
+- **Flyers (SAN Nonstops + Thu IHG Points Comp):** **`~$1,195 – $1,575 / guy`**
