@@ -1,11 +1,15 @@
-# Activities, Dining, Itinerary & 9-Dad Budget
+# Activities, Dining, Itinerary & 9-Guy Budget
 
-## 1. Sportfishing (Saturday Morning — 9 Anglers, 49ers vs. Raiders Jackpot)
-- **Top Pick — Sergio's Sportfishing (Ensenada Harbor):**
-  - **Private 12-Pack (50-ft Cruiser):** **~$1,000 weekend** for 6-hr local charter (`~$111/dad` for 9 guys). *(Explicitly instructed to request a **7:30–8:00 AM departure** for human wake-up balance, or 6:30 AM only if captain requires — with mandatory Friday-night hydration/Dramamine prep. Note: staying in Puerto Nuevo `B4` carries a **4:45–5:00 AM wake-up penalty**).*
-  - **Extras:** Mexican fishing license **~$22/pp**, rod rental **~$20/pp**, **18–22% crew tip**, plus **$5–$10/fish dockside harbor cleaning/filleting** so we bring chilled fresh fillets straight back to cook at the house! Fishing total: **`~$170–$185/guy`**.
+## 1. Sportfishing (Saturday Morning — 9 Anglers, Single Private Boat)
+- **Top Pick — Sergio's Sportfishing (Ensenada Harbor, `sergiosfishing.com`):**
+  - **Private 12-Pack (50-ft Cruiser):** **`$1,000` Sat 6-hr** (*adjustable 7:30–8:00/9:00 AM start*) or **`$1,200` Sat 9-hr Local** (6:00 AM–3:00 PM). Includes enclosed cabin, marine restroom, galley/BYOB coolers, captain/crew, **rods, reels, tackle & live bait**. *(55-ft 15-Pack *El Cazador* runs `$1,400` Sat Local for extra rail space/showers.)*
+  - **Extras (Pay USD Cash at Harbor):** Mexican fishing license **`~$20/pp`** at check-in, CONANP Todos Santos Biosphere wristband **`~$0–$15/pp`**, **18–20% crew tip**, plus **`$5–$10/guy`** heavy dockside filleting/ice/bags for cooking at the house! Fishing total: **`~$156–$185/guy`** (`6-hr`) or `~$182–$205/guy` (`9-hr Local`).
+  - **Competitors Audited & Ruled Out:**
+    - *Popotla / Rosarito pangas (20–25m away):* Open 20–23' beach-launched pangas (`$200–$300/panga`), max 3/boat (splits crew into 3 boats), **no restroom/cabin**, high April surf-launch cancellation risk.
+    - *Charro/No Limitz, It's 4 Reels, Mara's, Gamefisher:* Capped at 4–8 anglers max (cannot take 9 on 1 boat).
+    - *Pila's Azteca III (54' 12-pack):* `$1,500+` (`+$300–$500` above Sergio's). *Sammy's (`$1,150`):* strict 5 AM start (~3:45 AM Real del Mar pickup), unverified boat head.
+    - *San Diego (Seaforth / H&M 25–55p half-day charter):* `$3,000–$3,565` base (`~$473–$623/guy` all-in, 2.5–3× cost).
   - **April Species:** Spring **Yellowtail** (8–25 lbs, Todos Santos Island / kelp lines / live bait & yo-yo iron), rockcod, lingcod, California halibut.
-- *(Alternative: **Vonny's Fleet** in Punta Banda runs 1–3 angler beach-launched pangas ~$150–$250/panga — would require 3–4 pangas + 40–60 min 6 AM drive around the bay from Ensenada/El Sauzal.)*
 
 ---
 
@@ -42,9 +46,9 @@
 | **Sat-Only Fishing Charter Van (Local 12–15p Hiace w/ Driver)** | **$27 – $40** |
 | **San Diego Border Ubers (US side Uber XLs ↔ San Ysidro RT)** | **$17 – $24** |
 | **Tijuana & Rosarito Ubers (`~$13–$15/car` Border↔House + Costco/K-38)** | **$14 – $19** |
-| **Fishing (Sergio's 50-ft Boat + license + rod + tip + harbor fillet)** | **$170 – $185** |
+| **Fishing (Sergio's 50-ft Boat, rods & bait incl. + lic + CONANP + tip + fillet)** | **$156 – $185** |
 | **Costco / Rosarito Grill, DIY Catch-and-Cook, Wood Oven, Bar Stock & Ice** | $140 – $170 |
-| **Subtotal: Shared Baja Pot (Venmo / Cash)** | **`~$578 – $661 / guy`** |
+| **Subtotal: Shared Baja Pot (Venmo / Cash)** | **`~$564 – $661 / guy`** |
 
 ### Part B: Individual Travel & Extras (Out-of-Pocket)
 | Expense Component | Estimated Range (Per Guy) |
@@ -54,5 +58,5 @@
 | **Home Airport Ubers/Parking or SoCal Gas + Thu Dinner/Surf Rental** | $30 – $60+ |
 
 ### True All-In Door-to-Door Estimate
-- **LA / SD Drivers:** **`~$608 – $721 / guy`**
-- **Flyers (SAN Nonstops):** **`~$785 – $1,080 / guy`**
+- **LA / SD Drivers:** **`~$594 – $721 / guy`**
+- **Flyers (SAN Nonstops):** **`~$772 – $1,080 / guy`**

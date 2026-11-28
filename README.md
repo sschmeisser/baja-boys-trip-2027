@@ -12,7 +12,7 @@ Self-contained planning workspace for our locked 9-dad Baja California trip (**T
 - **Border & Transport:** Walk **San Ysidro border (PedEast)** together → **3 quick Ubers (`~$13–$15/car`, 20 min)** to Real del Mar; **local 12–15 pax Toyota Hiace charter van (`~$243–$360` RT w/ driver)** strictly for Saturday's Ensenada fishing trip.
 - **Fishing & Surf:** Saturday **Sergio's 50-ft cruiser** out of Ensenada Harbor w/ **dockside harbor fish cleaning & filleting**; 2–4 surfers take Ubers to K-38/Rosarito and rent boards/4-3mm/booties locally.
 - **Dining:** DIY Catch-and-Cook Saturday + BBQ grill & wood-burning oven Sunday right at our kiosk bar (all meals cooked at the house).
-- **Settlement:** Stefan floats upfront bookings and everyone settles afterward via **Venmo or cash (`~$578–$661/guy` net shared after itemized credits)**.
+- **Settlement:** Stefan floats upfront bookings and everyone settles afterward via **Venmo or cash (`~$564–$661/guy` net shared after itemized credits)**.
 
 ## Next Action Checklist
 1. [ ] Stefan shares https://sschmeisser.github.io/baja-boys-trip-2027/ with the guys to confirm Apr 15–19 & verify everyone holds an **unexpired US Passport Book** through Oct 2027.

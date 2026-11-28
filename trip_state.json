@@ -66,17 +66,17 @@
       "sat_fishing_van_local_hiace_only": "27-40 (~$243-$360 total vs $684-$995 tourist Sprinter)",
       "sd_border_ubers_us_side": "17-24",
       "tijuana_rosarito_short_ubers_mx_rates": "14-19",
-      "fishing_sergios_50ft_boat_all_in_with_filleting": "170-185",
+      "fishing_sergios_50ft_boat_all_in_with_filleting": "156-185 (rods & live bait incl; +lic/island band/tip/filleting)",
       "costco_grill_bar_provisioning_fri_to_sun": "140-170",
-      "subtotal": "578-661"
+      "subtotal": "564-661"
     },
     "part_b_individual_travel": {
       "la_sd_drivers": "30-60",
       "flyers_with_ihg_pts": "178-358 (+30-60 home airport/Thu dinner)"
     },
     "true_door_to_door_total": {
-      "drivers": "608-721",
-      "flyers": "785-1080"
+      "drivers": "594-721",
+      "flyers": "772-1080"
     }
   },
   "live_site_url": "https://sschmeisser.github.io/baja-boys-trip-2027/"

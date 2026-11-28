@@ -20,7 +20,7 @@ The Playbook:
 • Sun Apr 18: Local surf via Uber at K-38 / Rosarito (rent boards & wetsuits locally — NO airline board bags) -> Playoffs -> Grill & wood-oven dinner at the house
 • Mon Apr 19: 10:30 AM Ubers 20 min back to San Ysidro border -> flights >= 3:30 PM
 
-Est. Cost: ~$578-$661/guy shared (Venmo or cash after the trip — see full itemized breakdown on the site) + flights (~$178-$358)
+Est. Cost: ~$564-$661/guy shared (Venmo or cash after the trip — see full itemized breakdown on the site) + flights (~$178-$358)
 
 Check your exact nonstop flights, PedEast border walkthrough & room details here:
 https://sschmeisser.github.io/baja-boys-trip-2027/
