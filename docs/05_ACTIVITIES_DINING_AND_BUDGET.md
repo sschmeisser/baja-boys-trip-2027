@@ -47,8 +47,8 @@
 | **San Diego Border Ubers (US side Uber XLs ↔ San Ysidro RT)** | **$17 – $24** |
 | **Tijuana & Rosarito Ubers (`~$13–$15/car` Border↔House + Costco/K-38)** | **$14 – $19** |
 | **Fishing (Sergio's 50-ft Boat, rods & bait incl. + lic + CONANP + tip + fillet)** | **$156 – $185** |
-| **Costco / Rosarito Grill, DIY Catch-and-Cook, Wood Oven, Bar Stock & Ice** | $140 – $170 |
-| **Subtotal: Shared Baja Pot (Venmo / Cash)** | **`~$564 – $661 / guy`** |
+| **Costco TJ / Rosarito Grill, DIY Catch-and-Cook, Wood Oven, Bar Stock & Ice (MX Rates)** | $80 – $110 |
+| **Subtotal: Shared Baja Pot (Venmo / Cash)** | **`~$504 – $601 / guy`** |
 
 ### Part B: Individual Travel & Extras (Out-of-Pocket)
 | Expense Component | Estimated Range (Per Guy) |
@@ -58,5 +58,5 @@
 | **Home Airport Ubers/Parking or SoCal Gas + Thu Dinner/Surf Rental** | $30 – $60+ |
 
 ### True All-In Door-to-Door Estimate
-- **LA / SD Drivers:** **`~$594 – $721 / guy`**
-- **Flyers (SAN Nonstops):** **`~$772 – $1,080 / guy`**
+- **LA / SD Drivers:** **`~$534 – $661 / guy`**
+- **Flyers (SAN Nonstops):** **`~$712 – $1,019 / guy`**
