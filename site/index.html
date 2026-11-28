@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#0b2239">
   <title>Baja Boys Trip 2027 · Apr 15–19</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌊</text></svg>">
-  <meta name="description" content="9 Dads · Real del Mar Ocean-View Estate · Pool Table, Kiosk Bar, Yellowtail Charter, PedEast Guide &amp; Flights.">
+  <meta name="description" content="9 Guys · San Diego Meetup, PedEast Crossing, Real del Mar Ocean-View Estate, Ensenada Fishing &amp; Surf.">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -16,124 +16,45 @@
   <header class="hero">
     <div class="hero-inner">
       <div class="eyebrow-row">
-        <span class="pill pill-accent">LOCKED · Thu Apr 15 – Mon Apr 19, 2027</span>
-        <span class="pill">9 Dads · 7 Niners vs. 2 Raiders</span>
+        <span class="pill pill-accent">Thu Apr 15 – Mon Apr 19, 2027</span>
+        <span class="pill">9 Guys · San Diego → Rosarito → Ensenada</span>
       </div>
-      <h1>Four Days. Real del Mar.<br>Pool Table, Kiosk Bar &amp; Yellowtail.</h1>
+      <h1>Four Days in Baja.<br>House, Fishing, Surf &amp; Bar.</h1>
       <p class="hero-sub">
-        Meet in San Diego Thursday, walk <strong>PedEast</strong> Friday morning, hop in <strong>3 Ubers (20 min)</strong> to our ocean-view estate, and charter a Sprinter Saturday for Ensenada fishing.
+        Fly or drive into San Diego Thursday for dinner together, walk across the border Friday morning into our Real del Mar ocean-view estate, fish Ensenada Saturday, surf Sunday, and head home Monday afternoon.
       </p>
 
-      <dl class="hero-stats" aria-label="Trip snapshot">
-        <div><dt>House</dt><dd>Real del Mar (20m to border)</dd></div>
-        <div><dt>Perks</dt><dd>Pool Table · Kiosk Bar · Hot Tub</dd></div>
-        <div><dt>Sat Boat</dt><dd>Sergio's 50-ft 12-Pack</dd></div>
-        <div><dt>Est. Pot</dt><dd>~$970–$1,145 + flight</dd></div>
+      <dl class="hero-stats" aria-label="Trip highlights">
+        <div><dt>Thu Night</dt><dd>San Diego Hang w/ Crew</dd></div>
+        <div><dt>Fri–Mon Base</dt><dd>Real del Mar (20 min to Border)</dd></div>
+        <div><dt>In the House</dt><dd>Pool Table · Kiosk Bar · Hot Tub</dd></div>
+        <div><dt>Sat Charter</dt><dd>Sergio's 50-ft Cruiser</dd></div>
       </dl>
 
       <div class="hero-cta-row">
-        <a class="btn btn-primary" href="#your-path">Your Flights</a>
-        <a class="btn btn-ghost" href="#house">Photos &amp; Map</a>
+        <a class="btn btn-primary" href="#your-path">Your Travel Plan</a>
+        <a class="btn btn-ghost" href="#house">See the House</a>
       </div>
     </div>
   </header>
 
-  <nav class="sticky-nav" aria-label="Sections">
+  <nav class="sticky-nav" aria-label="Trip sections">
     <div class="nav-scroller">
-      <a href="#house">Photos &amp; House</a>
-      <a href="#map-section">Trip Map</a>
-      <a href="#your-path">Your Flights</a>
-      <a href="#itinerary">4-Day Plan</a>
-      <a href="#budget">Cost &amp; Prep</a>
+      <a href="#your-path">1. Getting There</a>
+      <a href="#house">2. The House</a>
+      <a href="#map-section">3. Map</a>
+      <a href="#story">4. The Story</a>
+      <a href="#invoice">5. Invoice &amp; Pack</a>
     </div>
   </nav>
 
   <main id="main" class="container">
-    <!-- 1. PHOTOS & LOCKED HOUSE -->
-    <section id="house" class="section">
-      <div class="section-head">
-        <p class="kicker">Apr 16–19 · Real del Mar Gated Estate</p>
-        <h2>The House: Photos &amp; Setup</h2>
-        <p class="section-lead">Tap any photo to zoom · 5 BR / 11 beds / 3.5 BA · 4.97★ · $3,345 live 3-nt (+ MX tax).</p>
-      </div>
-
-      <div class="gallery-strip" role="region" aria-label="House photos">
-        <button type="button" class="photo-tile" data-full="img/pool-table.jpg" data-cap="Pool Table w/ Ocean Views">
-          <img src="img/pool-table.jpg" alt="Indoor pool table overlooking canyon and ocean windows" loading="eager">
-          <span class="photo-cap">Pool Table · Ocean View</span>
-        </button>
-        <button type="button" class="photo-tile" data-full="img/kiosk-bar.jpg" data-cap="Outdoor Cocktail Kiosk Bar, BBQ, Wood Oven & Fire Pit">
-          <img src="img/kiosk-bar.jpg" alt="Outdoor tiled cocktail kiosk bar and fire pit" loading="eager">
-          <span class="photo-cap">Cocktail Kiosk Bar</span>
-        </button>
-        <button type="button" class="photo-tile" data-full="img/hot-tub.jpg" data-cap="24-Hour Private Hot Tub overlooking Real del Mar canyon">
-          <img src="img/hot-tub.jpg" alt="Outdoor private hot tub with string lights" loading="lazy">
-          <span class="photo-cap">24h Private Hot Tub</span>
-        </button>
-        <button type="button" class="photo-tile" data-full="img/hero-terrace.jpg" data-cap="Pacific Ocean Sunset Terrace">
-          <img src="img/hero-terrace.jpg" alt="Sunset over the ocean from the backyard patio" loading="lazy">
-          <span class="photo-cap">Sunset Patio</span>
-        </button>
-        <button type="button" class="photo-tile" data-full="img/tv-lounge.jpg" data-cap="Playoffs Lounge · Apple TV, Cable, Streaming & Fireplace">
-          <img src="img/tv-lounge.jpg" alt="Living room with large wall-mounted TV and stone fireplace" loading="lazy">
-          <span class="photo-cap">Playoffs TV Lounge</span>
-        </button>
-        <button type="button" class="photo-tile" data-full="img/living-room.jpg" data-cap="Main Living Room w/ Wrap-Around Couch">
-          <img src="img/living-room.jpg" alt="Bright main living room with sectional sofa" loading="lazy">
-          <span class="photo-cap">Main Living Room</span>
-        </button>
-        <button type="button" class="photo-tile" data-full="img/kitchen-bar.jpg" data-cap="Full Chef Kitchen & Island Bar">
-          <img src="img/kitchen-bar.jpg" alt="Kitchen island bar with red stools" loading="lazy">
-          <span class="photo-cap">Kitchen &amp; Island Bar</span>
-        </button>
-        <button type="button" class="photo-tile" data-full="img/estate-view.jpg" data-cap="24/7 Guard-Gated Estate · 20 min South of PedEast">
-          <img src="img/estate-view.jpg" alt="Aerial view of the gated ocean-view villa" loading="lazy">
-          <span class="photo-cap">Gated Compound</span>
-        </button>
-      </div>
-
-      <article class="card">
-        <ul class="clean-list">
-          <li><strong>Games &amp; Outdoor Setup:</strong> Pool table, mini golf, 24h hot tub, fire pit, kiosk bar (sink, BBQ &amp; wood oven), Apple TV / Cable + Bluetooth sound.</li>
-          <li><strong>Sleeps 9 Cleanly (11 Beds):</strong> 3 upstairs bedrooms (Master Queen + sofa bed; BR #2 Double; BR #3 Double) + 2 downstairs bunk/twin rooms (3 beds + 4 beds).</li>
-          <li><strong>Good to Know:</strong> 3.5 baths (coordinate morning showers), 24/7 security gate, quiet hours at night, no live music.</li>
-        </ul>
-        <footer>
-          <a class="btn btn-small" href="https://www.airbnb.com/rooms/776948512391848224?adults=9&check_in=2027-04-16&check_out=2027-04-19" target="_blank" rel="noopener noreferrer">Open Airbnb Listing ↗</a>
-        </footer>
-      </article>
-    </section>
-
-    <!-- 2. INTERACTIVE MAP -->
-    <section id="map-section" class="section">
-      <div class="section-head">
-        <p class="kicker">20 Min From Border · 60 Min to Ensenada Boat</p>
-        <h2>Trip Map: San Diego → Real del Mar → Ensenada</h2>
-        <p class="section-lead">House is 20 min south of PedEast — Ubers handle all border hops. Private Sprinter runs Saturday only (~6:15 AM) for the fishing charter.</p>
-      </div>
-
-      <div class="map-controls" role="group" aria-label="Zoom map to trip leg">
-        <button type="button" class="map-chip" data-view="all" aria-pressed="true">Full Baja Coast</button>
-        <button type="button" class="map-chip" data-view="border" aria-pressed="false">SD → Border → House (20m)</button>
-        <button type="button" class="map-chip" data-view="boat" aria-pressed="false">Sat Boat Run (60m)</button>
-      </div>
-
-      <div id="trip-map" class="trip-map" aria-label="Interactive route map from San Diego to Real del Mar and Ensenada"></div>
-
-      <div class="map-legend">
-        <div class="legend-item"><span class="legend-dot" style="background:#0b2239"></span><strong>Thu SD:</strong> Ben's house + Stefan's IHG suites</div>
-        <div class="legend-item"><span class="legend-dot" style="background:#0f766e"></span><strong>Fri/Mon:</strong> Walk PedEast → 3 Ubers (~$15–$20/car)</div>
-        <div class="legend-item"><span class="legend-dot" style="background:#d95d24"></span><strong>Sat Only:</strong> ~6:15 AM Sprinter → Sergio's Boat</div>
-        <div class="legend-item"><span class="legend-dot" style="background:#b45309"></span><strong>Sun:</strong> Ubers → K-38 Surf &amp; Manzanilla</div>
-      </div>
-    </section>
-
-    <!-- 3. FLIGHTS & PERSONALIZED ROUTE -->
+    <!-- 1. GETTING THERE (FLIGHTS + THU SD) -->
     <section id="your-path" class="section">
       <div class="section-head">
-        <p class="kicker">Actual Apr 15 &amp; Apr 19 Nonstops</p>
-        <h2>Tap Your Name: Flights &amp; Route</h2>
-        <p class="section-lead">Scheduled nonstop fares checked Nov 27, 2026 + how you get to Friday morning's PedEast walk.</p>
+        <p class="kicker">Step 1 · Leaving Home (Thu Apr 15 &amp; Mon Apr 19)</p>
+        <h2>Tap Your Name: Flights &amp; San Diego Arrival</h2>
+        <p class="section-lead">Tap your name for scheduled nonstop flight options into SAN and how we meet up in San Diego before Friday's border walk.</p>
       </div>
 
       <div class="crew-selector" role="group" aria-label="Select a traveler">
@@ -149,36 +70,36 @@
       <article id="route-panel" class="card route-card" aria-live="polite">
         <header class="route-header">
           <div>
-            <span class="team-badge team-niners" id="route-team">49ers</span>
+            <span class="origin-badge" id="route-badge">Bay Area · SJC</span>
             <h3 id="route-name">Stefan · San Jose (SJC → SAN)</h3>
           </div>
-          <span class="route-tag" id="route-airport">~$288 RT · T1 (SW) or T2 (AK)</span>
+          <span class="route-tag" id="route-airport">T1 (Southwest) · T2 (Alaska)</span>
         </header>
         <div class="flight-box" id="route-flights">
-          <p><strong>Thu Apr 15:</strong> <code>1:35p</code> SW ($144) · <code>2:46p</code> AK ($144) · <em>After work:</em> <code>6:59p</code> AK ($144) · <code>7:10p</code> SW ($144) · <code>7:59p</code> AK ($144)</p>
-          <p><strong>Mon Apr 19 (≥ 3:30p):</strong> <code>3:34p</code> AK ($144) · <code>4:35p</code> SW ($144) · <code>5:11p</code> AK ($144) · <code>6:35p</code> SW ($144)</p>
+          <p><strong>Thu Apr 15:</strong> <code>1:35p</code> SW · <code>2:46p</code> AK · <em>Evening:</em> <code>6:59p</code> AK · <code>7:10p</code> SW · <code>7:59p</code> AK</p>
+          <p><strong>Mon Apr 19 (≥ 3:30p):</strong> <code>3:34p</code> AK · <code>4:35p</code> SW · <code>5:11p</code> AK · <code>6:35p</code> SW</p>
         </div>
         <ol class="step-timeline" id="route-steps">
-          <li><strong>Thu:</strong> Fly SJC → SAN (~1.5h) w/ Bobby; crash at IHG suite (Stefan's points) or Ben's.</li>
-          <li><strong>Fri 9:15 AM:</strong> Share Uber XL w/ flyers to San Ysidro <strong>PedEast</strong> (~20m).</li>
-          <li><strong>Fri 9:45 AM:</strong> You &amp; Chris guide everyone through PedEast → 3 Ubers (~20m) to Real del Mar.</li>
+          <li><strong>Thu:</strong> Fly SJC → SAN (~1.5h) with Bobby and meet up at Ben's or our nearby IHG hotel for dinner and beers together.</li>
+          <li><strong>Fri 9:15 AM:</strong> Share Ubers to the <strong>San Ysidro PedEast</strong> pedestrian drop-off and meet Ben, Chris &amp; Omar outside the entrance.</li>
+          <li><strong>Fri ~9:45 AM:</strong> Walk across together, step one block past Farmacia Roma taxi stand, and grab 3 Ubers (~20 min) straight to the house.</li>
         </ol>
-        <p class="route-note" id="route-note"><strong>Carry-on only:</strong> Surfers rent boards locally at K-38—fits 3 guys + bags cleanly per Uber.</p>
+        <p class="route-note" id="route-note"><strong>Pack Light:</strong> Carry-on only—if you're surfing, boards, 4/3mm wetsuits, and booties are rented locally in Baja (just pack boardshorts/rashguard).</p>
       </article>
 
       <details class="card-accordion">
-        <summary>All 5 Cities Flight Table (Thu Apr 15 &amp; Mon Apr 19)</summary>
+        <summary>All 5 Cities Flight Timetable (Thu Apr 15 &amp; Mon Apr 19)</summary>
         <div class="accordion-body">
-          <div class="table-wrap" role="region" aria-label="Live flights table" tabindex="0">
+          <div class="table-wrap" role="region" aria-label="Nonstop flight schedules" tabindex="0">
             <table class="flights-table">
               <thead>
-                <tr><th>Crew / Airport</th><th>Thu Apr 15 Nonstops</th><th>Mon Apr 19 (≥ 3:30p)</th><th>RT Est.</th></tr>
+                <tr><th>Traveler / Hub</th><th>Thu Apr 15 Nonstops to SAN</th><th>Mon Apr 19 Safe Returns (≥ 3:30p)</th></tr>
               </thead>
               <tbody>
-                <tr><td><strong>Stefan &amp; Bobby</strong> · SJC</td><td>SW 1:35p · AK 2:46p · AK 6:59p · SW 7:10p</td><td>AK 3:34p · SW 4:35p · AK 5:11p · SW 6:35p</td><td><strong>~$288</strong></td></tr>
-                <tr><td><strong>Carlos</strong> · SMF / FAT</td><td>SMF: SW 1:30p, 4:55p, 7:40p · AK 5:03p<br>FAT: AK 4:28p · SW 5:10p · AK 6:45p</td><td>SMF: SW 4:10p, 5:45p · AK 4:18p, 5:59p<br>FAT: AK 4:40p, 7:00p</td><td><strong>~$268–$318</strong></td></tr>
-                <tr><td><strong>Craig &amp; Jimmy</strong> · BOI</td><td>SW 11:30a ($69) · SW 5:50p ($169) · AK 7:11p ($69)</td><td>AK 6:33p ($109) · SW 8:30p ($159)</td><td><strong>~$178–$328</strong></td></tr>
-                <tr><td><strong>Seamus</strong> · PDX</td><td>SW 1:25p, 4:05p · AK 2:37p, 5:46p, 8:31p</td><td>SW 3:45p · AK 4:18p, 6:10p</td><td><strong>~$358</strong></td></tr>
+                <tr><td><strong>Stefan &amp; Bobby</strong> · SJC</td><td>SW 1:35p · AK 2:46p · AK 6:59p · SW 7:10p · AK 7:59p</td><td>AK 3:34p · SW 4:35p · AK 5:11p · SW 6:35p</td></tr>
+                <tr><td><strong>Carlos</strong> · SMF / FAT</td><td>SMF: SW 1:30p, 4:55p, 7:40p · AK 5:03p<br>FAT: AK 4:28p · SW 5:10p · AK 6:45p</td><td>SMF: SW 4:10p, 5:45p · AK 4:18p, 5:59p<br>FAT: AK 4:40p, 7:00p</td></tr>
+                <tr><td><strong>Craig &amp; Jimmy</strong> · BOI</td><td>SW 11:30a · SW 5:50p · AK 7:11p</td><td>AK 6:33p · SW 8:30p</td></tr>
+                <tr><td><strong>Seamus</strong> · PDX</td><td>SW 1:25p, 4:05p · AK 2:37p, 5:46p, 8:31p</td><td>SW 3:45p · AK 4:18p, 6:10p</td></tr>
               </tbody>
             </table>
           </div>
@@ -186,101 +107,238 @@
       </details>
     </section>
 
-    <!-- 4. 4-DAY GAME PLAN & PEDEAST CHEAT SHEET -->
-    <section id="itinerary" class="section">
+    <!-- 2. THE HOUSE (PHOTOS & SPECS) -->
+    <section id="house" class="section">
       <div class="section-head">
-        <p class="kicker">Simple Playbook</p>
-        <h2>The 4-Day Game Plan</h2>
+        <p class="kicker">Step 2 · Our Home Base (Fri Apr 16 – Mon Apr 19)</p>
+        <h2>Real del Mar Ocean-View Estate</h2>
+        <p class="section-lead">Tap any photo to enlarge · 5 BR / 11 beds / 3.5 baths · 24/7 guard-gated community 20 minutes south of the border.</p>
       </div>
 
-      <div class="grid-cards two-col">
-        <article class="card">
-          <header><span class="pill">Thu Apr 15</span><h3>San Diego Staging</h3></header>
-          <p>Chris &amp; Omar park <strong>free at Ben's</strong> ($0). Flyers grab Ubers from SAN to Stefan's <strong>IHG points suites</strong> (Hotel Circle / South Bay) or Ben's for easy dinner &amp; beers.</p>
-        </article>
-        <article class="card">
-          <header><span class="pill">Fri Apr 16</span><h3>PedEast · 3 Ubers · Kiosk Night</h3></header>
-          <p>9:15 AM rally → walk <strong>PedEast</strong> → <strong>3 Ubers (~$15–$20/car, 20m)</strong> to Real del Mar (2 dads hit TJ Costco / Rosarito for bar stock). Steaks, wood oven, pool table &amp; hot tub.</p>
-        </article>
-        <article class="card">
-          <header><span class="pill pill-accent">Sat Apr 17</span><h3>Sprinter Boat Day · Chef</h3></header>
-          <p><strong>Private Sprinter (booked ONLY for Saturday)</strong> ~6:15 AM → <strong>Sergio's 50-ft 12-Pack</strong> (yellowtail jackpot!) → back for NBA Playoffs + Rosarito <strong>Catch-and-Cook Private Chef</strong>.</p>
-        </article>
-        <article class="card">
-          <header><span class="pill">Sun Apr 18</span><h3>Uber Surf · Playoffs · Manzanilla</h3></header>
-          <p>Morning Ubers to <strong>K-38</strong> surf (rent gear locally) → lazy afternoon pool table &amp; Playoffs → Uber Reserve south for early dinner at <strong>Manzanilla</strong>.</p>
-        </article>
+      <div class="gallery-strip" role="region" aria-label="House photos">
+        <button type="button" class="photo-tile" data-full="img/pool-table.jpg" data-cap="Pool Table overlooking the canyon & Pacific">
+          <img src="img/pool-table.jpg" alt="Indoor pool table by big ocean-view windows" loading="eager">
+          <span class="photo-cap">Pool Table · Ocean View</span>
+        </button>
+        <button type="button" class="photo-tile" data-full="img/kiosk-bar.jpg" data-cap="Outdoor Cocktail Kiosk Bar, BBQ, Wood Oven & Fire Pit">
+          <img src="img/kiosk-bar.jpg" alt="Outdoor cocktail kiosk bar and fire pit" loading="eager">
+          <span class="photo-cap">Cocktail Kiosk Bar</span>
+        </button>
+        <button type="button" class="photo-tile" data-full="img/hot-tub.jpg" data-cap="24-Hour Private Hot Tub overlooking Real del Mar">
+          <img src="img/hot-tub.jpg" alt="String-lit private hot tub overlooking canyon" loading="lazy">
+          <span class="photo-cap">24h Private Hot Tub</span>
+        </button>
+        <button type="button" class="photo-tile" data-full="img/hero-terrace.jpg" data-cap="Pacific Ocean Sunset Terrace">
+          <img src="img/hero-terrace.jpg" alt="Pacific sunset from backyard patio" loading="lazy">
+          <span class="photo-cap">Sunset Patio</span>
+        </button>
+        <button type="button" class="photo-tile" data-full="img/tv-lounge.jpg" data-cap="Playoffs Lounge · Apple TV, Cable, Streaming & Fireplace">
+          <img src="img/tv-lounge.jpg" alt="Living room with large wall-mounted TV and fireplace" loading="lazy">
+          <span class="photo-cap">Playoffs TV Lounge</span>
+        </button>
+        <button type="button" class="photo-tile" data-full="img/living-room.jpg" data-cap="Main Living Room w/ Wrap-Around Couch">
+          <img src="img/living-room.jpg" alt="Main living room with sectional sofa" loading="lazy">
+          <span class="photo-cap">Main Living Room</span>
+        </button>
+        <button type="button" class="photo-tile" data-full="img/kitchen-bar.jpg" data-cap="Full Chef Kitchen & Island Bar">
+          <img src="img/kitchen-bar.jpg" alt="Kitchen island bar with red stools" loading="lazy">
+          <span class="photo-cap">Kitchen &amp; Island Bar</span>
+        </button>
+        <button type="button" class="photo-tile" data-full="img/estate-view.jpg" data-cap="Real del Mar 24/7 Gated Compound">
+          <img src="img/estate-view.jpg" alt="Aerial view of the gated ocean-view villa" loading="lazy">
+          <span class="photo-cap">Gated Compound</span>
+        </button>
       </div>
 
-      <div class="callout">
-        <strong>Mon Apr 19:</strong> 10:30–11:00 AM Uber Reserve (20m) → PedEast (~15–45m walk) → SAN by ~1:00 PM for flights <strong>≥ 3:30 PM</strong>.
-      </div>
-
-      <details class="card-accordion">
-        <summary>First-Timer? 3-Step PedEast Border Cheat Sheet (Stefan &amp; Chris Lead)</summary>
-        <div class="accordion-body">
-          <div class="grid-cards two-col">
-            <div>
-              <p><strong>Going South (Fri ~9:45 AM):</strong></p>
-              <ol class="clean-list">
-                <li><strong>Pedestrian bridge only — not vehicle lanes:</strong> Follow Stefan &amp; Chris down the covered ramp to the PedEast crossing (open 24/7).</li>
-                <li><strong>Free FMM tourist stamp:</strong> Hand your Passport Book to the INM agent at the booth ($0 for stays ≤ 7 days) — keep the paper slip in your wallet the whole trip.</li>
-                <li><strong>Exit &amp; order Ubers:</strong> Walk one block past Farmacia Roma, step clear of border taxi touts, then open the Uber app — 3 cars take ~20 min to the house. Screenshot your driver's plate before you get in.</li>
-              </ol>
-            </div>
-            <div>
-              <p><strong>Coming North (Mon ~10:45 AM Uber, ~11:00 AM cross):</strong></p>
-              <ol class="clean-list">
-                <li><strong>Book Uber Reserve from the house by 10:30 AM:</strong> Ask for <em>El Chaparral / PedEast northbound</em> — drops right at the pedestrian entry (~20 min).</li>
-                <li><strong>Ready Lane vs. Standard:</strong> Passport Card or Global Entry → Ready Lane (faster). Passport Book only → Standard lane.</li>
-                <li><strong>After crossing — San Ysidro Transit Center:</strong> 2 Uber XLs to SAN (~30 min) or ride with Ben.</li>
-              </ol>
-            </div>
-          </div>
-        </div>
-      </details>
+      <article class="card">
+        <ul class="clean-list">
+          <li><strong>Hangout &amp; Games:</strong> Indoor pool table, mini golf, 24h private hot tub, fire pit, outdoor cocktail kiosk (bar, sink, BBQ grill &amp; wood oven), Apple TV / Cable + Bluetooth sound.</li>
+          <li><strong>Sleeping Setup (11 Beds across 5 BR):</strong> 3 upstairs bedrooms (Master Queen + sofa bed; BR #2 Double; BR #3 Double) + 2 downstairs bunk/twin rooms (3 beds + 4 beds).</li>
+          <li><strong>House Notes:</strong> 3.5 baths (coordinate morning showers before boat day), 24/7 guard gate, quiet hours at night, no live music.</li>
+        </ul>
+        <footer>
+          <a class="btn btn-small" href="https://www.airbnb.com/rooms/776948512391848224?adults=9&check_in=2027-04-16&check_out=2027-04-19" target="_blank" rel="noopener noreferrer">Open Airbnb Listing ↗</a>
+        </footer>
+      </article>
     </section>
 
-    <!-- 5. COST & PREP -->
-    <section id="budget" class="section">
+    <!-- 3. INTERACTIVE MAP -->
+    <section id="map-section" class="section">
       <div class="section-head">
-        <p class="kicker">Splitwise · No Surprises</p>
-        <h2>What It Costs &amp; What to Pack</h2>
-        <p class="section-lead">Stefan floats the big bookings &amp; settles on Splitwise. Skipping a multi-day van for Ubers saves <strong>~$850+</strong>.</p>
+        <p class="kicker">Step 3 · The Geography</p>
+        <h2>Interactive Route Map: San Diego → Baja → Home</h2>
+        <p class="section-lead">Our house sits just 20 minutes south of PedEast near Rosarito—close for fast border crossings, with a Saturday Sprinter run down to Ensenada Harbor.</p>
       </div>
 
-      <div class="grid-cards two-col">
-        <div class="table-wrap" role="region" aria-label="Per-dad budget" tabindex="0">
-          <table>
-            <thead><tr><th>Per-Dad Estimate (9 Guys)</th><th>Cost</th></tr></thead>
+      <div class="map-controls" role="group" aria-label="Zoom map to trip leg">
+        <button type="button" class="map-chip" data-view="all" aria-pressed="true">Full Trip Coast</button>
+        <button type="button" class="map-chip" data-view="border" aria-pressed="false">SD → Border → House (20 min)</button>
+        <button type="button" class="map-chip" data-view="boat" aria-pressed="false">House → Ensenada Boat (60 min)</button>
+      </div>
+
+      <div id="trip-map" class="trip-map" aria-label="Interactive route map from San Diego to Real del Mar and Ensenada"></div>
+
+      <div class="map-legend">
+        <div class="legend-item"><span class="legend-dot" style="background:#0b2239"></span><strong>Thu SD:</strong> Ben's house + nearby IHG hotel</div>
+        <div class="legend-item"><span class="legend-dot" style="background:#0f766e"></span><strong>Fri / Mon:</strong> Walk PedEast → Ubers (20 min)</div>
+        <div class="legend-item"><span class="legend-dot" style="background:#d95d24"></span><strong>Sat Boat:</strong> Sprinter ~6:15 AM → Ensenada Harbor</div>
+        <div class="legend-item"><span class="legend-dot" style="background:#b45309"></span><strong>Sun:</strong> Ubers → K-38 Surf &amp; Manzanilla</div>
+      </div>
+    </section>
+
+    <!-- 4. THE COMPLETE CHRONOLOGICAL STORY -->
+    <section id="story" class="section">
+      <div class="section-head">
+        <p class="kicker">Step 4 · Start to Finish</p>
+        <h2>How the Whole Weekend Goes Down</h2>
+        <p class="section-lead">From leaving your front door Thursday afternoon to rolling back home Monday.</p>
+      </div>
+
+      <div class="story-list">
+        <article class="story-chapter">
+          <h3>Thu Apr 15 · Arriving &amp; Hanging Out in San Diego</h3>
+          <p>Chris and Omar carpool down from LA and park their car at Ben's place for the weekend. Everyone else flies into SAN Thursday afternoon or evening. Once we confirm Ben's exact neighborhood, we'll book an IHG hotel right nearby on Stefan's points so the whole crew can meet up together for an easy dinner and beers.</p>
+        </article>
+
+        <article class="story-chapter story-highlight">
+          <h3>Fri Apr 16 · Walking Across &amp; Checking Into Real del Mar</h3>
+          <p>At 9:15 AM we grab Ubers down to the <strong>San Ysidro PedEast pedestrian entrance</strong> (open 24/7) and meet outside. We walk across into Mexico together as one group, pick up our free tourist slip (FMM) at the immigration counter inside the building, and keep that slip in our wallets. Outside, we walk <strong>one short block past the Farmacia Roma taxi stand</strong> (where Ubers can pick up cleanly), call 3 Ubers from a few phones (3 guys + bags per car), and ride 20 minutes down the coast to our estate (early bag drop / check-in arranged)—while two bag-free guys split off to Costco (US membership works) for steaks, tequila, beer, mixers, ice, and garrafón water. The rest of Friday is all house: cocktails at the kiosk bar, grill and wood oven, pool table, and hot tub.</p>
+        </article>
+
+        <article class="story-chapter story-highlight">
+          <h3>Sat Apr 17 · Private Van, Ensenada Fishing &amp; Backyard Chef</h3>
+          <p>A private Sprinter van picks us up at the house (~6:15 AM) for the scenic hour drive south down Highway 1D to Ensenada Harbor—grab quick coffee/breakfast at the house and toss water, beers, and snacks in a cooler for the ride. Bring your passport/FMM and a light morning jacket aboard <strong>Sergio's 50-ft cruiser</strong> (rods, tackle, and licenses are all set) for 6 hours chasing spring yellowtail and rockcod. After dockside fish cleaning, the van brings us straight back to the house for <strong>NBA/NHL Playoffs</strong> in the lounge, while our <strong>Private Chef</strong> fires up a catch-and-cook feast of fresh yellowtail and steaks right at the outdoor kiosk bar.</p>
+        </article>
+
+        <article class="story-chapter">
+          <h3>Sun Apr 18 · Morning Surf, House Chill &amp; Manzanilla Dinner</h3>
+          <p>Sleep in. Anyone surfing grabs a quick Uber down to K-38 or Rosarito to rent boards, 4/3mm wetsuits, and reef booties locally. Afternoon stays wide open at the house for the pool table, mini golf, hot tub, and Playoffs. Around 4:30 PM we take pre-booked Ubers (Uber Reserve) down to Ensenada Harbor for an early dinner at <strong>Manzanilla</strong> before heading back for our last night on the patio.</p>
+        </article>
+
+        <article class="story-chapter">
+          <h3>Mon Apr 19 · Crossing North &amp; Heading Home</h3>
+          <p>Easy 10:30 AM checkout—our pre-scheduled Ubers take us 20 minutes right back to the PedEast pedestrian entrance. We walk back into the US together (Passport Card / Global Entry holders breeze through Ready Lane; Passport Books go through Standard), grab Ubers up to SAN by ~1:00 PM for afternoon flights (3:30 PM or later — plenty of time for later flights to grab lunch in town first), and Chris &amp; Omar grab their car at Ben's for the drive back to LA.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. INVOICE-STYLE COST BREAKDOWN & TINY PACK LIST -->
+    <section id="invoice" class="section">
+      <div class="section-head">
+        <p class="kicker">Step 5 · The Numbers &amp; Essentials</p>
+        <h2>Trip Invoice Breakdown &amp; Pack List</h2>
+        <p class="section-lead">Stefan floats the big group bookings and settles everything cleanly in Splitwise afterward. Here is what the full door-to-door trip runs.</p>
+      </div>
+
+      <div class="invoice-card">
+        <div class="invoice-head">
+          <h3>BAJA BOYS TRIP 2027 · ESTIMATED INVOICE</h3>
+          <span class="invoice-meta">Apr 15–19, 2027 · 9 Guys · Splitwise ÷ 9</span>
+        </div>
+        <div class="table-wrap" style="border:none;border-radius:0;box-shadow:none;">
+          <table class="invoice-table">
+            <thead>
+              <tr>
+                <th>Line Item</th>
+                <th class="num">Group Est.</th>
+                <th class="num">Per Guy</th>
+              </tr>
+            </thead>
             <tbody>
-              <tr><td>Real del Mar 3 Nts ($3,345 + ~20% MX tax est.)</td><td><strong>~$420–$445</strong></td></tr>
-              <tr><td>Sat Boat Sprinter + All Border/Coast Ubers</td><td><strong>~$95–$145</strong></td></tr>
-              <tr><td>Sergio's 50-ft Boat + Lic + Rod + Tip + Fillet</td><td><strong>~$170–$185</strong></td></tr>
-              <tr><td>Private Chef Catch-and-Cook (+ tip)</td><td><strong>~$95–$120</strong></td></tr>
-              <tr><td>Manzanilla Sunday Dinner (+ tip)</td><td><strong>~$70–$105</strong></td></tr>
-              <tr><td>Costco / Bar Stock, Tequila, Beer, Steaks &amp; Ice</td><td><strong>~$120–$145</strong></td></tr>
-              <tr class="row-subtotal"><td><strong>Shared Baja Pot (Splitwise)</strong></td><td><strong>~$970–$1,145</strong></td></tr>
-              <tr class="row-total"><td><strong>Door-to-Door Total</strong> (Thu SD night free — Ben/IHG pts)</td><td><strong>~$1,000–$1,205</strong> drive<br><strong>~$1,165–$1,525</strong> fly</td></tr>
+              <tr class="invoice-section-row"><td colspan="3">Shared Group Expenses (Splitwise ÷ 9)</td></tr>
+              <tr>
+                <td>Real del Mar Ocean-View Estate (3 Nights)<span class="invoice-sub">$3,345 Airbnb subtotal + est. ~13–20% Mexico lodging/IVA tax</span></td>
+                <td class="num">~$3,780–$4,005</td>
+                <td class="num">~$420–$445</td>
+              </tr>
+              <tr>
+                <td>Saturday Fishing Charter Sprinter Van<span class="invoice-sub">Private 14–16 pax Sprinter RT (Real del Mar ↔ Ensenada Harbor + tip)</span></td>
+                <td class="num">~$360–$585</td>
+                <td class="num">~$40–$65</td>
+              </tr>
+              <tr>
+                <td>Border &amp; Coast Ubers (All Weekend)<span class="invoice-sub">SD ↔ PedEast, PedEast ↔ House RT, Costco, Sun Surf &amp; Dinner</span></td>
+                <td class="num">~$495–$720</td>
+                <td class="num">~$55–$80</td>
+              </tr>
+              <tr>
+                <td>Sergio's 50-ft Charter Boat (up to 12 pax)<span class="invoice-sub">Private 6-hr boat + MX license ($22) + rod ($20) + tip + filleting</span></td>
+                <td class="num">~$1,530–$1,665</td>
+                <td class="num">~$170–$185</td>
+              </tr>
+              <tr>
+                <td>Private Chef Catch-and-Cook Night<span class="invoice-sub">Saturday fish + ribeye/arrachera dinner at kiosk bar + 18–20% tip</span></td>
+                <td class="num">~$855–$1,080</td>
+                <td class="num">~$95–$120</td>
+              </tr>
+              <tr>
+                <td>Sunday Early Dinner at Manzanilla<span class="invoice-sub">Shared Baja-Med seafood, drinks, tax &amp; tip</span></td>
+                <td class="num">~$630–$945</td>
+                <td class="num">~$70–$105</td>
+              </tr>
+              <tr>
+                <td>Costco &amp; Bar Provisioning<span class="invoice-sub">Steaks, tequila, craft beer, mixers, bagged ice &amp; garrafón water</span></td>
+                <td class="num">~$1,080–$1,305</td>
+                <td class="num">~$120–$145</td>
+              </tr>
+              <tr class="row-subtotal">
+                <td>Shared Group Subtotal (Splitwise)</td>
+                <td class="num">~$8,730–$10,305</td>
+                <td class="num">~$970–$1,145</td>
+              </tr>
+
+              <tr class="invoice-section-row"><td colspan="3">Thursday San Diego Arrival &amp; Comp Credits (Apr 15)</td></tr>
+              <tr>
+                <td>Thursday SD Hotel near Ben's<span class="invoice-sub">IHG rooms for 6 flyers arriving Thu (est. retail rate)</span></td>
+                <td class="num">~$450–$540</td>
+                <td class="num">~$75–$90</td>
+              </tr>
+              <tr class="row-credit">
+                <td>CREDIT · Stefan's IHG Points Comp<span class="invoice-sub">Covered on points so flyers owe $0 for Thursday night hotel</span></td>
+                <td class="num">-$450 to -$540</td>
+                <td class="num">-$75 to -$90</td>
+              </tr>
+              <tr class="row-credit">
+                <td>CREDIT · Ben's House Car Staging<span class="invoice-sub">Free Thu–Mon parking in SD for LA drivers</span></td>
+                <td class="num">Comp</td>
+                <td class="num">$0 parking</td>
+              </tr>
+
+              <tr class="invoice-section-row"><td colspan="3">Individual Direct Travel (Out-of-Pocket)</td></tr>
+              <tr>
+                <td>Round-Trip Nonstop Flights to SAN<span class="invoice-sub">BOI ~$178–$328 · SMF ~$268 · SJC ~$288 · PDX ~$358 (carry-on only)</span></td>
+                <td class="num">Direct</td>
+                <td class="num">~$178–$358</td>
+              </tr>
+              <tr>
+                <td>Home Airport Ubers/Parking or SoCal Gas + Thu Dinner/Surf Rental</td>
+                <td class="num">Direct</td>
+                <td class="num">~$30–$60+</td>
+              </tr>
+
+              <tr class="row-total">
+                <td>Net Door-to-Door Estimated Total</td>
+                <td class="num">All-In</td>
+                <td class="num">~$1,000–$1,205 drive<br>~$1,180–$1,565 fly</td>
+              </tr>
             </tbody>
           </table>
         </div>
-
-        <article class="card">
-          <h3>4-Item Prep Checklist</h3>
-          <ul class="clean-list">
-            <li><strong>Passport Book:</strong> Must be unexpired through <strong>Oct 2027</strong> (bring Passport Card too if owned).</li>
-            <li><strong>Cash &amp; Phone:</strong> ~$150–$200 USD <strong>converted to pesos</strong> + MX data roaming on + offline Google Maps downloaded.</li>
-            <li><strong>Boat &amp; Belly Kit:</strong> Dramamine/Bonine, Liquid IV, Pepto/Imodium. <em>Sealed garrafón water &amp; bagged ice only.</em></li>
-            <li><strong>Carry-On Only:</strong> 2–4 surfers rent boards, 4/3mm wetsuits &amp; reef booties locally at K-38 / Rosarito.</li>
-          </ul>
-        </article>
       </div>
+
+      <article class="card">
+        <h3>3 Things to Bring</h3>
+        <ul class="clean-list">
+          <li><strong>Unexpired US Passport Book:</strong> Valid through <strong>Oct 2027</strong> (bring your Passport Card too if you have one for Ready Lane).</li>
+          <li><strong>Pesos Cash:</strong> Convert <strong>~$150–$200 USD</strong> to pesos before Friday for street tacos, boat tips, and tolls.</li>
+          <li><strong>Carry-On + Boat Kit:</strong> Pack Dramamine/Bonine and Liquid IV; stick to sealed garrafón water and bagged ice. Surfers pack boardshorts/rashguard and rent boards locally.</li>
+        </ul>
+      </article>
     </section>
   </main>
 
   <footer class="site-footer">
-    Baja Boys Trip 2027 · Apr 15–19 · Real del Mar &amp; Ensenada
+    Baja Boys Trip 2027 · Thu Apr 15 – Mon Apr 19 · San Diego · Real del Mar · Ensenada
   </footer>
 
   <dialog id="photo-modal" class="photo-modal" aria-label="Enlarged house photo">

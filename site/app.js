@@ -1,119 +1,112 @@
 const CREW_ROUTES = {
   stefan: {
+    badge: "Bay Area · SJC",
     name: "Stefan · San Jose (SJC → SAN)",
-    teamLabel: "49ers",
-    teamClass: "team-niners",
-    airport: "~$288 RT · T1 (SW) or T2 (AK)",
+    airport: "T1 (Southwest) · T2 (Alaska)",
     flightsHtml: `
-      <p><strong>Thu Apr 15:</strong> <code>1:35p</code> SW ($144) · <code>2:46p</code> AK ($144) · <em>After work:</em> <code>6:59p</code> AK ($144) · <code>7:10p</code> SW ($144) · <code>7:59p</code> AK ($144)</p>
-      <p><strong>Mon Apr 19 (≥ 3:30p):</strong> <code>3:34p</code> AK ($144) · <code>4:35p</code> SW ($144) · <code>5:11p</code> AK ($144) · <code>6:35p</code> SW ($144)</p>
+      <p><strong>Thu Apr 15:</strong> <code>1:35p</code> SW · <code>2:46p</code> AK · <em>Evening:</em> <code>6:59p</code> AK · <code>7:10p</code> SW · <code>7:59p</code> AK</p>
+      <p><strong>Mon Apr 19 (≥ 3:30p):</strong> <code>3:34p</code> AK · <code>4:35p</code> SW · <code>5:11p</code> AK · <code>6:35p</code> SW</p>
     `,
     steps: [
-      "<strong>Thu:</strong> Fly SJC → SAN (~1.5h) w/ Bobby; crash at IHG suite (Stefan's points) or Ben's.",
-      "<strong>Fri 9:15 AM:</strong> Share Uber XL w/ flyers to San Ysidro <strong>PedEast</strong> (~20m).",
-      "<strong>Fri 9:45 AM:</strong> You &amp; Chris guide everyone through PedEast → 3 Ubers (~20m) to Real del Mar."
+      "<strong>Thu:</strong> Fly SJC → SAN (~1.5h) with Bobby and meet up at Ben's or our nearby IHG hotel for dinner and beers together.",
+      "<strong>Fri 9:15 AM:</strong> Share Ubers to the <strong>San Ysidro PedEast</strong> pedestrian drop-off and meet Ben, Chris &amp; Omar outside the entrance.",
+      "<strong>Fri ~9:45 AM:</strong> Walk across together, step one block past Farmacia Roma taxi stand, and grab 3 Ubers (~20 min) straight to the house."
     ],
-    note: "<strong>Carry-on only:</strong> Surfers rent boards locally at K-38—fits 3 guys + bags cleanly per Uber."
+    note: "<strong>Pack Light:</strong> Carry-on only—if you're surfing, boards, 4/3mm wetsuits, and booties are rented locally in Baja (just pack boardshorts/rashguard)."
   },
   bobby: {
+    badge: "Bay Area · SJC",
     name: "Bobby · Fremont (via SJC → SAN)",
-    teamLabel: "49ers",
-    teamClass: "team-niners",
-    airport: "~$288 RT · SJC (25m drive)",
+    airport: "SJC (~25 min drive)",
     flightsHtml: `
-      <p><strong>Thu Apr 15:</strong> <code>1:35p</code> SW ($144) · <code>2:46p</code> AK ($144) · <em>After work:</em> <code>6:59p</code> AK ($144) · <code>7:10p</code> SW ($144)</p>
-      <p><strong>Mon Apr 19 (≥ 3:30p):</strong> <code>3:34p</code> AK ($144) · <code>4:35p</code> SW ($144) · <code>5:11p</code> AK ($144)</p>
+      <p><strong>Thu Apr 15:</strong> <code>1:35p</code> SW · <code>2:46p</code> AK · <em>Evening:</em> <code>6:59p</code> AK · <code>7:10p</code> SW</p>
+      <p><strong>Mon Apr 19 (≥ 3:30p):</strong> <code>3:34p</code> AK · <code>4:35p</code> SW · <code>5:11p</code> AK</p>
     `,
     steps: [
-      "<strong>Thu:</strong> Drive ~25m down I-880 to SJC &amp; fly w/ Stefan; stay at IHG suite or Ben's.",
-      "<strong>Fri 9:15 AM:</strong> Uber XL w/ flyers to PedEast → walk across w/ Stefan &amp; Chris → 3 Ubers (20m) to house.",
-      "<strong>Mon:</strong> 10:30 AM Uber to PedEast → arrive SAN ~1:00 PM for 3:34p AK or 4:35p SW home."
+      "<strong>Thu:</strong> Drive down I-880 to SJC to fly with Stefan into SAN, then link up at our IHG hotel near Ben's for dinner.",
+      "<strong>Fri Morning:</strong> Share Ubers to the San Ysidro PedEast drop-off, meet Ben, Chris &amp; Omar outside, walk across together, and take 3 Ubers (~20 min) to Real del Mar.",
+      "<strong>Mon:</strong> Leave the house at 10:30 AM, walk back north together, and reach SAN around 1:00 PM for afternoon flights home."
     ],
-    note: "<strong>No board bag needed:</strong> Rent boards &amp; 4/3mm wetsuits locally near K-38."
+    note: "<strong>No Board Bag Needed:</strong> Rent boards and 4/3mm wetsuits locally near K-38 / Rosarito (just pack boardshorts/rashguard)."
   },
   carlos: {
+    badge: "Central Valley · SMF / FAT",
     name: "Carlos · Modesto (SMF or FAT → SAN)",
-    teamLabel: "Raiders (1 of 2!)",
-    teamClass: "team-raiders",
-    airport: "~$268 RT (SMF) · ~$308–$318 (FAT)",
+    airport: "T1 (Southwest) · T2 (Alaska)",
     flightsHtml: `
-      <p><strong>Thu Apr 15:</strong> <strong>SMF:</strong> <code>1:30p</code>, <code>4:55p</code>, <code>7:40p</code> SW ($134) · <code>5:03p</code> AK ($134)<br><strong>FAT:</strong> <code>4:28p</code> AK ($159) · <code>5:10p</code> SW ($154) · <code>6:45p</code> AK ($159)</p>
-      <p><strong>Mon Apr 19:</strong> <strong>SMF:</strong> <code>4:10p</code>, <code>5:45p</code> SW ($134) · <code>4:18p</code>, <code>5:59p</code> AK ($134)<br><strong>FAT:</strong> <code>4:40p</code>, <code>7:00p</code> AK ($159)</p>
+      <p><strong>Thu Apr 15:</strong> <strong>SMF:</strong> <code>1:30p</code>, <code>4:55p</code>, <code>7:40p</code> SW · <code>5:03p</code> AK<br><strong>FAT:</strong> <code>4:28p</code> AK · <code>5:10p</code> SW · <code>6:45p</code> AK</p>
+      <p><strong>Mon Apr 19 (≥ 3:30p):</strong> <strong>SMF:</strong> <code>4:10p</code>, <code>5:45p</code> SW · <code>4:18p</code>, <code>5:59p</code> AK<br><strong>FAT:</strong> <code>4:40p</code>, <code>7:00p</code> AK</p>
     `,
     steps: [
-      "<strong>Thu:</strong> Drive CA-99 to SMF (~1.5h, $70 pkg) or FAT (~1.6h) → nonstop to SAN; stay at IHG suite or Ben's.",
-      "<strong>Fri 9:15 AM:</strong> Uber XL to PedEast → walk across w/ Stefan &amp; Chris → 3 Ubers (20m) to house.",
-      "<strong>Mon:</strong> ~4:10–4:40 PM return gets you back to Modesto around 7:30–8:00 PM."
+      "<strong>Thu:</strong> Drive CA-99 to SMF (~1.5h) or FAT (~1.6h) for a nonstop into SAN, then join everyone near Ben's for dinner.",
+      "<strong>Fri Morning:</strong> Share Ubers to PedEast, meet Ben, Chris &amp; Omar at the entrance, cross together as a group, and Uber (~20 min) south to the house.",
+      "<strong>Mon:</strong> The ~4:10–4:40 PM nonstop returns get you back to Modesto around dinner time."
     ],
-    note: "<strong>Terminals:</strong> Southwest = SAN T1 · Alaska = SAN T2. Omar has your Raiders backup!"
+    note: "<strong>Airport Tip:</strong> Southwest uses SAN Terminal 1; Alaska uses SAN Terminal 2."
   },
   craig_jimmy: {
+    badge: "Idaho · BOI",
     name: "Craig & Jimmy · Boise (BOI → SAN)",
-    teamLabel: "49ers",
-    teamClass: "team-niners",
-    airport: "~$178–$328 RT · 5 Nonstops",
+    airport: "Nonstop Routes (~2h 20m)",
     flightsHtml: `
-      <p><strong>Thu Apr 15:</strong> <code>11:30a</code> SW ($69!) · <code>5:50p</code> SW ($169) · <code>7:11p</code> AK ($69!)</p>
-      <p><strong>Mon Apr 19:</strong> <code>6:33p</code> AK ($109!) · <code>8:30p</code> SW ($159)</p>
+      <p><strong>Thu Apr 15:</strong> <code>11:30a</code> SW · <code>5:50p</code> SW · <code>7:11p</code> AK</p>
+      <p><strong>Mon Apr 19:</strong> <code>6:33p</code> AK · <code>8:30p</code> SW</p>
     `,
     steps: [
-      "<strong>Thu:</strong> Grab Alaska <code>7:11p</code> ($69) + Mon <code>6:33p</code> ($109) = <strong>$178 RT nonstop</strong>; crash at IHG or Ben's.",
-      "<strong>Fri 9:15 AM:</strong> Uber XL to PedEast → walk across w/ Stefan &amp; Chris → 3 Ubers (20m) to house.",
-      "<strong>Mon:</strong> Cross PedEast by ~12:15 PM → zero stress before your 6:33 PM Alaska return."
+      "<strong>Thu:</strong> Hop on the late-afternoon Southwest or 7:11 PM Alaska nonstop into SAN and meet everyone at our San Diego hotel/dinner.",
+      "<strong>Fri Morning:</strong> Share Ubers to PedEast, meet Ben, Chris &amp; Omar outside, walk across together, and grab Ubers (~20 min) to the house.",
+      "<strong>Mon:</strong> Cross into San Diego around midday with the crew—plenty of time to grab lunch in town before heading to SAN for the 6:33 PM Alaska return."
     ],
-    note: "<strong>Best deal in the crew:</strong> $178 RT nonstop. For Mon, only book <code>6:33p</code> AK or later — anything earlier is too tight after the border crossing."
+    note: "<strong>Return Timing:</strong> Book the 6:33 PM Alaska flight or later Monday—anything earlier is too tight with the border walk."
   },
   seamus: {
+    badge: "Pacific NW · PDX",
     name: "Seamus · Portland (PDX → SAN)",
-    teamLabel: "49ers",
-    teamClass: "team-niners",
-    airport: "~$358 RT · T1 (SW) or T2 (AK)",
+    airport: "T1 (Southwest) · T2 (Alaska)",
     flightsHtml: `
-      <p><strong>Thu Apr 15:</strong> <code>1:25p</code>, <code>4:05p</code> SW ($179) · <code>2:37p</code>, <code>5:46p</code>, <code>8:31p</code> AK ($179)</p>
-      <p><strong>Mon Apr 19:</strong> <code>3:45p</code> SW ($179) · <code>4:18p</code>, <code>6:10p</code> AK ($179)</p>
+      <p><strong>Thu Apr 15:</strong> <code>1:25p</code>, <code>4:05p</code> SW · <code>2:37p</code>, <code>5:46p</code>, <code>8:31p</code> AK</p>
+      <p><strong>Mon Apr 19 (≥ 3:30p):</strong> <code>3:45p</code> SW · <code>4:18p</code>, <code>6:10p</code> AK</p>
     `,
     steps: [
-      "<strong>Thu:</strong> Afternoon or after-work nonstop PDX → SAN (~2h 35m); crash at IHG suite or Ben's.",
-      "<strong>Fri 9:15 AM:</strong> Uber XL w/ flyers to PedEast → walk across w/ Stefan &amp; Chris → 3 Ubers (20m) to house.",
-      "<strong>Mon:</strong> Clear PedEast ~12:15 PM → SAN ~1:00 PM for 3:45p SW or 4:18p AK home."
+      "<strong>Thu:</strong> Grab any afternoon or after-work nonstop PDX → SAN (~2h 35m) and link up near Ben's for dinner and beers.",
+      "<strong>Fri Morning:</strong> Ride to PedEast with the flyers, meet Ben, Chris &amp; Omar at the entrance, cross on foot together, and take Ubers (~20 min) down to Real del Mar.",
+      "<strong>Mon:</strong> Walk north across PedEast around midday and reach SAN by ~1:00 PM for the 3:45 PM SW or 4:18 PM AK flight home."
     ],
-    note: "<strong>Tip:</strong> Grab ~$150–$200 USD in Pesos ahead of Friday for street tacos &amp; boat tips."
+    note: "<strong>Cash Tip:</strong> Convert some pesos ahead of Friday morning for street tacos, tolls, and boat tips."
   },
   chris_omar: {
-    name: "Chris (49ers) & Omar (Raiders) · LA",
-    teamLabel: "House Divided",
-    teamClass: "team-split",
-    airport: "Carpool I-5 · $0 Parking at Ben's",
+    badge: "SoCal · LA Drive",
+    name: "Chris & Omar · Los Angeles",
+    airport: "Carpool I-5 → Park at Ben's",
     flightsHtml: `
-      <p><strong>Drive Plan:</strong> Leave LA before 10am or after 7pm (~2–2.5h off-peak) → park free at Ben's Thu–Mon.<br><em>Backup:</em> Amtrak Surfliner from LA Union Station (~2h 45m, ~$36–$41/way).</p>
+      <p><strong>Drive Plan:</strong> Roll south down I-5 Thursday morning (before 10am) or evening (after 7pm) to dodge OC traffic.<br><em>Backup:</em> Amtrak Pacific Surfliner from LA Union Station into San Diego.</p>
     `,
     steps: [
-      "<strong>Thu:</strong> Park free at Ben's &amp; meet crew for dinner &amp; beers.",
-      "<strong>Fri 9:15 AM:</strong> Uber XL w/ Ben to PedEast (~15m). Chris co-pilots first-timers through the crossing.",
-      "<strong>Fri ~10:00 AM:</strong> 3 Ubers (~20m) to Real del Mar. <strong>Mon:</strong> Reverse — 3 Ubers to PedEast; back at Ben's car by ~1:15 PM."
+      "<strong>Thu:</strong> Park at Ben's house for the weekend and meet the crew for casual dinner and drinks nearby.",
+      "<strong>Fri 9:15 AM:</strong> Share an Uber with Ben down to PedEast, meet the flyers outside, walk across together, and Uber (~20 min) to Real del Mar.",
+      "<strong>Mon:</strong> Reverse the trip—cross north with the group, hop in an Uber back to Ben's, grab your car, and cruise back up to LA."
     ],
-    note: "<strong>Raiders Alert:</strong> Omar &amp; Carlos are outnumbered 7-to-2 on the pool table &amp; boat jackpot!"
+    note: "<strong>Extra Space:</strong> Leaving the car at Ben's lets you bring any extra weekend gear cleanly from LA."
   },
   ben: {
-    name: "Ben · San Diego (Local Host)",
-    teamLabel: "49ers",
-    teamClass: "team-niners",
-    airport: "Local SD Staging Anchor",
+    badge: "San Diego · Local Host",
+    name: "Ben · San Diego",
+    airport: "Thursday Crew Anchor",
     flightsHtml: `
-      <p><strong>Local Setup:</strong> Host Chris &amp; Omar's car ($0 parking) Thu–Mon + crash pad alongside Stefan's IHG suites.</p>
+      <p><strong>San Diego Base:</strong> Once we confirm your neighborhood, we'll book our Thursday IHG hotel nearby so everyone hangs together that night.</p>
     `,
     steps: [
-      "<strong>Thu:</strong> Stage LA car &amp; meet flyers for dinner.",
-      "<strong>Fri 9:15 AM:</strong> Share Uber XL w/ Chris &amp; Omar to PedEast (~15m) → walk across → 3 Ubers (20m) to house.",
-      "<strong>Mon:</strong> Uber to PedEast ~11:30 AM, walk north (Ready Lane w/ Passport Card), Uber home by ~1:15 PM."
+      "<strong>Thu:</strong> Host Chris &amp; Omar's car for the weekend and rally the crew near your place for dinner and beers.",
+      "<strong>Fri 9:15 AM:</strong> Uber down to PedEast with Chris and Omar, meet the flyers at the entrance, walk across together, and head to the house.",
+      "<strong>Mon:</strong> Cross back north around midday with the group and head straight home by early afternoon."
     ],
-    note: "<strong>MVP Move:</strong> Hosting the LA car saves everyone border lot logistics."
+    note: "<strong>Need From You:</strong> Drop your neighborhood/cross-streets in the group chat so we can grab the nearest IHG hotel."
   }
 };
 
 /* CREW TABS */
 const pills = document.querySelectorAll(".crew-pill");
-const routeTeam = document.getElementById("route-team");
+const routeBadge = document.getElementById("route-badge");
 const routeName = document.getElementById("route-name");
 const routeAirport = document.getElementById("route-airport");
 const routeFlights = document.getElementById("route-flights");
@@ -124,8 +117,7 @@ function selectMember(key) {
   const data = CREW_ROUTES[key];
   if (!data) return;
   pills.forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.member === key)));
-  routeTeam.textContent = data.teamLabel;
-  routeTeam.className = `team-badge ${data.teamClass}`;
+  routeBadge.textContent = data.badge;
   routeName.textContent = data.name;
   routeAirport.textContent = data.airport;
   routeFlights.innerHTML = data.flightsHtml;
@@ -134,7 +126,7 @@ function selectMember(key) {
 }
 pills.forEach((btn) => btn.addEventListener("click", () => selectMember(btn.dataset.member)));
 
-/* PHOTO LIGHTBOX (<dialog>) */
+/* PHOTO LIGHTBOX */
 const modal = document.getElementById("photo-modal");
 const modalImg = document.getElementById("modal-img");
 const modalCap = document.getElementById("modal-cap");
@@ -163,11 +155,11 @@ window.addEventListener("DOMContentLoaded", () => {
   }).addTo(map);
 
   const stops = [
-    { c: [32.7338, -117.1933], col: "#0b2239", t: "SAN Airport & IHG Suites", d: "Thu Apr 15 arrival + Hotel Circle / IHG points stay" },
-    { c: [32.5425, -117.0294], col: "#0f766e", t: "PedEast Border Crossing (24/7)", d: "Fri 9:45a walk across -> grab free FMM -> 3 Ubers" },
-    { c: [32.4486, -117.1023], col: "#d95d24", t: "Real del Mar Estate (BASECAMP)", d: "20m S of border! Pool table, kiosk bar, hot tub" },
-    { c: [32.2756, -117.0186], col: "#b45309", t: "K-38 Surf Break", d: "20m via Uber · rent boards & 4/3mm wetsuits locally" },
-    { c: [31.8635, -116.6285], col: "#d95d24", t: "Ensenada Harbor", d: "Sat Sprinter -> Sergio's 50-ft Boat · Sun Manzanilla" }
+    { c: [32.7338, -117.1933], col: "#0b2239", t: "San Diego (SAN & Thu Meetup)", d: "Thu arrival, Ben's house & nearby IHG hotel" },
+    { c: [32.5425, -117.0294], col: "#0f766e", t: "PedEast Crossing (24/7)", d: "Walk across together -> grab free FMM -> walk 1 block -> Ubers" },
+    { c: [32.4486, -117.1023], col: "#d95d24", t: "Real del Mar Estate (Basecamp)", d: "20 min south of border · Pool table, kiosk bar, hot tub" },
+    { c: [32.2756, -117.0186], col: "#b45309", t: "K-38 / Rosarito Surf", d: "Short Uber run · local board & wetsuit rentals" },
+    { c: [31.8635, -116.6285], col: "#d95d24", t: "Ensenada Harbor", d: "Sat Sprinter -> Sergio's Boat · Sun Manzanilla dinner" }
   ];
 
   stops.forEach((s) => {

@@ -12,6 +12,8 @@
   --accent-soft: #fdece3;
   --amber: #b45309;
   --amber-soft: #fef3c7;
+  --credit-bg: #ecfdf5;
+  --credit-ink: #065f46;
   --border: #dce3ea;
   --radius: 14px;
   --shadow: 0 6px 20px rgb(11 34 57 / 0.06);
@@ -35,7 +37,7 @@ body {
 }
 .skip-link:focus { inset-block-start: 1rem; }
 
-/* HERO WITH REAL SUNSET TERRACE PHOTO */
+/* HERO */
 .hero {
   background:
     linear-gradient(165deg, rgb(7 23 40 / 0.88) 15%, rgb(11 34 57 / 0.74) 65%, rgb(7 23 40 / 0.9)),
@@ -51,7 +53,7 @@ body {
   line-height: 1.1;
   letter-spacing: -0.02em;
 }
-.hero-sub { margin: 0 0 1.1rem; max-inline-size: 56ch; color: #e2ecf5; font-size: 0.98rem; }
+.hero-sub { margin: 0 0 1.1rem; max-inline-size: 58ch; color: #e2ecf5; font-size: 0.98rem; }
 
 .hero-stats {
   display: grid;
@@ -124,7 +126,7 @@ body {
   text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent);
 }
 .section h2 { margin: 0 0 0.3rem; font-size: clamp(1.3rem, 3.6vw, 1.7rem); line-height: 1.2; }
-.section-lead { margin: 0; color: var(--ink-muted); font-size: 0.95rem; max-inline-size: 62ch; }
+.section-lead { margin: 0; color: var(--ink-muted); font-size: 0.95rem; max-inline-size: 64ch; }
 
 .grid-cards { display: grid; gap: 0.8rem; }
 @media (min-width: 700px) {
@@ -139,31 +141,19 @@ body {
 .card h3 { margin: 0.15rem 0 0; font-size: 1.05rem; line-height: 1.25; }
 .card p { margin: 0; font-size: 0.93rem; }
 
-/* SWIPEABLE PHOTO STRIP */
+/* PHOTO STRIP */
 .gallery-strip {
   display: flex; gap: 0.65rem; overflow-x: auto; padding-block-end: 0.45rem;
   scroll-snap-type: x mandatory; margin-block-end: 0.85rem;
 }
 .photo-tile {
-  flex: 0 0 76%;
-  max-inline-size: 320px;
-  scroll-snap-align: start;
-  margin: 0; padding: 0;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  overflow: hidden;
-  background: var(--navy-deep);
-  cursor: pointer;
-  text-align: left;
-  position: relative;
-  box-shadow: var(--shadow);
+  flex: 0 0 76%; max-inline-size: 320px; scroll-snap-align: start;
+  margin: 0; padding: 0; border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; background: var(--navy-deep); cursor: pointer;
+  text-align: left; position: relative; box-shadow: var(--shadow);
 }
-@media (min-width: 680px) {
-  .photo-tile { flex: 0 0 265px; }
-}
-.photo-tile img {
-  display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover;
-}
+@media (min-width: 680px) { .photo-tile { flex: 0 0 265px; } }
+.photo-tile img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .photo-cap {
   position: absolute; inset-block-end: 0; inset-inline: 0;
   padding: 1.1rem 0.65rem 0.45rem;
@@ -171,7 +161,7 @@ body {
   color: #fff; font-size: 0.82rem; font-weight: 700;
 }
 
-/* LIGHTBOX DIALOG */
+/* LIGHTBOX */
 .photo-modal {
   padding: 0; border: none; border-radius: 14px; background: var(--navy-deep);
   max-inline-size: min(94vw, 880px); box-shadow: 0 24px 60px rgb(0 0 0 / 0.55);
@@ -188,7 +178,7 @@ body {
   border-radius: 8px; padding: 0.35rem 0.7rem; font-weight: 700; cursor: pointer;
 }
 
-/* INTERACTIVE MAP */
+/* MAP */
 .map-controls { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-block-end: 0.65rem; }
 .map-chip {
   min-block-size: 36px; padding: 0.3rem 0.75rem; border-radius: 999px;
@@ -209,11 +199,9 @@ body {
   background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
   padding: 0.5rem 0.7rem; font-size: 0.82rem; line-height: 1.35;
 }
-.legend-dot {
-  display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-inline-end: 0.35rem;
-}
+.legend-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-inline-end: 0.35rem; }
 
-/* CREW SELECTOR & FLIGHTS */
+/* CREW SELECTOR */
 .crew-selector { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-block-end: 0.85rem; }
 .crew-pill {
   display: inline-flex; align-items: baseline; gap: 0.3rem; min-block-size: 40px;
@@ -230,14 +218,11 @@ body {
   font-size: 0.78rem; font-weight: 650; color: var(--ink-muted);
   background: var(--surface-alt); padding: 0.22rem 0.55rem; border-radius: 8px;
 }
-.team-badge {
+.origin-badge {
   display: inline-block; font-size: 0.7rem; font-weight: 800; text-transform: uppercase;
   letter-spacing: 0.05em; padding: 0.16rem 0.48rem; border-radius: 6px;
+  background: var(--teal-soft); color: var(--teal);
 }
-.team-niners { background: #fee2e2; color: #991b1b; }
-.team-raiders { background: #e2e8f0; color: #0f172a; }
-.team-split { background: linear-gradient(90deg, #fee2e2 50%, #e2e8f0 50%); color: #111827; }
-
 .flight-box {
   background: var(--surface-alt); border-inline-start: 3px solid var(--teal);
   border-radius: 10px; padding: 0.65rem 0.85rem; display: grid; gap: 0.35rem; font-size: 0.88rem;
@@ -249,13 +234,19 @@ body {
 .step-timeline { margin: 0; padding-inline-start: 1.2rem; display: grid; gap: 0.4rem; font-size: 0.91rem; }
 .route-note { padding: 0.55rem 0.75rem; border-radius: 10px; background: var(--surface-alt); font-size: 0.86rem; }
 
-/* LISTS, DETAILS & TABLES */
+/* LISTS, STORY & ACCORDION */
 .clean-list { margin: 0; padding-inline-start: 1.15rem; display: grid; gap: 0.35rem; font-size: 0.9rem; }
-.callout {
-  margin-block-start: 0.8rem; padding: 0.75rem 0.95rem; border-radius: 12px;
-  border: 1px solid var(--border); border-inline-start: 4px solid var(--teal);
-  background: var(--teal-soft); font-size: 0.9rem;
+.story-list { display: grid; gap: 0.75rem; }
+.story-chapter {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 0.95rem 1.05rem; box-shadow: var(--shadow);
+  border-inline-start: 4px solid var(--navy);
+  display: grid; gap: 0.35rem;
 }
+.story-chapter.story-highlight { border-inline-start-color: var(--accent); }
+.story-chapter h3 { margin: 0; font-size: 1.02rem; line-height: 1.25; }
+.story-chapter p { margin: 0; font-size: 0.92rem; color: var(--ink); }
+
 .card-accordion {
   margin-block-start: 0.8rem; background: var(--surface); border: 1px solid var(--border);
   border-radius: var(--radius); padding: 0.75rem 0.95rem;
@@ -268,15 +259,35 @@ body {
 .card-accordion[open] > summary::before { rotate: 90deg; }
 .accordion-body { padding-block-start: 0.65rem; }
 
+/* TABLES & INVOICE */
 .table-wrap {
   overflow-x: auto; background: var(--surface); border: 1px solid var(--border);
   border-radius: var(--radius); box-shadow: var(--shadow);
 }
 table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
 .flights-table { min-inline-size: 480px; }
-th, td { padding: 0.55rem 0.7rem; text-align: left; border-block-end: 1px solid var(--border); }
+th, td { padding: 0.58rem 0.72rem; text-align: left; border-block-end: 1px solid var(--border); vertical-align: top; }
 thead th { background: var(--navy); color: #fff; font-weight: 700; }
-.row-subtotal td { background: var(--surface-alt); }
-.row-total td { background: var(--teal-soft); color: var(--navy-deep); }
+
+.invoice-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow); overflow: hidden; margin-block-end: 0.9rem;
+}
+.invoice-head {
+  background: var(--navy); color: #fff; padding: 0.85rem 1rem;
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.5rem;
+}
+.invoice-head h3 { margin: 0; font-size: 1.05rem; }
+.invoice-meta { font-size: 0.8rem; color: #cbd5e1; }
+.invoice-table th, .invoice-table td { padding: 0.6rem 0.75rem; }
+.invoice-table .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.invoice-sub { display: block; font-size: 0.78rem; color: var(--ink-muted); font-weight: 400; }
+.invoice-section-row td {
+  background: var(--surface-alt); font-size: 0.76rem; font-weight: 800;
+  text-transform: uppercase; letter-spacing: 0.06em; color: var(--navy);
+}
+.row-credit td { background: var(--credit-bg); color: var(--credit-ink); font-weight: 650; }
+.row-subtotal td { background: var(--surface-alt); font-weight: 700; }
+.row-total td { background: var(--teal-soft); color: var(--navy-deep); font-weight: 700; font-size: 0.9rem; }
 
 .site-footer { text-align: center; padding: 1.25rem 1rem 2rem; font-size: 0.82rem; color: var(--ink-muted); }
