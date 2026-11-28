@@ -10,16 +10,19 @@
 
 ---
 
-## 2. Cross-Border Transport — LOCKED: Option B (`PedEast` Walk + 14–16 Pax MX Sprinter)
-*10–13 pax Toyota Urvans are too tight for 9 adults + luggage + surfboards. Confirm roof rack / extended cargo in writing.*
+## 2. Cross-Border Transport — LOCKED: PedEast Walk + 3 Ubers + Saturday-Only Fishing Sprinter
+*Because Real del Mar is only ~20 min (`14–15 mi`) south of PedEast, booking 3–4 full days of chartered 14–16p Sprinter vans wastes ~$850+. Use cheap Ubers for the short border hops and local runs, and charter the Sprinter strictly for Saturday's long Ensenada fishing day.*
 
-- **How It Works (LOCKED):** On Friday 9:00–9:30 AM, Chris & Omar join Ben for 1 Uber XL from Ben's to PedEast (leaving their LA car parked free at Ben's all weekend), while the 6 flyers take 2 Uber XLs (`~$15–$22/pp RT`) from Hotel Circle / National City IHG to **PedEast (open 24/7)**. **Stefan & Chris** guide the 7 first-time walkers across the pedestrian border → grab FMM permits → board a **14–16 pax High-Roof MX Sprinter** at the Farmacia Roma pickup (~20 min south to **Real del Mar Estate**; plus scheduled Sat/Sun Ensenada Harbor charter & dining runs).
-- **Est. RT Cost (9 Guys):** **`~$1,250–$1,550` total w/ tips (`~$140–$170/dad`)** (+ `~$18/flyer` Uber XLs). *(Note: CA Door-to-Door Sprinter Option A `~$1,700–$2,100+` was declined to avoid 60–120+ min Monday northbound vehicle waits).*
-- **Mon Northbound Reality:** **15–45 min** pedestrian crossing (even faster w/ RFID Passport Cards in Ready Lane). **Do NOT use PedWest** (restricted hours: SB ~3–11pm, NB ~6am–2pm).
-- **Verified MX Sprinter Operators (Book 1 for Real del Mar + Sat/Sun Ensenada Runs):**
-  - **BajaExcursion** (`bajaexcursion.com`, +52 664-119-2252)
-  - **GoDiscover Baja** (`godiscoverbaja.com`, +1 619-333-6245)
-  - **Ensenada Excursions & Tours** (`ensenadaexcursionsandtours.com`, +1 619-273-3447 / WA +52 646-277-9090; 5% card fee)
+- **Fri/Mon Border Runs (`PedEast ↔ Real del Mar`, ~$45–$65 each way total = ~$5–$8/dad):**
+  - On Fri 9:00–9:30 AM, Ben/Chris/Omar take 1 Uber XL from Ben's and 6 flyers take 2 Uber XLs (`~$12–$18/flyer RT`) to **PedEast (open 24/7)**. **Stefan & Chris** guide all 7 first-timers through INM (free FMM stamp).
+  - **Pro Pickup Tip (Farmacia Roma Taxi Friction & Cell Drop):** Walk **1 short block past the immediate Farmacia Roma taxi stand** before calling **3 Ubers (UberX / Comfort, 3 guys + carry-ons per car, ~$200–$350 MXN / ~$12–$20 USD each)** so drivers don't tangle with territorial border taxis. Load the Uber app or screenshot your car plate inside the terminal in case data signal briefly drops at exit.
+  - **Mon Return (~10:30–11:00 AM):** Schedule **3 Ubers via Uber Reserve** (or order 15m early) from the Real del Mar 24/7 guard gate back to PedEast USA Northbound (`15–45 min` crossing; faster w/ RFID Passport Cards in Ready Lane). **Do NOT use PedWest.**
+- **Saturday-Only Charter Sprinter (`Real del Mar ↔ Ensenada Harbor`, ~60m each way):**
+  - Book **14–16 pax High-Roof MX Sprinter ONLY for Saturday fishing** (`~6:15 AM` down Hwy 1D to Ensenada Harbor + afternoon pickup after Sergio's charter): **`~$350–$550` RT total w/ tip (`~$40–$65/dad`)**.
+  - **Verified Operators:** **BajaExcursion** (`bajaexcursion.com`, +52 664-119-2252) · **GoDiscover Baja** (`godiscoverbaja.com`, +1 619-333-6245) · **Ensenada Excursions & Tours** (`ensenadaexcursionsandtours.com`, +1 619-273-3447 / WA +52 646-277-9090).
+- **Sunday Local Surf & Dinner Rides:**
+  - **K-38 / Rosarito Surf & Costco/Store Runs:** Fast `~$8–$20/car` Ubers right along the coast.
+  - **Sunday Manzanilla (Ensenada Harbor):** ~60m south via 3 Ubers (`~$70–$95/car` each way) — **use Uber Reserve / confirm return willingness via app chat + cash tip** since Ensenada drivers sometimes hesitate on long deadhead return fares north.
 
 ---
 

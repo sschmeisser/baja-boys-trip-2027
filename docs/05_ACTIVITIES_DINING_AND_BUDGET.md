@@ -31,10 +31,10 @@
 
 ## 4. Sample Itinerary (`Thu Apr 15 – Mon Apr 19, 2027`)
 - **Thu Apr 15 (Low-PTO Arrival):** Flyers land afternoon or late evening into `SAN`; **1–2 IHG suites on Stefan's points** + Chris & Omar carpool LA→SD and park `$0` at **Ben's house**. Relaxed SD meetup dinner & drinks.
-- **Fri Apr 16 (Border Walk & House Hang):** 9:00–9:30 AM SD rally → **PedEast FMM** (Stefan & Chris guide first-timers) → **14–16p MX Sprinter** at Farmacia Roma → 1-stop **TJ Costco / Rosarito bar & steak stock-up** → **Real del Mar Estate** (20m from border, 3:00 PM check-in). **100% AT THE HOUSE Friday afternoon & evening:** cocktail kiosk bar, grill/wood oven, pool table tournament, 24h private hot tub.
-- **Sat Apr 17 (Fishing, Playoffs & Catch-and-Cook):** ~6:15 AM Sprinter south down Hwy 1D → **Sergio's 12-Pack (50-ft cruiser)** out of Ensenada Harbor (request 7:30–8:00 AM boat start; 7 Niners vs. 2 Raiders yellowtail jackpot) → head back north for **NBA Playoffs Tip-Off**, hot tub & naps → **Catch-and-Cook Private Chef** (`Arcel's Catering`) at the outdoor kiosk bar.
-- **Sun Apr 18 (Local Surf, Playoffs & Manzanilla):** Morning surf session at **K-38 / Rosarito / San Miguel** (local board/wetsuit/bootie rentals) → house coffee, mini golf, pool table & **NBA/NHL Playoffs** → **ONE Sunday outing:** early dinner at **Manzanilla** (before 6:00 PM close) → last hot tub / fire pit night at the house.
-- **Mon Apr 19 (Relaxed Departure):** 10:00–10:30 AM checkout → **20m drive to PedEast** (~11:00–11:30 AM walk across, ~12:00 PM SD curb) → flights **`≥ 3:00–3:30 PM`** (carry-on only) / drivers back to LA.
+- **Fri Apr 16 (Border Walk, 3 Ubers & House Hang):** 9:00–9:30 AM SD rally → **PedEast FMM** (Stefan & Chris guide first-timers) → walk 1 block past Farmacia Roma → **3 Ubers (`~$15–$20/car`, 20m)** to **Real del Mar Estate** (3:00 PM check-in; 2 dads split off on TJ Costco / Rosarito Walmart/Calimax bar & steak run). **100% AT THE HOUSE Friday afternoon & evening:** cocktail kiosk bar, grill/wood oven, pool table tournament, 24h private hot tub.
+- **Sat Apr 17 (Sprinter Charter Day, Playoffs & Catch-and-Cook):** **14–16p MX Sprinter (booked ONLY for Saturday)** picks up ~6:15 AM → Ensenada Harbor for **Sergio's 12-Pack (50-ft cruiser)** (request 7:30–8:00 AM boat start; 7 Niners vs. 2 Raiders yellowtail jackpot) → Sprinter returns everyone to house for **NBA Playoffs Tip-Off**, hot tub & naps → **Catch-and-Cook Private Chef** (`Arcel's Catering`) at the outdoor kiosk bar.
+- **Sun Apr 18 (Local Surf via Uber, Playoffs & Manzanilla):** Morning Ubers (`~$10–$15/car`) to **K-38 / Rosarito** surf (local board/wetsuit/bootie rentals) → house coffee, mini golf, pool table & **NBA/NHL Playoffs** → **ONE Sunday outing:** pre-arranged/Reserve Ubers south to **Manzanilla** early dinner (before 6:00 PM close) → last hot tub / fire pit night at the house.
+- **Mon Apr 19 (Relaxed Uber Departure):** 10:30–11:00 AM checkout → **3 Ubers (~20m) to PedEast** (~11:30 AM–12:15 PM walk across, ~1:00 PM SAN) → flights **`≥ 3:30 PM`** (carry-on only) / drivers back to LA.
 
 ---
 
@@ -44,12 +44,12 @@
 | Expense Component | Estimated Range (Per Dad / 9 Guys) |
 | :--- | :---: |
 | **Real del Mar Estate (3 nts `$3,345` live + est. ~20% MX taxes)** | **$420 – $445** |
-| **MX Sprinter Van (14–16p PedEast RT + Sat/Sun Ensenada runs + tip)** | $190 – $240 |
+| **Transport (Sat-Only 14–16p Fishing Sprinter + All Border/Local Ubers)** | **$95 – $145** |
 | **Fishing (Sergio's 12-Pack + license + rod + tip + fillet)** | **$170 – $185** |
 | **Private Chef (`Arcel's` Catch-and-Cook at kiosk + tip)** | $95 – $120 |
 | **Manzanilla Early Dinner (Sunday Harbor)** | $70 – $105 |
 | **Costco / Rosarito Bar Stock, Mixers, Steaks, Grill & Ice** | $120 – $145 |
-| **Subtotal: Shared Baja Pot (Splitwise)** | **`~$1,065 – $1,240 / dad`** |
+| **Subtotal: Shared Baja Pot (Splitwise)** | **`~$970 – $1,145 / dad`** |
 
 ### Part B: Individual Travel & Extras (Out-of-Pocket)
 | Expense Component | Estimated Range (Per Dad) |
@@ -60,5 +60,5 @@
 | **Subtotal: Individual Travel & Extras** | **`~$30 – $60` (LA/SD Drivers)** or **`~$180 – $360 (+park/Uber)` (Flyers)** |
 
 ### True All-In Door-to-Door Estimate
-- **LA / SD Drivers (Carpooling from SoCal, `$0` parking at Ben's):** **`~$1,100 – $1,300 / dad`**
-- **Flyers (SAN Nonstops + Thu IHG Points + Zero Airline Board Bags):** **`~$1,260 – $1,620 / dad`**
+- **LA / SD Drivers (Carpooling from SoCal, `$0` parking at Ben's):** **`~$1,000 – $1,205 / dad`**
+- **Flyers (SAN Nonstops + Thu IHG Points + Zero Airline Board Bags):** **`~$1,165 – $1,525 / dad`**

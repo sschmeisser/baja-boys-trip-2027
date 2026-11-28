@@ -32,8 +32,8 @@
       ]
     },
     "thu_sd_stay": "Ben's house (Chris/Omar car free) + 1-2 IHG suites on Stefan's points (Candlewood Hotel Circle 2BR or HIE National City/Chula Vista)",
-    "border_shuttle": "Option B: PedEast Walk (Stefan & Chris guide first-timers) + 14-16p MX Sprinter at Farmacia Roma (20m to Real del Mar; Sat/Sun Ensenada runs)",
-    "surfing": "2-4 guys surf K-38 / Rosarito / San Miguel; rent boards + 4/3mm wetsuits + reef booties locally (zero airline board bags)",
+    "border_shuttle": "PedEast Walk (Stefan & Chris guide first-timers) -> 3 quick Ubers (~$15-$20/car, 20m to Real del Mar); 14-16p MX Sprinter booked ONLY for Saturday Ensenada fishing charter",
+    "surfing": "2-4 guys surf K-38 / Rosarito / San Miguel via Uber; rent boards + 4/3mm wetsuits + reef booties locally (zero airline board bags)",
     "fishing": "Sergio's Sportfishing 12-Pack (50-ft cruiser, Ensenada Harbor, request 7:30-8:00 AM start) + 7 Niners vs 2 Raiders jackpot",
     "private_chef": "Saturday night Catch-and-Cook at Real del Mar cocktail kiosk (Arcel's Catering is Rosarito-based, 5m away!)",
     "big_dinner": "Manzanilla (Ensenada Harbor Baja-Med, Sunday early dinner before 6 PM close)"
@@ -64,20 +64,20 @@
   "budget_per_dad_9_guys_usd": {
     "part_a_shared_baja_pot_splitwise": {
       "real_del_mar_house_est_w_tax": "420-445",
-      "sprinter_pedeast_plus_sat_sun_ensenada": "190-240",
+      "transport_sat_fishing_sprinter_plus_trip_ubers": "95-145",
       "fishing_sergios_12pack_all_in": "170-185",
       "private_chef_catch_and_cook": "95-120",
       "manzanilla_dinner": "70-105",
       "costco_bar_mixers_steaks_ice": "120-145",
-      "subtotal": "1065-1240"
+      "subtotal": "970-1145"
     },
     "part_b_individual_travel": {
       "la_sd_drivers": "30-60",
       "flyers_with_ihg_pts": "180-360 (+park/Uber)"
     },
     "true_door_to_door_total": {
-      "drivers": "1100-1300",
-      "flyers": "1260-1620"
+      "drivers": "1000-1205",
+      "flyers": "1165-1525"
     }
   },
   "live_site_url": "https://sschmeisser.github.io/baja-boys-trip-2027/"
