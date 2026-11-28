@@ -1,40 +1,46 @@
-# Buddy Group Chat Poll & Vote Tracker
+# Group Chat Announcement & Passport / Flight Tracker
 
-## Copy-Paste Mobile Poll (iMessage / WhatsApp 20-Second Vote)
+*Note: Stefan is locking the house and core bookings directly and settling via **Splitwise** — no buddy voting needed.*
+
+## Copy-Paste Group Announcement (iMessage / WhatsApp)
 ```text
-Baja Boys Trip 2027 · Thu Apr 15 – Mon Apr 19 (9 Dads: 7 Niners, 2 Raiders)
+Baja Boys Trip 2027 is LOCKED — Thu Apr 15 to Mon Apr 19!
 
-Locked Plan:
-• Thu SD Night: Ben's house + 1–2 IHG suites on Stefan's points
-• Border: PedEast walk w/ Stefan & Chris -> 14-16p MX Sprinter (Fri 9:30am rally)
-• Sat: Sergio's 50-ft 12-pack yellowtail charter + NBA Playoffs + Private Catch-and-Cook Chef
-• Sun: San Miguel surf (rent locally, no board bags!) + Playoffs + Manzanilla dinner
-• Est. All-In: ~$795-$1,050 Shared Baja Pot (Splitwise) + ~$180-$360 flights = ~$1,120-$1,500 flyers
+Where we're staying:
+Real del Mar Ocean-View Estate (24/7 gated, 20m south of PedEast)
+• 5 BR / 11 beds / 3.5 BA
+• Pool Table + Mini Golf + 24h Private Hot Tub + Fire Pit
+• Outdoor Cocktail Kiosk (bar w/ sink, BBQ grill & wood oven) — bring the shaker skills
+• HDTV (Apple TV / Cable / Streaming) + Bluetooth sound system for Playoffs
 
-Full interactive guide (with your exact flights & PedEast steps):
+The Playbook:
+• Thu Apr 15: Fly into SAN (I've got 1-2 IHG suites on points + Ben's house in SD; Chris & Omar park free at Ben's)
+• Fri Apr 16: 9:30 AM rally -> Walk PedEast w/ Stefan & Chris -> 14-16p MX Sprinter -> 20m to the house + grill/pool table night
+• Sat Apr 17: Sergio's 50-ft 12-pack charter out of Ensenada (7 Niners vs 2 Raiders yellowtail jackpot) -> NBA Playoffs -> Private Catch-and-Cook Chef at our kiosk bar
+• Sun Apr 18: Local surf at K-38 / San Miguel (rent boards & wetsuits locally — NO airline board bags) -> Playoffs -> Early dinner at Manzanilla
+• Mon Apr 19: Chill morning -> PedEast -> flights >= 3:30 PM
+
+Cost: ~$1,065-$1,240 Shared Baja Pot on Splitwise + flights (~$180-$360)
+
+Check your exact nonstop flights, PedEast border walkthrough & room details here:
 https://sschmeisser.github.io/baja-boys-trip-2027/
 
-Reply with 3 quick answers:
-1) Apr 15-19 IN? (Thu PM flight vs Thu evening Low-PTO flight)
-2) Unexpired US Passport Book ready through Oct 2027? (Yes / Need to renew)
-3) Top 2 House Votes (All open Apr 16-19):
-   • [A5] Casa del Angel (10m pier) - 6BR/9bd/7BA (every BR has own bath!), pool, BBQ (~$300-$325/dad)
-   • [A6] The Point House (10m pier) - 5BR/9bd/4BA, A/C, bar, BBQ, no pool/hot tub (~$215-$235/dad)
-   • [S1] Plaza Del Mar (35m N) - 6BR/9bd/5.5BA, verified bed sizes, 75" TV, shared pool (~$330-$360 + van)
-   • [B4] Triton's Place (50m N) - 7BR/16bd/7BA, 82" TV, inf pool + 2 HTs (heat/early alarm extra)
+Reply with 2 things:
+1) Thu Apr 15 flight / ETA (early PM vs evening Low-PTO)
+2) Unexpired US Passport Book valid through Oct 2027? (Yes / Renewing now)
 ```
 
 ---
 
-## Vote Tracker
-| Guy | Q1: Apr 15–19 & Thu Track | Q2: Passport Ready? | Q3: Top 2 House Votes |
-| :--- | :--- | :--- | :--- |
-| **Stefan** | Yes | | |
-| **Bobby** | | | |
-| **Carlos** | | | |
-| **Craig** | | | |
-| **Jimmy** | | | |
-| **Seamus** | | | |
-| **Chris** | | | |
-| **Omar** | | | |
-| **Ben** | | | |
+## Crew Commitment, Flight & Passport Tracker
+| Guy | City / NFL | Thu Apr 15 Arrival Plan | US Passport Book Valid (>= Oct 2027)? | Surf Rental Needed? |
+| :--- | :--- | :--- | :--- | :--- |
+| **Stefan** | San Jose (`SJC`) · 49ers | Booking house & IHG points suites | Organizer | |
+| **Bobby** | Fremont (`SJC`) · 49ers | | | |
+| **Carlos** | Modesto (`SMF`/`FAT`) · **Raiders** | | | |
+| **Craig** | Boise (`BOI`) · 49ers | | | |
+| **Jimmy** | Boise (`BOI`) · 49ers | | | |
+| **Seamus** | Portland (`PDX`) · 49ers | | | |
+| **Chris** | LA (Drive) · 49ers | Carpool w/ Omar -> Ben's | Verified (PedEast Co-Pilot) | |
+| **Omar** | LA (Drive) · **Raiders** | Carpool w/ Chris -> Ben's | | |
+| **Ben** | San Diego (Host) · 49ers | Hosting LA car & Fri Uber XL | | |

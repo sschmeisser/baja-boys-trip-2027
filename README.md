@@ -1,30 +1,22 @@
-# Baja Boys Trip — April 2027 (Ensenada, MX)
+# Baja Boys Trip — April 2027 (Real del Mar & Ensenada)
 
-Self-contained planning workspace for our 9-dad Baja California trip (**Thu Apr 15 – Mon Apr 19, 2027**).
+Self-contained planning workspace for our locked 9-dad Baja California trip (**Thu Apr 15 – Mon Apr 19, 2027**).
 
-## Locked Trip Parameters
-- **Target Window:** **W3 — Fri Apr 16 → Mon Apr 19, 2027** (fly/arrive San Diego **Thu Apr 15**; **Apr 9 blacked out** for Stefan's daughter's birthday).
+**Live Shareable Mobile Site:** https://sschmeisser.github.io/baja-boys-trip-2027/
+
+## Locked Trip Blueprint
+- **Dates:** **Thu Apr 15 – Mon Apr 19, 2027** (Fri–Mon house stay; Apr 9 blacked out for Stefan's daughter's birthday).
 - **Group Size:** **9 Dads (40s)** — **7 die-hard 49ers fans** + **2 Raiders fans** (Omar & Carlos).
-- **Origins:** San Jose (`SJC`), Fremont (`SJC`), Modesto (`SMF`/`FAT`), Boise (`BOI` ×2), Portland (`PDX`), Los Angeles (×2 carpool → Ben's), San Diego (Ben local).
-- **Core Priorities:**
-  - Detached/private coastal house sleeping 9 comfortably (9+ beds, ≥5 BR ideal), strong hangout/BBQ/pool/hot tub/TV setup, near Ensenada Harbor or surf.
-  - **Saturday:** Private 12-pack (50-ft) sportfishing charter out of Ensenada Harbor + **49ers vs. Raiders** biggest-fish rivalry + **Catch-and-Cook Private Chef** at the house.
-  - **1 Signature Restaurant** (`Manzanilla` in Ensenada or `Finca Altozano` / `Deckman's` in Valle de Guadalupe).
-  - **Surf & Sports:** San Miguel / K-38 surf, `Cervecería Transpeninsular` for NBA/NHL Playoffs Rd 1 + craft beer.
-  - **Zero Border Parking Cost:** Chris & Omar drive down from LA and park at Ben's house in San Diego.
-
-## Project Structure
-- [`trip_state.json`](./trip_state.json) — Structured source of truth (roster, blackout dates, weekend scores, verified houses, operators, budget model, open decisions).
-- [`docs/01_CREW_AND_FLIGHTS.md`](./docs/01_CREW_AND_FLIGHTS.md) — 9-man roster, airline routes, Modesto hub comparison, LA carpool @ Ben's, surfboard bag rules, Monday safe flight cutoffs.
-- [`docs/02_WEEKEND_RANKINGS.md`](./docs/02_WEEKEND_RANKINGS.md) — 100-point April 2027 weekend scoring rubric, school breaks, Masters/NBA/NHL/NORRA/cruise schedule audit.
-- [`docs/03_RENTALS_SHORTLIST_AND_QA.md`](./docs/03_RENTALS_SHORTLIST_AND_QA.md) — QA-verified 9-bed rentals open Apr 16–19, rejected traps (bed/safety/scorer bugs), & live checkout verification checklist.
-- [`docs/04_LOGISTICS_BORDER_AND_PROVISIONING.md`](./docs/04_LOGISTICS_BORDER_AND_PROVISIONING.md) — SD Thursday meetup, CA vs. PedEast Sprinter comparison, FMM rules, Ensenada grocery/butcher/fish stops.
-- [`docs/05_ACTIVITIES_DINING_AND_BUDGET.md`](./docs/05_ACTIVITIES_DINING_AND_BUDGET.md) — Fishing charters, surf spots, breweries/sports TVs, private chefs, signature restaurants, itinerary, & 9-dad budget.
-- [`docs/06_BUDDY_POLL.md`](./docs/06_BUDDY_POLL.md) — Copy-pasteable group poll + vote tracker.
-- [`scripts/`](./scripts/) — Reusable Python scripts to re-query `/home/stefan/Projects/airbnb/tahoe-cabin-finder/data/baja_all_listings.json`.
+- **Locked House:** **[Real del Mar Ocean-View Estate (`776948512391848224`)](https://www.airbnb.com/rooms/776948512391848224?adults=9&check_in=2027-04-16&check_out=2027-04-19)** — 5 BR / 11 beds / 3.5 BA, `4.97★ (72)`, **`$3,345` live 3-nt total (`~$420–$445/dad` w/ MX taxes)**, 24/7 guard-gated **20 min from PedEast**. Features **Pool Table**, **Cocktail Kiosk Bar w/ sink, BBQ & wood oven**, **24h Private Hot Tub**, **Mini Golf**, **Fire Pit**, Apple TV/Cable + Bluetooth sound.
+- **Thursday SD Staging:** Chris & Omar carpool LA→SD & park `$0` at Ben's + 1–2 **IHG Suites on Stefan's points** (*Candlewood Suites Hotel Circle 2BR* or *Holiday Inn Express National City / Chula Vista*).
+- **Border Shuttle:** **PedEast Walk** (Stefan & Chris guide first-timers) + **14–16p MX Sprinter** at Farmacia Roma (20m to house + Sat/Sun Ensenada runs).
+- **Fishing & Surf:** Saturday **Sergio's 12-Pack (50-ft cruiser)** out of Ensenada Harbor (49ers vs. Raiders jackpot); 2–4 surfers rent boards/4-3mm/booties locally near K-38/Rosarito.
+- **Dining:** Saturday **Catch-and-Cook Private Chef** at our kiosk bar (Rosarito-based `Arcel's Catering` is 5m away!) + Sunday early dinner at **Manzanilla** (Ensenada Harbor).
+- **Settlement:** Stefan organizes & floats bookings; crew settles cleanly via **Splitwise** (no buddy voting needed).
 
 ## Next Action Checklist
-1. [ ] Share live mobile guide (`https://sschmeisser.github.io/baja-boys-trip-2027/`) & poll (`docs/06_BUDDY_POLL.md`) so guys confirm Apr 15–19, unexpired Passport Books, and #1/#2 house votes.
-2. [ ] Stefan runs host Q&A (`docs/03` Sec 5) & checks live Apr 16–19, 2027 checkout for **9 adults** on `A5` / `A6` (10m from pier).
-3. [ ] Stefan books **IHG suite(s)** on points for Thu Apr 15 (Candlewood Hotel Circle 2BR or HIE National City/Chula Vista) + locks Ensenada house, **Sergio's 12-pack (request 7:30–8:00 AM)**, **14–16p MX Sprinter** (PedEast Farmacia Roma pickup), **Private Chef**, & **Manzanilla** Sunday dinner, settling via Splitwise.
-4. [ ] Flyers book Thu Apr 15 → Mon Apr 19 flights (`≥ 3:30–4:00 PM` Monday return; carry-on only since surfboards rent locally).
+1. [ ] Stefan shares https://sschmeisser.github.io/baja-boys-trip-2027/ with the guys to confirm Apr 15–19 & verify everyone holds an **unexpired US Passport Book** through Oct 2027.
+2. [ ] Stefan reserves **Real del Mar Estate (`776948512391848224`)** on Airbnb for **9 guests, Apr 16–19, 2027** (confirm exact checkout total w/ MX taxes).
+3. [ ] Stefan books **IHG suite(s)** on points for **Thu Apr 15**.
+4. [ ] Lock **14–16p MX Sprinter** (PedEast Fri/Mon + Sat 6:15 AM & Sun Ensenada runs), **Sergio's 12-Pack (request 7:30–8:00 AM)**, **Arcel's Private Chef**, & **Manzanilla** Sunday table for 9.
+5. [ ] Flyers book Thu Apr 15 → Mon Apr 19 nonstops (`≥ 3:00–3:30 PM` Monday return; carry-on only).

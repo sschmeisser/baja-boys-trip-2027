@@ -10,15 +10,16 @@
 
 ---
 
-## 2. Cross-Border Transport (9 Guys + Bags + Boards — **14–16 Pax High-Roof Sprinter**)
+## 2. Cross-Border Transport — LOCKED: Option B (`PedEast` Walk + 14–16 Pax MX Sprinter)
 *10–13 pax Toyota Urvans are too tight for 9 adults + luggage + surfboards. Confirm roof rack / extended cargo in writing.*
 
-| Factor | Option A: CA Door-to-Door Sprinter | Option B: PedEast Walk + MX Sprinter |
-| :--- | :--- | :--- |
-| **How It Works** | All 9 load 1 Sprinter in SD → drives across border → Ensenada → Mon drive back. | Ben/Chris/Omar take 1 Uber XL from Ben's to PedEast; 6 flyers take 2 Uber XLs (`~$15–$22/pp RT`) → walk across **PedEast (open 24/7)** → board 14–16p MX Sprinter. |
-| **Est. RT Cost (9 Guys)** | **~$1,700–$2,100+ w/ tips (`~$190–$250/dad`)** | **~$1,250–$1,550 w/ tips (`~$140–$170/dad`)** (+ ~$18/flyer Uber XLs) |
-| **Mon Northbound Reality** | **60–120+ min** general lane unless all 9 have SENTRI or buy FastPass (`~$15–$35+/pp`, ~72h notice). | **15–45 min** pedestrian crossing (faster w/ RFID Passport Cards in Ready Lane). **Do NOT use PedWest** (restricted hours: SB ~3–11pm, NB ~6am–2pm). |
-| **Verified Operators** | **MexLuxRides** (`mexluxrides.com`, +1 619-346-0878)<br>**Baja Tours & Transport** (`bajatoursandtransport.com`, +1 619-289-7380)<br>**Five Star Tours** (`fivestartours.com`, +1 619-848-1688) | **BajaExcursion** (`bajaexcursion.com`, +52 664-119-2252)<br>**GoDiscover Baja** (`godiscoverbaja.com`, +1 619-333-6245)<br>**Ensenada Excursions & Tours** (`ensenadaexcursionsandtours.com`, +1 619-273-3447 / WA +52 646-277-9090; 5% card fee) |
+- **How It Works (LOCKED):** On Friday 9:00–9:30 AM, Chris & Omar join Ben for 1 Uber XL from Ben's to PedEast (leaving their LA car parked free at Ben's all weekend), while the 6 flyers take 2 Uber XLs (`~$15–$22/pp RT`) from Hotel Circle / National City IHG to **PedEast (open 24/7)**. **Stefan & Chris** guide the 7 first-time walkers across the pedestrian border → grab FMM permits → board a **14–16 pax High-Roof MX Sprinter** at the Farmacia Roma pickup (~20 min south to **Real del Mar Estate**; plus scheduled Sat/Sun Ensenada Harbor charter & dining runs).
+- **Est. RT Cost (9 Guys):** **`~$1,250–$1,550` total w/ tips (`~$140–$170/dad`)** (+ `~$18/flyer` Uber XLs). *(Note: CA Door-to-Door Sprinter Option A `~$1,700–$2,100+` was declined to avoid 60–120+ min Monday northbound vehicle waits).*
+- **Mon Northbound Reality:** **15–45 min** pedestrian crossing (even faster w/ RFID Passport Cards in Ready Lane). **Do NOT use PedWest** (restricted hours: SB ~3–11pm, NB ~6am–2pm).
+- **Verified MX Sprinter Operators (Book 1 for Real del Mar + Sat/Sun Ensenada Runs):**
+  - **BajaExcursion** (`bajaexcursion.com`, +52 664-119-2252)
+  - **GoDiscover Baja** (`godiscoverbaja.com`, +1 619-333-6245)
+  - **Ensenada Excursions & Tours** (`ensenadaexcursionsandtours.com`, +1 619-273-3447 / WA +52 646-277-9090; 5% card fee)
 
 ---
 
@@ -31,10 +32,10 @@
 
 ---
 
-## 4. Provisioning: Option 1 (Costco Strike Team) vs. Option 2 (Chef Fridge)
-* **Kill the 4-Store Grocery Marathon:** Do NOT drag 9 guys through multiple supermarkets. Friday Mercado Negro is dropped (after 7–10 AM prime hours; Saturday charter boat brings fresh catch!). Choose one streamlined provisioning path:
-  - **Option 1: Single-Stop Costco Strike Team:** Send 2 dads into Costco Ensenada (`Carr. Transpeninsular #4179`) with a pre-agreed list (prime steaks, beer, tequila, garrafón water/sealed ice, charcoal, tortillas, snacks) while the other 7 guys chill nearby or grab quick street tacos. (US membership works; pay with Pesos cash or physical Visa/MC).
-  - **Option 2: Pre-Stocked Fridge via Private Chef / Concierge:** Have the private chef or property concierge stock the fridge and bar prior to 3:00 PM check-in so zero grocery stops are required.
+## 4. Provisioning: Option 1 (TJ Costco / Rosarito Strike Team) vs. Option 2 (Chef Fridge)
+* **Kill the 4-Store Grocery Marathon:** Do NOT drag 9 guys through multiple supermarkets. Friday Mercado Negro is dropped (after 7–10 AM prime hours; Saturday charter boat brings fresh catch!). Choose one streamlined provisioning path on the short 20-min PedEast → Real del Mar run:
+  - **Option 1: Single-Stop TJ / Rosarito Strike Team:** Send 2 dads into **Costco Tijuana** (Vía Rápida / Río, en route south of PedEast) or **Walmart / Calimax Rosarito** (5–10 min from Real del Mar) with a pre-agreed list (prime steaks, beer, tequila, garrafón water/sealed ice, charcoal, tortillas, snacks) while the other 7 guys grab street tacos nearby or roll straight to the house. *(US Costco membership works; pay with Pesos cash or physical Visa/MC).*
+  - **Option 2: Pre-Stocked Fridge via Private Chef / Concierge:** Have the private chef (`Arcel's Catering`, Rosarito-based ~5 min away) or property concierge stock the fridge and outdoor cocktail kiosk bar prior to 3:00 PM check-in so zero grocery stops are required.
 
 ---
 

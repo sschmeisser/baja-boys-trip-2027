@@ -2,17 +2,40 @@
   "project": "baja-boys-trip-2027",
   "created_at": "2026-11-27",
   "last_updated": "2026-11-27",
-  "status": "choices_locked_ready_for_buddy_poll",
+  "status": "fully_locked_ready_to_book",
   "headcount": 9,
   "locked_decisions": {
-    "organizer_and_settlement": "Stefan organizes and floats all major bookings; group settles via Splitwise (no upfront deposit gate)",
-    "budget_target": "Sweet Spot (~$1,120-$1,500/dad flyers door-to-door)",
+    "organizer_and_settlement": "Stefan organizes and floats all major bookings; group settles via Splitwise (no buddy voting needed)",
+    "locked_house": {
+      "id": "776948512391848224",
+      "title": "Beautiful House with Ocean and Mountain View (Real del Mar Estate)",
+      "url": "https://www.airbnb.com/rooms/776948512391848224?adults=9&check_in=2027-04-16&check_out=2027-04-19",
+      "area": "Real del Mar 24/7 guard-gated community (~20m S of PedEast, ~60m N of Ensenada Harbor)",
+      "bedrooms": 5,
+      "beds": 11,
+      "baths": 3.5,
+      "max_guests": 16,
+      "rating": 4.97,
+      "reviews": 72,
+      "live_3nt_total_incl_fees_usd": 3345,
+      "est_3nt_with_mx_tax_per_dad_9": "420-445",
+      "highlights": [
+        "Pool Table + Mini Golf + Private 24h Hot Tub + Fire Pit",
+        "Outdoor cocktail kiosk w/ bar, sink, BBQ grill & wood-burning oven",
+        "HDTV w/ Apple TV, HBO Max, Disney+, Prime, Netflix, standard cable + Bluetooth/AUX sound system",
+        "Central A/C & heating upstairs, 2 living rooms, 2 fireplaces ($100 optional gas)"
+      ],
+      "caveats": [
+        "~60 min north of Ensenada fishing pier (~6:15 AM Sat Sprinter departure)",
+        "3.5 baths across 9 guys; basement bedrooms use floor fans (no heating)",
+        "8 exterior security cameras, quiet hours, no live music"
+      ]
+    },
     "thu_sd_stay": "Ben's house (Chris/Omar car free) + 1-2 IHG suites on Stefan's points (Candlewood Hotel Circle 2BR or HIE National City/Chula Vista)",
-    "border_shuttle": "Option B: PedEast Walk (Stefan & Chris guide first-timers) + 14-16p MX Sprinter at Farmacia Roma",
-    "house_priority": "Within ~10 min of Ensenada fishing pier (A5 Casa del Angel / A6 The Point House primary; S1 / B4 north backups)",
-    "surfing": "2-4 guys surf San Miguel; rent boards + 4/3mm wetsuits + reef booties locally (zero airline board bags)",
-    "fishing": "Sergio's Sportfishing 12-Pack (50-ft cruiser, request 7:30-8:00 AM start) + 7 Niners vs 2 Raiders jackpot",
-    "private_chef": "Saturday night Catch-and-Cook at the rental",
+    "border_shuttle": "Option B: PedEast Walk (Stefan & Chris guide first-timers) + 14-16p MX Sprinter at Farmacia Roma (20m to Real del Mar; Sat/Sun Ensenada runs)",
+    "surfing": "2-4 guys surf K-38 / Rosarito / San Miguel; rent boards + 4/3mm wetsuits + reef booties locally (zero airline board bags)",
+    "fishing": "Sergio's Sportfishing 12-Pack (50-ft cruiser, Ensenada Harbor, request 7:30-8:00 AM start) + 7 Niners vs 2 Raiders jackpot",
+    "private_chef": "Saturday night Catch-and-Cook at Real del Mar cocktail kiosk (Arcel's Catering is Rosarito-based, 5m away!)",
     "big_dinner": "Manzanilla (Ensenada Harbor Baja-Med, Sunday early dinner before 6 PM close)"
   },
   "blackout_dates": [
@@ -25,98 +48,36 @@
     "id": "W3",
     "travel_thu": "2027-04-15",
     "checkin_fri": "2027-04-16",
-    "checkout_mon": "2027-04-19",
-    "notes": "Zero school breaks, NBA Playoffs Tip-Off Sat Apr 17, NHL Playoffs Rd 1, clean of NORRA 1000. Note: Thu Apr 15 is US Tax Day; Ovation of the Seas docks Sun Apr 18 (skip downtown midday)."
+    "checkout_mon": "2027-04-19"
   },
   "crew": [
-    { "name": "Stefan", "origin": "San Jose, CA", "hub": "SJC", "nfl": "49ers", "transit": "SJC->SAN nonstop w/ Bobby (~$288 RT live Nov 27)", "vote": null },
-    { "name": "Bobby", "origin": "Fremont, CA", "hub": "SJC", "nfl": "49ers", "transit": "Drive ~25m to SJC, fly w/ Stefan (~$288 RT)", "vote": null },
-    { "name": "Carlos", "origin": "Modesto, CA", "hub": "SMF_or_FAT", "nfl": "Raiders", "transit": "SMF (~$268 RT + $70 pkg) or FAT (~$308-$318 RT) nonstop", "vote": null },
-    { "name": "Craig", "origin": "Boise, ID", "hub": "BOI", "nfl": "49ers", "transit": "BOI->SAN nonstop (Thu 7:11p AK $69 + Mon 6:33p AK $109 = $178 RT!)", "vote": null },
-    { "name": "Jimmy", "origin": "Boise, ID", "hub": "BOI", "nfl": "49ers", "transit": "BOI->SAN nonstop w/ Craig", "vote": null },
-    { "name": "Seamus", "origin": "Portland, OR", "hub": "PDX", "nfl": "49ers", "transit": "PDX->SAN nonstop (~$358 RT)", "vote": null },
-    { "name": "Chris", "origin": "Los Angeles, CA", "hub": "LAX_drive", "nfl": "49ers", "transit": "Carpool w/ Omar to Ben's in SD ($0 parking); PedEast co-pilot", "vote": null },
-    { "name": "Omar", "origin": "Los Angeles, CA", "hub": "LAX_drive", "nfl": "Raiders", "transit": "Carpool w/ Chris to Ben's in SD ($0 parking)", "vote": null },
-    { "name": "Ben", "origin": "San Diego, CA", "hub": "SAN_local", "nfl": "49ers", "transit": "Local SD host; stages Chris/Omar car + shared Uber XL to PedEast", "vote": null }
-  ],
-  "rentals_w3_shortlist": [
-    {
-      "code": "A5",
-      "id": "48888016",
-      "title": "Casa del Angel—Luxurious Home Beach Side",
-      "url": "https://www.airbnb.com/rooms/48888016",
-      "tier": "primary_10m_pier",
-      "bedrooms": 6,
-      "beds": 9,
-      "baths": 7,
-      "max_guests": 14,
-      "rating": 4.98,
-      "reviews": 115,
-      "base_nightly_usd": 671.5,
-      "est_all_in_per_dad_9": "300-325",
-      "drive_to_harbor_min": 10
-    },
-    {
-      "code": "A6",
-      "id": "21882661",
-      "title": "The Point House - Ensenada",
-      "url": "https://www.airbnb.com/rooms/21882661",
-      "tier": "primary_10m_pier",
-      "bedrooms": 5,
-      "beds": 9,
-      "baths": 4,
-      "max_guests": 16,
-      "rating": 4.86,
-      "reviews": 114,
-      "base_nightly_usd": 470.69,
-      "est_all_in_per_dad_9": "215-235",
-      "drive_to_harbor_min": 10
-    },
-    {
-      "code": "S1",
-      "id": "986410379462136175",
-      "title": "Big Beautiful Plaza Del Mar Home",
-      "url": "https://www.airbnb.com/rooms/986410379462136175",
-      "tier": "backup_north_35m",
-      "bedrooms": 6,
-      "beds": 9,
-      "baths": 5.5,
-      "max_guests": 16,
-      "rating": 4.94,
-      "reviews": 34,
-      "base_nightly_usd": 734.0,
-      "est_all_in_per_dad_9": "330-360 (+30-60 shuttle)",
-      "drive_to_harbor_min": 35
-    },
-    {
-      "code": "B4",
-      "id": "721905457426434150",
-      "title": "Triton's Place | Infinity Pool-Spa | Firepit",
-      "url": "https://www.airbnb.com/rooms/721905457426434150",
-      "tier": "backup_north_50m",
-      "bedrooms": 7,
-      "beds": 16,
-      "baths": 7,
-      "max_guests": 16,
-      "rating": 4.82,
-      "reviews": 28,
-      "base_nightly_usd": 719.0,
-      "est_all_in_per_dad_9": "335-360 (+pool heat & shuttle)",
-      "drive_to_harbor_min": 50
-    }
+    { "name": "Stefan", "origin": "San Jose, CA", "hub": "SJC", "nfl": "49ers", "transit": "SJC->SAN nonstop w/ Bobby (~$288 RT live Nov 27)" },
+    { "name": "Bobby", "origin": "Fremont, CA", "hub": "SJC", "nfl": "49ers", "transit": "Drive ~25m to SJC, fly w/ Stefan (~$288 RT)" },
+    { "name": "Carlos", "origin": "Modesto, CA", "hub": "SMF_or_FAT", "nfl": "Raiders", "transit": "SMF (~$268 RT + $70 pkg) or FAT (~$308-$318 RT) nonstop" },
+    { "name": "Craig", "origin": "Boise, ID", "hub": "BOI", "nfl": "49ers", "transit": "BOI->SAN nonstop (Thu 7:11p AK $69 + Mon 6:33p AK $109 = $178 RT!)" },
+    { "name": "Jimmy", "origin": "Boise, ID", "hub": "BOI", "nfl": "49ers", "transit": "BOI->SAN nonstop w/ Craig" },
+    { "name": "Seamus", "origin": "Portland, OR", "hub": "PDX", "nfl": "49ers", "transit": "PDX->SAN nonstop (~$358 RT)" },
+    { "name": "Chris", "origin": "Los Angeles, CA", "hub": "LAX_drive", "nfl": "49ers", "transit": "Carpool w/ Omar to Ben's in SD ($0 parking); PedEast co-pilot" },
+    { "name": "Omar", "origin": "Los Angeles, CA", "hub": "LAX_drive", "nfl": "Raiders", "transit": "Carpool w/ Chris to Ben's in SD ($0 parking)" },
+    { "name": "Ben", "origin": "San Diego, CA", "hub": "SAN_local", "nfl": "49ers", "transit": "Local SD host; stages Chris/Omar car + shared Uber XL to PedEast" }
   ],
   "budget_per_dad_9_guys_usd": {
-    "part_a_shared_baja_pot": {
-      "value_a6": "795-935",
-      "sweet_spot_a5": "900-1050"
+    "part_a_shared_baja_pot_splitwise": {
+      "real_del_mar_house_est_w_tax": "420-445",
+      "sprinter_pedeast_plus_sat_sun_ensenada": "190-240",
+      "fishing_sergios_12pack_all_in": "170-185",
+      "private_chef_catch_and_cook": "95-120",
+      "manzanilla_dinner": "70-105",
+      "costco_bar_mixers_steaks_ice": "120-145",
+      "subtotal": "1065-1240"
     },
     "part_b_individual_travel": {
       "la_sd_drivers": "30-60",
       "flyers_with_ihg_pts": "180-360 (+park/Uber)"
     },
     "true_door_to_door_total": {
-      "drivers": "825-995",
-      "flyers": "1120-1500"
+      "drivers": "1100-1300",
+      "flyers": "1260-1620"
     }
   },
   "live_site_url": "https://sschmeisser.github.io/baja-boys-trip-2027/"

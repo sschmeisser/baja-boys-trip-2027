@@ -1,11 +1,42 @@
-# Rentals Shortlist & QA Audit Log (W3: Apr 16–19, 2027, 9 Guys)
+# Rentals Shortlist, Live Pricing & QA Audit Log (W3: Apr 16–19, 2027, 9 Guys)
 
-Source dataset: `/home/stefan/Projects/airbnb/tahoe-cabin-finder/data/baja_all_listings.json` (2,165 listings scraped `2026-11-21`).  
-**Crucial Pricing Caveat:** Raw scraped nightly rates had **no `adults=` parameter** (may exclude extra-guest fees for 9 adults), pulled Nov/Dec 2026 auto-dates, and exclude Mexico's **21% lodging/IVA tax** (except `B5` where 21% is shown) + **~14% Airbnb guest service fee** + cleaning. Budget **~1.35x–1.45x** raw base for real checkout, and **always verify live on Airbnb for 9 adults on Apr 16–19, 2027**.
+Source dataset: `/home/stefan/Projects/airbnb/tahoe-cabin-finder/data/baja_all_listings.json` (2,165 listings scraped `2026-11-21`), plus **live Playwright/Chromium Airbnb checkout verification** on `2026-11-27` for `2027-04-16` to `2027-04-19` (`adults=9`).
 
 ---
 
-## 1. Primary Finalists (Open `W3` Apr 16–19, ≥ 9 Beds, 45yo-Dad QA Audited)
+## 0. LOCKED HOUSE: Real del Mar Ocean-View Estate (`776948512391848224`)
+Per Stefan's final criteria (**Pool Table is a must**, bartender-friendly bar setup is ideal, **A/C & Heating ignored**):
+
+- **Property:** [Beautiful House with Ocean and Mountain View](https://www.airbnb.com/rooms/776948512391848224?adults=9&check_in=2027-04-16&check_out=2027-04-19) — **Real del Mar** (24/7 guard-gated community, **~20 min south of PedEast**, **~60 min north of Ensenada Harbor**)
+- **Size & Rating:** **`5 BR / 11 beds / 3.5 BA` (cap 16)** · **`4.97★` (72 reviews)**
+- **Live Price (`Apr 16–19, 2027`, 9 guests):** **`$3,345` total incl. Airbnb & cleaning fees** *(down from `$3,935` pre-price-check; add ~20% MX lodging/IVA taxes -> **`~$420–$445/dad`**)*
+- **House Entertainment & Bartender Setup:**
+  - **Pool Table + Mini Golf + Private 24h Hot Tub + Fire Pit**
+  - **Outdoor Cocktail Kiosk:** Bar w/ sink, BBQ grill & wood-burning oven
+  - **Lounge & AV:** 2 living rooms, HDTV w/ Apple TV, HBO Max, Disney+, Prime, Netflix, standard cable + Bluetooth/AUX sound system
+  - Central A/C & heating upstairs, 2 fireplaces (`$100` optional gas)
+- **Operational Notes & Caveats:**
+  - **3.5 baths** across 9 guys (coordinate morning showers); basement bedrooms use floor fans (no heating).
+  - **8 exterior security cameras**, HOA quiet hours, no live music.
+  - **~60 min north of Ensenada Harbor** -> plan **~6:15 AM Saturday Sprinter departure** for Sergio's 12-Pack (requesting 7:30–8:00 AM boat start).
+
+---
+
+## 1. Live Airbnb W3 Check (`Apr 16–19, 2027`, 9 Adults — Nov 27, 2026 Run)
+Live headless browser checks proved Nov 21 static scraped base rates diverged significantly on several properties:
+- **`776948512391848224` (Real del Mar Estate — LOCKED):** **`$3,345`** live 3-nt incl. fees (`5 BR / 11 bd / 3.5 BA`, Pool Table + Cocktail Kiosk Bar + 24h Hot Tub).
+- **`48888016` (Casa del Angel — `A5`):** **`$2,211`** live 3-nt (`6 BR / 9 bd / 7 BA`, Playa Hermosa, pool, no pool table).
+- **`21882661` (The Point House — `A6`):** **`$1,550`** live 3-nt (`5 BR / 9 bd / 4 BA`, Playa Hermosa, bar, no pool/hot tub/pool table).
+- **`986410379462136175` (Plaza Del Mar Home — `S1`):** **`$2,439`** live 3-nt (`6 BR / 9 bd / 5.5 BA`, La Misión, 75" TV, shared HOA pool).
+- **`721905457426434150` (Triton's Place — `B4`):** Jumped from `$719/nt` raw to **`$5,890`** live 3-nt.
+- **Other Live-Checked Candidates (`Apr 16–19, 2027`, 9 guests):**
+  - `1642149147276430886`: `$2,690` live | `51508790`: `$2,397` live | `5337823`: `$2,150` live | `1155369575488804824`: `$1,988` live | `1078234283306643800`: `$1,024` live | `659646893948879133`: `$1,021` live
+  - `14265498` (*Villa Crucero*): `$1,500` live (**host lives upstairs** — eliminated)
+  - `735583464648349650` (*Gran Casa del Sol* — `A9`): `$1,038` live, **only 2 bathrooms confirmed** across 17 beds (too tight for 9 dads)
+
+---
+
+## 2. Historical Runner-Up Reference (`A5`, `A6`, `B4`, `S1` Before Real del Mar Lock)
 
 **QA Gate Applied:** All finalists below are confirmed open on `2027-04-16` through `2027-04-19` (`available: true`, `availableForCheckin/Checkout: true`), have `Smoke alarm`, `Carbon monoxide alarm`, `Essentials`, `Washer`, `Dryer`, and `Hot water` active in JSON metadata, and are single-compound properties with verified bathroom counts. Where a finalist has an explicit metadata gap (e.g., `A5` missing `Heating` & `A/C`), it is flagged directly below for mandatory host confirmation before booking.
 
