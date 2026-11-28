@@ -16,11 +16,11 @@ Real del Mar Ocean-View Estate (24/7 gated, 20 min south of the San Ysidro borde
 The Playbook:
 • Thu Apr 15: Fly into SAN or drive down (booking nearby IHG rooms on points once Ben confirms his neighborhood so Thursday night is together)
 • Fri Apr 16: 9:15 AM rally -> Walk across San Ysidro border together -> 3 quick Ubers (~$13-$15/car, 20 min) to the house + grill/pool table night
-• Sat Apr 17: Private Sprinter van (~6:15 AM) -> Sergio's 50-ft boat out of Ensenada -> NBA/NHL Playoffs -> Private Catch-and-Cook Chef at our kiosk bar
+• Sat Apr 17: Local charter van (~6:15 AM) -> Sergio's 50-ft boat out of Ensenada (fish cleaned & filleted at harbor!) -> NBA/NHL Playoffs -> DIY Catch-and-Cook BBQ & wood oven at our kiosk bar
 • Sun Apr 18: Local surf via Uber at K-38 / Rosarito (rent boards & wetsuits locally — NO airline board bags) -> Playoffs -> Grill & wood-oven dinner at the house
 • Mon Apr 19: 10:30 AM Ubers 20 min back to San Ysidro border -> flights >= 3:30 PM
 
-Est. Cost: ~$686-$806/guy shared (Venmo or cash after the trip — see full itemized breakdown on the site) + flights (~$178-$358)
+Est. Cost: ~$578-$661/guy shared (Venmo or cash after the trip — see full itemized breakdown on the site) + flights (~$178-$358)
 
 Check your exact nonstop flights, PedEast border walkthrough & room details here:
 https://sschmeisser.github.io/baja-boys-trip-2027/

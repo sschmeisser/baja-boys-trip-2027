@@ -32,11 +32,10 @@
       ]
     },
     "thu_sd_stay": "Confirm Ben's neighborhood and book nearby IHG rooms/suites on Stefan's points so everyone hangs out together Thursday night",
-    "border_shuttle": "PedEast Walk (Stefan & Chris guide first-timers) -> 3 quick Ubers (~$15-$20/car, 20m to Real del Mar); 14-16p MX Sprinter booked ONLY for Saturday Ensenada fishing charter",
-    "surfing": "2-4 guys surf K-38 / Rosarito / San Miguel via Uber; rent boards + 4/3mm wetsuits + reef booties locally (zero airline board bags)",
-    "fishing": "Sergio's Sportfishing 12-Pack (50-ft cruiser, Ensenada Harbor, request 7:30-8:00 AM start) + 7 Niners vs 2 Raiders jackpot",
-    "private_chef": "Saturday night Catch-and-Cook at Real del Mar cocktail kiosk (Arcel's Catering is Rosarito-based, 5m away!)",
-    "sunday_dinner": "At the house — grill & wood-burning oven together at our kiosk bar (Manzanilla skipped; zero long Sunday drive)"
+    "border_shuttle": "Walk San Ysidro PedEast together -> 3 quick Ubers (~$13-$15/car, 20 min to Real del Mar); Sat-only local 12-15p Toyota Hiace w/ driver (~$243-$360) for Ensenada fishing",
+    "surfing": "2-4 guys surf K-38 / Rosarito via Uber; rent boards + 4/3mm wetsuits + reef booties locally (zero airline board bags)",
+    "fishing": "Sergio's 50-ft charter boat (Ensenada Harbor, request 7:30-8:00 AM start) + dockside harbor fish cleaning/filleting",
+    "meals": "DIY Catch-and-Cook Saturday + BBQ grill & wood-burning oven Sunday at Real del Mar kiosk bar (no private chef, no Manzanilla drive)"
   },
   "blackout_dates": [
     {
@@ -64,21 +63,20 @@
   "budget_per_dad_9_guys_usd": {
     "part_a_shared_group_expenses_venmo_cash": {
       "real_del_mar_house_net_after_50pct_credit": "210-223 (~$3,780-$4,005 less 50% credit)",
-      "sat_fishing_sprinter_only": "40-65",
+      "sat_fishing_van_local_hiace_only": "27-40 (~$243-$360 total vs $684-$995 tourist Sprinter)",
       "sd_border_ubers_us_side": "17-24",
       "tijuana_rosarito_short_ubers_mx_rates": "14-19",
-      "fishing_sergios_12pack_all_in": "170-185",
-      "private_chef_catch_and_cook": "95-120",
+      "fishing_sergios_50ft_boat_all_in_with_filleting": "170-185",
       "costco_grill_bar_provisioning_fri_to_sun": "140-170",
-      "subtotal": "686-806"
+      "subtotal": "578-661"
     },
     "part_b_individual_travel": {
       "la_sd_drivers": "30-60",
       "flyers_with_ihg_pts": "178-358 (+30-60 home airport/Thu dinner)"
     },
     "true_door_to_door_total": {
-      "drivers": "715-865",
-      "flyers": "895-1225"
+      "drivers": "608-721",
+      "flyers": "785-1080"
     }
   },
   "live_site_url": "https://sschmeisser.github.io/baja-boys-trip-2027/"

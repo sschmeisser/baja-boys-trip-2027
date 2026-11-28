@@ -159,7 +159,7 @@ window.addEventListener("DOMContentLoaded", () => {
     { c: [32.5425, -117.0294], col: "#0f766e", t: "San Ysidro Walk-Across Border (PedEast)", d: "24/7 pedestrian bridge: walk across together -> grab free FMM -> walk 1 block -> Ubers" },
     { c: [32.4486, -117.1023], col: "#d95d24", t: "Real del Mar Estate (Basecamp)", d: "20 min south of border · Pool table, kiosk bar, hot tub" },
     { c: [32.2756, -117.0186], col: "#b45309", t: "K-38 / Rosarito Surf", d: "Short Uber run · local board & wetsuit rentals" },
-    { c: [31.8635, -116.6285], col: "#d95d24", t: "Ensenada Harbor", d: "Sat Sprinter -> Sergio's 50-ft Charter Boat (60 min south)" }
+    { c: [31.8635, -116.6285], col: "#d95d24", t: "Ensenada Harbor", d: "Sat Local Charter Van -> Sergio's 50-ft Charter Boat (60 min south)" }
   ];
 
   stops.forEach((s) => {
