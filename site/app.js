@@ -72,21 +72,21 @@ const CREW_ROUTES = {
       "<strong>Fri Morning:</strong> Ride to the San Ysidro walk-across border gate (PedEast) with the flyers, meet Ben, Chris &amp; Omar at the entrance, cross on foot together, and take Ubers (~20 min) down to Real del Mar.",
       "<strong>Mon:</strong> Walk north back across the border around midday and reach SAN by ~1:00 PM for the 3:45 PM SW or 4:18 PM AK flight home."
     ],
-    note: "<strong>Cash Tip:</strong> Convert some pesos ahead of Friday morning for street tacos, tolls, and boat tips."
+    note: "<strong>Payment Tip:</strong> Credit cards and US dollars work almost everywhere—just bring a little USD cash for Saturday boat crew &amp; fish-cleaning tips."
   },
   chris_omar: {
-    badge: "SoCal · LA Drive",
+    badge: "SoCal · Los Angeles",
     name: "Chris & Omar · Los Angeles",
-    airport: "Carpool I-5 → Park at Ben's",
+    airport: "I-5 South or Amtrak Surfliner",
     flightsHtml: `
-      <p><strong>Drive Plan:</strong> Roll south down I-5 Thursday morning (before 10am) or evening (after 7pm) to dodge OC traffic.<br><em>Backup:</em> Amtrak Pacific Surfliner from LA Union Station into San Diego.</p>
+      <p><strong>Travel Options:</strong> Drive south on I-5 (before 10am or after 7pm to dodge OC traffic) or take the Amtrak Pacific Surfliner from LA Union Station into San Diego.</p>
     `,
     steps: [
-      "<strong>Thu:</strong> Park at Ben's house for the weekend and meet the crew for casual dinner and drinks nearby.",
-      "<strong>Fri 9:15 AM:</strong> Share an Uber with Ben to the San Ysidro walk-across border gate (PedEast), meet the flyers outside, walk across together, and Uber (~20 min) to Real del Mar.",
-      "<strong>Mon:</strong> Reverse the trip—cross north with the group, hop in an Uber back to Ben's, grab your car, and cruise back up to LA."
+      "<strong>Thu:</strong> Head down from LA on your own schedule and meet the crew near Ben's for casual dinner and beers.",
+      "<strong>Fri 9:15 AM:</strong> Share Ubers to the San Ysidro walk-across border gate (PedEast), meet the rest of the crew outside, walk across together, and take 3 Ubers (~20 min) to Real del Mar.",
+      "<strong>Mon:</strong> Cross back north with the group around midday and head back up to LA."
     ],
-    note: "<strong>Extra Space:</strong> Leaving the car at Ben's lets you bring any extra weekend gear cleanly from LA."
+    note: "<strong>Note:</strong> Once we confirm Ben's neighborhood, we'll share the exact Thursday meetup hotel &amp; dinner spot."
   },
   ben: {
     badge: "San Diego · Local Host",
@@ -96,8 +96,8 @@ const CREW_ROUTES = {
       <p><strong>San Diego Base:</strong> Once we confirm your neighborhood, we'll book our Thursday IHG hotel nearby so everyone hangs together that night.</p>
     `,
     steps: [
-      "<strong>Thu:</strong> Host Chris &amp; Omar's car for the weekend and rally the crew near your place for dinner and beers.",
-      "<strong>Fri 9:15 AM:</strong> Uber down to the San Ysidro walk-across border gate (PedEast) with Chris and Omar, meet the flyers at the entrance, walk across together, and head to the house.",
+      "<strong>Thu:</strong> Rally the crew around your neighborhood for casual dinner and beers once everyone gets into town.",
+      "<strong>Fri 9:15 AM:</strong> Uber down to the San Ysidro walk-across border gate (PedEast), meet everyone at the entrance, walk across together, and head to the house.",
       "<strong>Mon:</strong> Cross back north around midday with the group and head straight home by early afternoon."
     ],
     note: "<strong>Need From You:</strong> Drop your neighborhood/cross-streets in the group chat so we can grab the nearest IHG hotel."
@@ -159,7 +159,7 @@ window.addEventListener("DOMContentLoaded", () => {
     { c: [32.5425, -117.0294], col: "#0f766e", t: "San Ysidro Walk-Across Border (PedEast)", d: "24/7 pedestrian bridge: walk across together -> grab free FMM -> walk 1 block -> Ubers" },
     { c: [32.4486, -117.1023], col: "#d95d24", t: "Real del Mar Estate (Basecamp)", d: "20 min south of border · Pool table, kiosk bar, hot tub" },
     { c: [32.2756, -117.0186], col: "#b45309", t: "K-38 / Rosarito Surf", d: "Short Uber run · local board & wetsuit rentals" },
-    { c: [31.8635, -116.6285], col: "#d95d24", t: "Ensenada Harbor", d: "Sat Sprinter -> Sergio's Boat · Sun Manzanilla dinner" }
+    { c: [31.8635, -116.6285], col: "#d95d24", t: "Ensenada Harbor", d: "Sat Sprinter -> Sergio's 50-ft Charter Boat (60 min south)" }
   ];
 
   stops.forEach((s) => {

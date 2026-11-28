@@ -23,36 +23,33 @@
 - **LOCKED Private Chef — Saturday "Catch-and-Cook" at Real del Mar Cocktail Kiosk Bar:**
   - **Top Pick — Arcel's Catering (`arcelscatering.com` | `@arcelscatering`):** **Rosarito-based (~5 min from Real del Mar!)**, ~$65–$95/pp (`~$95–$120/dad` w/ tax & 15–20% tip). Preps Saturday's fresh yellowtail + ribeye/arrachera over our BBQ & wood-burning oven.
   - *Backups:* **Wine Route Baja** (`wineroutebaja.com`, ~$70–$110+/pp) or **Take a Chef** (`takeachef.com`, ~$60–$100/pp). Book 3–4 weeks out.
-- **LOCKED Signature Dinner — Sunday Early Dinner:**
-  - **Manzanilla** (*Av. Teniente José Azueta #139*, Ensenada Harbor): Baja-Med icon, great shared seafood & wine. **`~$70–$105/dad`** total (food/drinks + tax/tip). **CLOSED Mon–Tue; Sunday closes at 6:00 PM** → book ~3:30–4:30 PM Sunday seating!
-  - *(Daytime Mariscos Option: **La Guerrerense** at 1st & Alvarado on Saturday post-fishing — avoid Sunday midday cruise-ship crowds.)*
+- **Sunday Evening Dinner — At the House:**
+  - Eat at Real del Mar (grill steaks, wood-burning oven, leftover yellowtail tacos at the cocktail kiosk bar) — zero long Sunday drive back to Ensenada!
 
 ---
 
 ## 4. Sample Itinerary (`Thu Apr 15 – Mon Apr 19, 2027`)
-- **Thu Apr 15 (Low-PTO Arrival):** Flyers land afternoon or late evening into `SAN`; **1–2 IHG suites on Stefan's points** + Chris & Omar carpool LA→SD and park `$0` at **Ben's house**. Relaxed SD meetup dinner & drinks.
-- **Fri Apr 16 (Border Walk, 3 Ubers & House Hang):** 9:00–9:30 AM SD rally → **PedEast FMM** (Stefan & Chris guide first-timers) → walk 1 block past Farmacia Roma → **3 Ubers (`~$15–$20/car`, 20m)** to **Real del Mar Estate** (3:00 PM check-in; 2 dads split off on TJ Costco / Rosarito Walmart/Calimax bar & steak run). **100% AT THE HOUSE Friday afternoon & evening:** cocktail kiosk bar, grill/wood oven, pool table tournament, 24h private hot tub.
-- **Sat Apr 17 (Sprinter Charter Day, Playoffs & Catch-and-Cook):** **14–16p MX Sprinter (booked ONLY for Saturday)** picks up ~6:15 AM → Ensenada Harbor for **Sergio's 12-Pack (50-ft cruiser)** (request 7:30–8:00 AM boat start; 7 Niners vs. 2 Raiders yellowtail jackpot) → Sprinter returns everyone to house for **NBA Playoffs Tip-Off**, hot tub & naps → **Catch-and-Cook Private Chef** (`Arcel's Catering`) at the outdoor kiosk bar.
-- **Sun Apr 18 (Local Surf via Uber, Playoffs & Manzanilla):** Morning Ubers (`~$10–$15/car`) to **K-38 / Rosarito** surf (local board/wetsuit/bootie rentals) → house coffee, mini golf, pool table & **NBA/NHL Playoffs** → **ONE Sunday outing:** pre-arranged/Reserve Ubers south to **Manzanilla** early dinner (before 6:00 PM close) → last hot tub / fire pit night at the house.
-- **Mon Apr 19 (Relaxed Uber Departure):** 10:30–11:00 AM checkout → **3 Ubers (~20m) to PedEast** (~11:30 AM–12:15 PM walk across, ~1:00 PM SAN) → flights **`≥ 3:30 PM`** (carry-on only) / drivers back to LA.
+- **Thu Apr 15 (San Diego Arrival):** Flyers land afternoon or late evening into `SAN`; **IHG rooms/suites near Ben's covered on Stefan's points**; Chris & Omar come down from LA however they want. Relaxed SD meetup dinner & drinks together.
+- **Fri Apr 16 (Border Walk, 3 Ubers & House Hang):** 9:15 AM rally → San Ysidro walk-across border entrance (`PedEast`, free FMM) → walk 1 block past Farmacia Roma → **3 Ubers (`~$13–$15/car`, 20m)** to **Real del Mar Estate** (2 guys split off on Costco TJ / Rosarito bar & steak run). **100% AT THE HOUSE Friday afternoon & evening.**
+- **Sat Apr 17 (Sprinter Charter Day, Playoffs & Catch-and-Cook):** **14–16p MX Sprinter (booked ONLY for Saturday)** picks up ~6:15 AM → Ensenada Harbor for **Sergio's 50-ft cruiser** → Sprinter returns everyone to house for **NBA/NHL Playoffs** → **Catch-and-Cook Private Chef** (`Arcel's Catering`) at the outdoor kiosk bar.
+- **Sun Apr 18 (Local Surf via Uber, Playoffs & Backyard Dinner):** Morning Ubers to **K-38 / Rosarito** surf (local board/wetsuit/bootie rentals) → lazy afternoon at the house (pool table, mini golf, hot tub, Playoffs) → **BBQ grill & wood-burning oven dinner at the house**.
+- **Mon Apr 19 (Relaxed Uber Departure):** 10:30 AM checkout → **3 Ubers (20m) to San Ysidro border** → ~1:00 PM SAN → flights **`≥ 3:30 PM`** / LA drivers head home.
 
 ---
 
 ## 5. Honest Two-Part Door-to-Door Budget Math
 
-### Part A: Shared Baja Pot (Settled via Splitwise — 9 Dads)
-| Expense Component | Estimated Range (Per Dad / 9 Guys) |
+### Part A: Shared Baja Pot (Settled via Splitwise — 9 Guys)
+| Expense Component | Estimated Range (Per Guy / 9 Guys) |
 | :--- | :---: |
-| **Real del Mar Estate (3 nts `$3,345` + est. ~13–20% MX tax)** | **$420 – $445** |
+| **Real del Mar Estate (3 nts `$3,345` + tax — COMPED BY STEFAN)** | **$0** *(~$420–$445/guy value)* |
 | **Sat-Only 14–16p Fishing Sprinter (Real del Mar ↔ Ensenada)** | **$40 – $65** |
-| **San Diego Border Ubers (US side Uber XLs ↔ PedEast RT)** | **$17 – $24** |
-| **Tijuana & Rosarito Ubers (`~$13–$15/car` PedEast↔House + Costco/K-38)** | **$14 – $19** |
-| **Sunday Ensenada Ubers (House ↔ Manzanilla RT @ `~$58–$68/car/way`)** | **$39 – $46** |
-| **Fishing (Sergio's 12-Pack + license + rod + tip + fillet)** | **$170 – $185** |
+| **San Diego Border Ubers (US side Uber XLs ↔ San Ysidro RT)** | **$17 – $24** |
+| **Tijuana & Rosarito Ubers (`~$13–$15/car` Border↔House + Costco/K-38)** | **$14 – $19** |
+| **Fishing (Sergio's 50-ft Boat + license + rod + tip + fillet)** | **$170 – $185** |
 | **Private Chef (`Arcel's` Catch-and-Cook at kiosk + tip)** | $95 – $120 |
-| **Manzanilla Early Dinner (Sunday Harbor)** | $70 – $105 |
-| **Costco / Rosarito Bar Stock, Mixers, Steaks, Grill & Ice** | $120 – $145 |
-| **Subtotal: Shared Baja Pot (Splitwise)** | **`~$985 – $1,154 / guy`** |
+| **Costco / Rosarito Grill, Wood Oven, Bar Stock, Steaks & Ice (Fri–Sun)** | $140 – $170 |
+| **Subtotal: Shared Baja Pot (Splitwise)** | **`~$476 – $583 / guy`** |
 
 ### Part B: Individual Travel & Extras (Out-of-Pocket)
 | Expense Component | Estimated Range (Per Guy) |
@@ -62,5 +59,5 @@
 | **Home Airport Ubers/Parking or SoCal Gas + Thu Dinner/Surf Rental** | $30 – $60+ |
 
 ### True All-In Door-to-Door Estimate
-- **LA / SD Drivers:** **`~$1,015 – $1,215 / guy`**
-- **Flyers (SAN Nonstops + Thu IHG Points Comp):** **`~$1,195 – $1,575 / guy`**
+- **LA / SD Drivers:** **`~$505 – $645 / guy`**
+- **Flyers (SAN Nonstops + Airbnb & Thu IHG Points Comped by Stefan):** **`~$685 – $1,000 / guy`**

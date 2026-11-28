@@ -31,12 +31,12 @@
         "8 exterior security cameras, quiet hours, no live music"
       ]
     },
-    "thu_sd_stay": "Ben's house (Chris/Omar car free) + 1-2 IHG suites on Stefan's points (Candlewood Hotel Circle 2BR or HIE National City/Chula Vista)",
+    "thu_sd_stay": "Confirm Ben's neighborhood and book nearby IHG rooms/suites on Stefan's points so everyone hangs out together Thursday night",
     "border_shuttle": "PedEast Walk (Stefan & Chris guide first-timers) -> 3 quick Ubers (~$15-$20/car, 20m to Real del Mar); 14-16p MX Sprinter booked ONLY for Saturday Ensenada fishing charter",
     "surfing": "2-4 guys surf K-38 / Rosarito / San Miguel via Uber; rent boards + 4/3mm wetsuits + reef booties locally (zero airline board bags)",
     "fishing": "Sergio's Sportfishing 12-Pack (50-ft cruiser, Ensenada Harbor, request 7:30-8:00 AM start) + 7 Niners vs 2 Raiders jackpot",
     "private_chef": "Saturday night Catch-and-Cook at Real del Mar cocktail kiosk (Arcel's Catering is Rosarito-based, 5m away!)",
-    "big_dinner": "Manzanilla (Ensenada Harbor Baja-Med, Sunday early dinner before 6 PM close)"
+    "sunday_dinner": "At the house — grill & wood-burning oven together at our kiosk bar (Manzanilla skipped; zero long Sunday drive)"
   },
   "blackout_dates": [
     {
@@ -57,30 +57,28 @@
     { "name": "Craig", "origin": "Boise, ID", "hub": "BOI", "nfl": "49ers", "transit": "BOI->SAN nonstop (Thu 7:11p AK $69 + Mon 6:33p AK $109 = $178 RT!)" },
     { "name": "Jimmy", "origin": "Boise, ID", "hub": "BOI", "nfl": "49ers", "transit": "BOI->SAN nonstop w/ Craig" },
     { "name": "Seamus", "origin": "Portland, OR", "hub": "PDX", "nfl": "49ers", "transit": "PDX->SAN nonstop (~$358 RT)" },
-    { "name": "Chris", "origin": "Los Angeles, CA", "hub": "LAX_drive", "nfl": "49ers", "transit": "Carpool w/ Omar to Ben's in SD ($0 parking); PedEast co-pilot" },
-    { "name": "Omar", "origin": "Los Angeles, CA", "hub": "LAX_drive", "nfl": "Raiders", "transit": "Carpool w/ Chris to Ben's in SD ($0 parking)" },
-    { "name": "Ben", "origin": "San Diego, CA", "hub": "SAN_local", "nfl": "49ers", "transit": "Local SD host; stages Chris/Omar car + shared Uber XL to PedEast" }
+    { "name": "Chris", "origin": "Los Angeles, CA", "hub": "LAX_drive", "transit": "I-5 / Surfliner LA->SD" },
+    { "name": "Omar", "origin": "Los Angeles, CA", "hub": "LAX_drive", "transit": "I-5 / Surfliner LA->SD" },
+    { "name": "Ben", "origin": "San Diego, CA", "hub": "SAN_local", "transit": "Local SD rally host for Thursday night meetup" }
   ],
   "budget_per_dad_9_guys_usd": {
     "part_a_shared_baja_pot_splitwise": {
-      "real_del_mar_house_est_w_tax": "420-445",
+      "real_del_mar_house_comped_by_stefan": "0 (~$3,780-$4,005 value comped)",
       "sat_fishing_sprinter_only": "40-65",
       "sd_border_ubers_us_side": "17-24",
       "tijuana_rosarito_short_ubers_mx_rates": "14-19",
-      "sunday_ensenada_dinner_ubers": "39-46",
       "fishing_sergios_12pack_all_in": "170-185",
       "private_chef_catch_and_cook": "95-120",
-      "manzanilla_dinner": "70-105",
-      "costco_bar_mixers_steaks_ice": "120-145",
-      "subtotal": "985-1154"
+      "costco_grill_bar_provisioning_fri_to_sun": "140-170",
+      "subtotal": "476-583"
     },
     "part_b_individual_travel": {
       "la_sd_drivers": "30-60",
       "flyers_with_ihg_pts": "178-358 (+30-60 home airport/Thu dinner)"
     },
     "true_door_to_door_total": {
-      "drivers": "1015-1215",
-      "flyers": "1195-1575"
+      "drivers": "505-645",
+      "flyers": "685-1000"
     }
   },
   "live_site_url": "https://sschmeisser.github.io/baja-boys-trip-2027/"

@@ -20,9 +20,8 @@
 - **Saturday-Only Charter Sprinter (`Real del Mar ↔ Ensenada Harbor`, ~60 min each way):**
   - Book **14–16 pax High-Roof MX Sprinter ONLY for Saturday fishing** (`~6:15 AM` down Hwy 1D to Ensenada Harbor + afternoon pickup after Sergio's charter): **`~$360–$585` RT total w/ tip (`~$40–$65/guy`)**.
   - **Verified Operators:** **BajaExcursion** (`bajaexcursion.com`, +52 664-119-2252) · **GoDiscover Baja** (`godiscoverbaja.com`, +1 619-333-6245) · **Ensenada Excursions & Tours** (`ensenadaexcursionsandtours.com`, +1 619-273-3447 / WA +52 646-277-9090).
-- **Sunday Local Surf & Dinner Rides (MX Uber Rates):**
-  - **Costco TJ / Rosarito & K-38 Surf Runs:** Short coast UberX hops run **`~$5–$14 USD` per car (`~100–250 MXN`)**.
-  - **Sunday Manzanilla (Ensenada Harbor, ~60 min each way):** Uber.com baseline `Rosarito → Ensenada` is `~1,124 MXN`; from Real del Mar expect **`~1,200 MXN` / `~$58–$68 USD` per car each way (`~$351–$414` RT across 3 cars = `~$39–$46/guy`)** — **use Uber Reserve / confirm return willingness via app chat + cash tip**.
+- **Sunday Local Surf Rides (MX Uber Rates):**
+  - **Costco TJ / Rosarito & K-38 Surf Runs:** Short coast UberX hops run **`~$5–$14 USD` per car (`~100–250 MXN`)**. *(Zero long Sunday drive to Ensenada—dinner is BBQ & wood-burning oven back at the house.)*
 
 ---
 
@@ -37,7 +36,7 @@
 
 ## 4. Provisioning: Option 1 (TJ Costco / Rosarito Strike Team) vs. Option 2 (Chef Fridge)
 * **Kill the 4-Store Grocery Marathon:** Do NOT drag 9 guys through multiple supermarkets. Friday Mercado Negro is dropped (after 7–10 AM prime hours; Saturday charter boat brings fresh catch!). Choose one streamlined provisioning path on the short 20-min PedEast → Real del Mar run:
-  - **Option 1: Single-Stop TJ / Rosarito Strike Team:** Send 2 dads into **Costco Tijuana** (Vía Rápida / Río, en route south of PedEast) or **Walmart / Calimax Rosarito** (5–10 min from Real del Mar) with a pre-agreed list (prime steaks, beer, tequila, garrafón water/sealed ice, charcoal, tortillas, snacks) while the other 7 guys grab street tacos nearby or roll straight to the house. *(US Costco membership works; pay with Pesos cash or physical Visa/MC).*
+  - **Option 1: Single-Stop TJ / Rosarito Strike Team:** Send 2 dads into **Costco Tijuana** (Vía Rápida / Río, en route south of PedEast) or **Walmart / Calimax Rosarito** (5–10 min from Real del Mar) with a pre-agreed list (prime steaks, beer, tequila, garrafón water/sealed ice, charcoal, tortillas, snacks) while the other 7 guys grab street tacos nearby or roll straight to the house. *(US Costco membership works; credit cards & USD accepted).*
   - **Option 2: Pre-Stocked Fridge via Private Chef / Concierge:** Have the private chef (`Arcel's Catering`, Rosarito-based ~5 min away) or property concierge stock the fridge and outdoor cocktail kiosk bar prior to 3:00 PM check-in so zero grocery stops are required.
 
 ---
@@ -50,7 +49,7 @@
 ## 6. Baja Dad Health, Cash & Safety Protocol
 Keep this compact checklist handy in the group chat and glove box:
 - **Hydration & Water Safety:** Drink **sealed garrafón water** and use **bagged commercial ice** only (NO tap water, NO fridge icemaker ice).
-- **Cash:** Carry `~$150–$200 USD` equivalent in **MXN Pesos cash** per guy (crucial for street tacos, boat captain/filleting tips, tolls, and cash-only spots).
+- **Cash & Cards:** Credit cards and US dollars work almost everywhere in Tijuana/Rosarito—only bring **USD cash for Saturday fishing boat & dockside filleting tips**.
 - **Pharma / First Aid Kit:** Bring **Dramamine / Bonine** (boat day is rolling), **Liquid IV** (electrolytes/hangover), **Tums / Pepto-Bismol**, and **Imodium**.
 - **Ocean Safety:** San Miguel / local reef booties (sharp rocks/urchins), plus tweezers and white vinegar (for sea urchin spine removal).
 - **Tech & Maps:** Verify US carrier **Mexico roaming** is active before crossing; download **offline Google Maps** for Ensenada and Valle de Guadalupe.
