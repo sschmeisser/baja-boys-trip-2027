@@ -42,7 +42,7 @@
 ---
 
 ## 5. Organizing & Settlement Model
-- **Single Organizer + Splitwise:** Stefan coordinates and floats the house, Sprinter, fishing charter, and chef bookings; everyone settles cleanly via **Splitwise** (no upfront deposit gate, though everyone must verify an unexpired US Passport Book before locking flights).
+- **Single Organizer + Venmo / Cash:** Stefan coordinates and floats the house, Sprinter, fishing charter, and chef bookings; everyone squares up afterward via **Venmo or cash** (no app onboarding needed, though everyone must verify an unexpired US Passport Book before booking flights).
 
 ---
 

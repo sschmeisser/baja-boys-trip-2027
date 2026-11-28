@@ -39,25 +39,25 @@
 
 ## 5. Honest Two-Part Door-to-Door Budget Math
 
-### Part A: Shared Baja Pot (Settled via Splitwise — 9 Guys)
+### Part A: Shared Baja Pot (Settled via Venmo / Cash — 9 Guys)
 | Expense Component | Estimated Range (Per Guy / 9 Guys) |
 | :--- | :---: |
-| **Real del Mar Estate (3 nts `$3,345` + tax — COMPED BY STEFAN)** | **$0** *(~$420–$445/guy value)* |
+| **Real del Mar Estate (3 nts `$3,345` + tax net 50% credit)** | **$210 – $223** |
 | **Sat-Only 14–16p Fishing Sprinter (Real del Mar ↔ Ensenada)** | **$40 – $65** |
 | **San Diego Border Ubers (US side Uber XLs ↔ San Ysidro RT)** | **$17 – $24** |
 | **Tijuana & Rosarito Ubers (`~$13–$15/car` Border↔House + Costco/K-38)** | **$14 – $19** |
 | **Fishing (Sergio's 50-ft Boat + license + rod + tip + fillet)** | **$170 – $185** |
 | **Private Chef (`Arcel's` Catch-and-Cook at kiosk + tip)** | $95 – $120 |
 | **Costco / Rosarito Grill, Wood Oven, Bar Stock, Steaks & Ice (Fri–Sun)** | $140 – $170 |
-| **Subtotal: Shared Baja Pot (Splitwise)** | **`~$476 – $583 / guy`** |
+| **Subtotal: Shared Baja Pot (Venmo / Cash)** | **`~$686 – $806 / guy`** |
 
 ### Part B: Individual Travel & Extras (Out-of-Pocket)
 | Expense Component | Estimated Range (Per Guy) |
 | :--- | :---: |
 | **Flights (Thu Apr 15 → Mon Apr 19 SAN nonstops, carry-on only)** | $178 – $358 |
-| **Thu San Diego Lodging (IHG near Ben's covered on Stefan's points)** | **$0** *(comp/points)* |
+| **Thu San Diego Lodging (IHG near Ben's covered on points)** | **$0** |
 | **Home Airport Ubers/Parking or SoCal Gas + Thu Dinner/Surf Rental** | $30 – $60+ |
 
 ### True All-In Door-to-Door Estimate
-- **LA / SD Drivers:** **`~$505 – $645 / guy`**
-- **Flyers (SAN Nonstops + Airbnb & Thu IHG Points Comped by Stefan):** **`~$685 – $1,000 / guy`**
+- **LA / SD Drivers:** **`~$715 – $865 / guy`**
+- **Flyers (SAN Nonstops):** **`~$895 – $1,225 / guy`**

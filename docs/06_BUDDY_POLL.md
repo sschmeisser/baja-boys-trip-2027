@@ -1,26 +1,26 @@
 # Group Chat Announcement & Passport / Flight Tracker
 
-*Note: Stefan is locking the house and core bookings directly and settling via **Splitwise** — no buddy voting needed.*
+*Note: Stefan books the house and core reservations up front, and everyone settles up afterward via Venmo or cash.*
 
 ## Copy-Paste Group Announcement (iMessage / WhatsApp)
 ```text
-Baja Boys Trip 2027 is LOCKED — Thu Apr 15 to Mon Apr 19!
+Baja Boys Trip 2027 is ON — Thu Apr 15 to Mon Apr 19!
 
 Where we're staying:
-Real del Mar Ocean-View Estate (24/7 gated, 20m south of PedEast)
+Real del Mar Ocean-View Estate (24/7 gated, 20 min south of the San Ysidro border)
 • 5 BR / 11 beds / 3.5 BA
 • Pool Table + Mini Golf + 24h Private Hot Tub + Fire Pit
-• Outdoor Cocktail Kiosk (bar w/ sink, BBQ grill & wood oven) — bring the shaker skills
+• Outdoor Cocktail Kiosk (bar w/ sink, BBQ grill & wood oven)
 • HDTV (Apple TV / Cable / Streaming) + Bluetooth sound system for Playoffs
 
 The Playbook:
-• Thu Apr 15: Fly into SAN or drive down (we're booking nearby IHG rooms on points once Ben confirms his neighborhood so Thursday night is together)
-• Fri Apr 16: 9:15 AM rally -> Walk across San Ysidro border together (PedEast bridge) -> 3 quick Ubers (~$13-$15/car, 20 min) to the house + grill/pool table night
+• Thu Apr 15: Fly into SAN or drive down (booking nearby IHG rooms on points once Ben confirms his neighborhood so Thursday night is together)
+• Fri Apr 16: 9:15 AM rally -> Walk across San Ysidro border together -> 3 quick Ubers (~$13-$15/car, 20 min) to the house + grill/pool table night
 • Sat Apr 17: Private Sprinter van (~6:15 AM) -> Sergio's 50-ft boat out of Ensenada -> NBA/NHL Playoffs -> Private Catch-and-Cook Chef at our kiosk bar
 • Sun Apr 18: Local surf via Uber at K-38 / Rosarito (rent boards & wetsuits locally — NO airline board bags) -> Playoffs -> Grill & wood-oven dinner at the house
 • Mon Apr 19: 10:30 AM Ubers 20 min back to San Ysidro border -> flights >= 3:30 PM
 
-Cost: House + Thu SD Hotel Comped by Stefan! Remaining group shared pot is only ~$476-$583/guy on Splitwise (charter boat, Sprinter, Ubers, private chef & Costco bar/grill stock) + flights (~$178-$358)
+Est. Cost: ~$686-$806/guy shared (Venmo or cash after the trip — see full itemized breakdown on the site) + flights (~$178-$358)
 
 Check your exact nonstop flights, PedEast border walkthrough & room details here:
 https://sschmeisser.github.io/baja-boys-trip-2027/
