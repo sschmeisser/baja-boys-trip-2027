@@ -9,7 +9,7 @@ const CREW_ROUTES = {
     `,
     steps: [
       "<strong>Thu:</strong> Fly SJC → SAN (~1.5h) with Bobby and meet up at Ben's or our nearby IHG hotel for dinner and beers together.",
-      "<strong>Fri 9:15 AM:</strong> Share Ubers to the <strong>San Ysidro PedEast</strong> pedestrian drop-off and meet Ben, Chris &amp; Omar outside the entrance.",
+      "<strong>Fri 9:15 AM:</strong> Share Ubers to the <strong>San Ysidro walk-across border gate</strong> (Uber destination: <strong>PedEast</strong>) and meet Ben, Chris &amp; Omar outside the entrance.",
       "<strong>Fri ~9:45 AM:</strong> Walk across together, step one block past Farmacia Roma taxi stand, and grab 3 Ubers (~20 min) straight to the house."
     ],
     note: "<strong>Pack Light:</strong> Carry-on only—if you're surfing, boards, 4/3mm wetsuits, and booties are rented locally in Baja (just pack boardshorts/rashguard)."
@@ -24,7 +24,7 @@ const CREW_ROUTES = {
     `,
     steps: [
       "<strong>Thu:</strong> Drive down I-880 to SJC to fly with Stefan into SAN, then link up at our IHG hotel near Ben's for dinner.",
-      "<strong>Fri Morning:</strong> Share Ubers to the San Ysidro PedEast drop-off, meet Ben, Chris &amp; Omar outside, walk across together, and take 3 Ubers (~20 min) to Real del Mar.",
+      "<strong>Fri Morning:</strong> Share Ubers to the San Ysidro walk-across border gate (PedEast drop-off), meet Ben, Chris &amp; Omar outside, walk across together, and take 3 Ubers (~20 min) to Real del Mar.",
       "<strong>Mon:</strong> Leave the house at 10:30 AM, walk back north together, and reach SAN around 1:00 PM for afternoon flights home."
     ],
     note: "<strong>No Board Bag Needed:</strong> Rent boards and 4/3mm wetsuits locally near K-38 / Rosarito (just pack boardshorts/rashguard)."
@@ -39,7 +39,7 @@ const CREW_ROUTES = {
     `,
     steps: [
       "<strong>Thu:</strong> Drive CA-99 to SMF (~1.5h) or FAT (~1.6h) for a nonstop into SAN, then join everyone near Ben's for dinner.",
-      "<strong>Fri Morning:</strong> Share Ubers to PedEast, meet Ben, Chris &amp; Omar at the entrance, cross together as a group, and Uber (~20 min) south to the house.",
+      "<strong>Fri Morning:</strong> Share Ubers to the San Ysidro walk-across border gate (PedEast), meet Ben, Chris &amp; Omar at the entrance, cross together as a group, and Uber (~20 min) south to the house.",
       "<strong>Mon:</strong> The ~4:10–4:40 PM nonstop returns get you back to Modesto around dinner time."
     ],
     note: "<strong>Airport Tip:</strong> Southwest uses SAN Terminal 1; Alaska uses SAN Terminal 2."
@@ -54,7 +54,7 @@ const CREW_ROUTES = {
     `,
     steps: [
       "<strong>Thu:</strong> Hop on the late-afternoon Southwest or 7:11 PM Alaska nonstop into SAN and meet everyone at our San Diego hotel/dinner.",
-      "<strong>Fri Morning:</strong> Share Ubers to PedEast, meet Ben, Chris &amp; Omar outside, walk across together, and grab Ubers (~20 min) to the house.",
+      "<strong>Fri Morning:</strong> Share Ubers to the San Ysidro walk-across border gate (PedEast), meet Ben, Chris &amp; Omar outside, walk across together, and grab Ubers (~20 min) to the house.",
       "<strong>Mon:</strong> Cross into San Diego around midday with the crew—plenty of time to grab lunch in town before heading to SAN for the 6:33 PM Alaska return."
     ],
     note: "<strong>Return Timing:</strong> Book the 6:33 PM Alaska flight or later Monday—anything earlier is too tight with the border walk."
@@ -69,8 +69,8 @@ const CREW_ROUTES = {
     `,
     steps: [
       "<strong>Thu:</strong> Grab any afternoon or after-work nonstop PDX → SAN (~2h 35m) and link up near Ben's for dinner and beers.",
-      "<strong>Fri Morning:</strong> Ride to PedEast with the flyers, meet Ben, Chris &amp; Omar at the entrance, cross on foot together, and take Ubers (~20 min) down to Real del Mar.",
-      "<strong>Mon:</strong> Walk north across PedEast around midday and reach SAN by ~1:00 PM for the 3:45 PM SW or 4:18 PM AK flight home."
+      "<strong>Fri Morning:</strong> Ride to the San Ysidro walk-across border gate (PedEast) with the flyers, meet Ben, Chris &amp; Omar at the entrance, cross on foot together, and take Ubers (~20 min) down to Real del Mar.",
+      "<strong>Mon:</strong> Walk north back across the border around midday and reach SAN by ~1:00 PM for the 3:45 PM SW or 4:18 PM AK flight home."
     ],
     note: "<strong>Cash Tip:</strong> Convert some pesos ahead of Friday morning for street tacos, tolls, and boat tips."
   },
@@ -83,7 +83,7 @@ const CREW_ROUTES = {
     `,
     steps: [
       "<strong>Thu:</strong> Park at Ben's house for the weekend and meet the crew for casual dinner and drinks nearby.",
-      "<strong>Fri 9:15 AM:</strong> Share an Uber with Ben down to PedEast, meet the flyers outside, walk across together, and Uber (~20 min) to Real del Mar.",
+      "<strong>Fri 9:15 AM:</strong> Share an Uber with Ben to the San Ysidro walk-across border gate (PedEast), meet the flyers outside, walk across together, and Uber (~20 min) to Real del Mar.",
       "<strong>Mon:</strong> Reverse the trip—cross north with the group, hop in an Uber back to Ben's, grab your car, and cruise back up to LA."
     ],
     note: "<strong>Extra Space:</strong> Leaving the car at Ben's lets you bring any extra weekend gear cleanly from LA."
@@ -97,7 +97,7 @@ const CREW_ROUTES = {
     `,
     steps: [
       "<strong>Thu:</strong> Host Chris &amp; Omar's car for the weekend and rally the crew near your place for dinner and beers.",
-      "<strong>Fri 9:15 AM:</strong> Uber down to PedEast with Chris and Omar, meet the flyers at the entrance, walk across together, and head to the house.",
+      "<strong>Fri 9:15 AM:</strong> Uber down to the San Ysidro walk-across border gate (PedEast) with Chris and Omar, meet the flyers at the entrance, walk across together, and head to the house.",
       "<strong>Mon:</strong> Cross back north around midday with the group and head straight home by early afternoon."
     ],
     note: "<strong>Need From You:</strong> Drop your neighborhood/cross-streets in the group chat so we can grab the nearest IHG hotel."
@@ -156,7 +156,7 @@ window.addEventListener("DOMContentLoaded", () => {
 
   const stops = [
     { c: [32.7338, -117.1933], col: "#0b2239", t: "San Diego (SAN & Thu Meetup)", d: "Thu arrival, Ben's house & nearby IHG hotel" },
-    { c: [32.5425, -117.0294], col: "#0f766e", t: "PedEast Crossing (24/7)", d: "Walk across together -> grab free FMM -> walk 1 block -> Ubers" },
+    { c: [32.5425, -117.0294], col: "#0f766e", t: "San Ysidro Walk-Across Border (PedEast)", d: "24/7 pedestrian bridge: walk across together -> grab free FMM -> walk 1 block -> Ubers" },
     { c: [32.4486, -117.1023], col: "#d95d24", t: "Real del Mar Estate (Basecamp)", d: "20 min south of border · Pool table, kiosk bar, hot tub" },
     { c: [32.2756, -117.0186], col: "#b45309", t: "K-38 / Rosarito Surf", d: "Short Uber run · local board & wetsuit rentals" },
     { c: [31.8635, -116.6285], col: "#d95d24", t: "Ensenada Harbor", d: "Sat Sprinter -> Sergio's Boat · Sun Manzanilla dinner" }

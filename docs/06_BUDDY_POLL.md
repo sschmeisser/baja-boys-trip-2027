@@ -15,10 +15,10 @@ Real del Mar Ocean-View Estate (24/7 gated, 20m south of PedEast)
 
 The Playbook:
 • Thu Apr 15: Fly into SAN or drive down (we're booking nearby IHG rooms on points once Ben confirms his neighborhood so Thursday night is together)
-• Fri Apr 16: 9:15 AM rally -> Walk PedEast together -> 3 quick Ubers (~$13-$15/car, 20 min) to the house + grill/pool table night
+• Fri Apr 16: 9:15 AM rally -> Walk across San Ysidro border together (PedEast bridge) -> 3 quick Ubers (~$13-$15/car, 20 min) to the house + grill/pool table night
 • Sat Apr 17: Private Sprinter van (~6:15 AM) -> Sergio's 50-ft boat out of Ensenada -> NBA/NHL Playoffs -> Private Catch-and-Cook Chef at our kiosk bar
 • Sun Apr 18: Local surf via Uber at K-38 / Rosarito (rent boards & wetsuits locally — NO airline board bags) -> Playoffs -> Early dinner at Manzanilla
-• Mon Apr 19: 10:30 AM Ubers 20 min to PedEast -> flights >= 3:30 PM
+• Mon Apr 19: 10:30 AM Ubers 20 min back to San Ysidro border -> flights >= 3:30 PM
 
 Cost: ~$985-$1,154 Shared Group Pot on Splitwise ($0 Thu hotel on points comp) + flights (~$178-$358)
 
